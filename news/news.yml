@@ -1,4 +1,4 @@
-generated: "2026-12-01T18:32:01-05:00"
+generated: "2026-12-01T20:20:32-05:00"
 stories:
   - section: Local Events
     title: Baroque Orchestra directed by Ingrid Matthews
@@ -8,6 +8,16 @@ stories:
     when: Wed Dec 2
     source: Visit Bloomington
     url: https://www.visitbloomington.com/event/baroque-orchestra-ingrid-matthews-director/59770/
+
+  - section: Local Events
+    title: Bloomington Pub Quiz at Lennie's
+    body: >-
+      Free trivia with prizes, all ages welcome. Seating at 8pm, trivia at
+      8:30pm.
+    when: Wed Dec 2, 8:30pm
+    where: Lennie's
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/events/
 
   - section: Local Events
     title: Light Up the Night winter celebration at IMU
@@ -58,6 +68,15 @@ stories:
     when: Thu Dec 3
     source: Visit Bloomington
     url: https://www.visitbloomington.com/event/new-music-ensemble-%26%238211%3b-david-dzubay-director%3b-dai-fujikura-guest-composer%3b-sara-erb-alumna-guest-bassoon/59772/
+
+  - section: Local Events
+    title: Jazz duos at Poindexter Bar
+    body: >-
+      Jazz duos play in the Graduate Hotel bar, every other Thursday.
+    when: Thu Dec 3
+    where: Poindexter Bar, Graduate Hotel
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/events/
 
   - section: Local Events
     title: Another Round's Winter Show
@@ -111,22 +130,6 @@ stories:
     url: https://www.visitbloomington.com/event/toys-for-tots-tasting-donation-toy-drive/60265/
 
   - section: Local News
-    title: IU student arrested after Sunday hit-and-run at 10th and Union
-    body: >-
-      IU Police say a driver struck a pedestrian crossing Union Street with
-      the walk signal around 7:39pm Sunday, then drove away without stopping
-      to help. A witness gave a vehicle description and partial plate, and
-      police traced the SUV to a student, who acknowledged driving it. He was
-      arrested on suspicion of leaving the scene causing moderate bodily
-      injury, a Level 6 felony. The pedestrian later went to a hospital with
-      back, hip, leg and neck pain.
-
-
-      The allegations have not been proven in court.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/01/iu-student-arrested-in-suspected-hit-and-run-after-pedestrian-struck-driver-leaves-scene/
-
-  - section: Local News
     title: Mayor won't sign council's superintelligence ban as written
     body: >-
       Mayor Kerry Thomson announced Nov. 19 that she will not sign Ordinance
@@ -142,6 +145,14 @@ stories:
       days is treated as vetoed.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/11/19/6705
+
+  - section: Local News
+    title: Police link three suspects to downtown attacks on three men
+    body: >-
+      Investigators have tied three people to assaults in downtown Bloomington
+      that injured three men.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/11/24/police-link-three-suspects-to-downtown-bloomington-attacks-that-injured-three-men/
 
   - section: Local News
     title: State police search for man who reportedly escaped ICE transport
