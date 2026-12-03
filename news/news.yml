@@ -1,21 +1,5 @@
-generated: "2026-12-03T06:31:37-05:00"
+generated: "2026-12-03T18:31:19-05:00"
 stories:
-  - section: Local Events
-    title: Light Up the Night winter celebration at IMU
-    body: >-
-      Candle lighting at 6pm, with a Winter Market, ice skating and performances around it.
-    when: Thu Dec 3, evening
-    where: IMU Parking Lot 2
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-    image: img/light-up-night.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: December First Thursdays highlights campus art spaces
-    body: >-
-      Campus partners and art venues open their doors, tied in with the Indiana Memorial Union's Light Up the Night.
-    when: Thu Dec 3, 4-7pm
-    source: Visit Bloomington
   - section: Local Events
     title: Sarah Jarosz marks 10 years of Undercurrent
     body: >-
@@ -32,6 +16,13 @@ stories:
     where: Blockhouse Bar
     source: Visit Bloomington
   - section: Local Events
+    title: Free live holiday music at Cardinal Spirits
+    body: >-
+      Thursday-night holiday music, an annual December tradition, runs through Dec 31.
+    when: Thursdays through Dec 31
+    where: Cardinal Spirits
+    source: Visit Bloomington
+  - section: Local Events
     title: Weekly trivia at The Vault Pub
     body: >-
       Free pub trivia run by Bloomington Pub Quiz, Thursdays through Dec 17.
@@ -46,28 +37,34 @@ stories:
     where: Downtown Bloomington
     source: Visit Bloomington
   - section: Local Events
+    title: IU Prison Arts student exhibit opens with a reception
+    body: >-
+      Student artwork and writing from the IU Prison Arts program. Opening reception 5-8pm.
+    when: Fri Dec 4, 5-8pm
+    source: Visit Bloomington
+    image: img/gray-walls.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
     title: Another Round's Winter Show
     body: >-
       IU's all-male a cappella group sings holiday songs, pop throwbacks and classic R&B.
     when: Fri Dec 4
     where: Buskirk-Chumley Theater
     source: Visit Bloomington
+    image: img/another-round.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Reimagining Opera for Kids gala
     body: >-
       Free family gala for the group's 19th season, with food, activities and two live performances.
     when: Fri Dec 4
     source: Visit Bloomington
-    image: img/opera-for-kids.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Seasons Greetings, a new holiday workplace comedy
     body: >-
       World premiere by Bloomington playwrights, presented by Fourth Wall.
     when: Fri Dec 4 - Sun Dec 6
     source: Visit Bloomington
-    image: img/seasons-greetings.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: The Gringos play The Bishop with Sunnyside Down
     body: >-
@@ -103,8 +100,6 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-    image: img/holiday-of-lights.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Photographic Reflex at the Eskenazi Museum
     body: >-
@@ -113,24 +108,19 @@ stories:
     where: Eskenazi Museum of Art
     source: Visit Bloomington
   - section: Local News
-    title: City awards $55,000 to 17 local arts groups
-    body: >-
-      The Bloomington Arts Commission granted up to $5,000 each in Arts Operations Support Grants. Recipients include Pillar Arts, Bloomington Symphony Orchestra, Girls Rock Bloomington, Windfall Dancers and WFHB. The Urban Enterprise Association supplied $29,000 and the city's general fund the rest.
-    source: City of Bloomington
-  - section: Local News
     title: Novo Nordisk confirms 31 job cuts at Bloomington plant
     body: >-
       The company confirmed Wednesday it is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people.
     source: The Bloomingtonian
   - section: Local News
-    title: Ellettsville clerk-treasurer Noelle Conyer seeks reelection
-    body: >-
-      Conyer, in the job since Jan. 1, 2024, announced a 2027 bid. She is also helping prepare for the Ellettsville-Richland Township reorganization, which takes effect Jan. 1, 2027.
-    source: The Bloomingtonian
-  - section: Local News
     title: Mayor won't sign council's superintelligence ban as written
     body: >-
       Mayor Kerry Thomson announced Nov. 19 that she will not sign Ordinance 2026-29, which the Common Council passed Nov. 4 to prohibit distributing and deploying artificial superintelligence.
+    source: City of Bloomington
+  - section: Local News
+    title: City awards $55,000 to 17 local arts groups
+    body: >-
+      The Bloomington Arts Commission granted up to $5,000 each in Arts Operations Support Grants. Recipients include Pillar Arts, Bloomington Symphony Orchestra, Girls Rock Bloomington, Windfall Dancers and WFHB.
     source: City of Bloomington
   - section: Local News
     title: City offers up to $4,000 for home stormwater improvements
@@ -142,6 +132,16 @@ stories:
     body: >-
       The city is recruiting Snow Buddies volunteers and taking applications from residents who need winter assistance.
     source: City of Bloomington
+  - section: AI News
+    title: Anthropic reportedly delays next frontier model pretraining to January
+    body: >-
+      The Neuron reports Anthropic pushed back pretraining of its next frontier model by at least six weeks, from November to January.
+    source: The Neuron
+  - section: AI News
+    title: Oxford picks "slopaganda" as 2026 word of the year
+    body: >-
+      Oxford University Press chose the blend of "AI slop" and propaganda, according to a BBC item listed by AI Weekly.
+    source: AI Weekly
   - section: On This Day
     title: '1967: First human heart transplant in Cape Town'
     body: >-
