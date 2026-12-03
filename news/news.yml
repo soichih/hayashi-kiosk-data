@@ -1,4 +1,4 @@
-generated: "2026-12-02T18:31:27-05:00"
+generated: "2026-12-03T06:31:37-05:00"
 stories:
   - section: Local Events
     title: Light Up the Night winter celebration at IMU
@@ -7,20 +7,14 @@ stories:
     when: Thu Dec 3, evening
     where: IMU Parking Lot 2
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
     image: img/light-up-night.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: December First Thursdays highlights campus art spaces
     body: >-
-      Campus partners and art venues open their doors, in a collaboration with the Indiana Memorial Union and Light Up the Night.
+      Campus partners and art venues open their doors, tied in with the Indiana Memorial Union's Light Up the Night.
     when: Thu Dec 3, 4-7pm
-    source: Visit Bloomington
-  - section: Local Events
-    title: Cosmic Songwriter Showcase
-    body: >-
-      Curated showcase of local songwriters, held the first Thursday of each month.
-    when: Thu Dec 3, 7pm
-    where: Blockhouse Bar
     source: Visit Bloomington
   - section: Local Events
     title: Sarah Jarosz marks 10 years of Undercurrent
@@ -31,13 +25,48 @@ stories:
     image: img/sarah-jarosz.jpg
     image_credit: Visit Bloomington
   - section: Local Events
+    title: Cosmic Songwriter Showcase
+    body: >-
+      Curated showcase of local songwriters, held the first Thursday of each month.
+    when: Thu Dec 3, 7pm
+    where: Blockhouse Bar
+    source: Visit Bloomington
+  - section: Local Events
+    title: Weekly trivia at The Vault Pub
+    body: >-
+      Free pub trivia run by Bloomington Pub Quiz, Thursdays through Dec 17.
+    when: Thu Dec 3, 8:30pm
+    where: The Vault Pub, Indiana Memorial Union
+    source: Visit Bloomington
+  - section: Local Events
+    title: Gallery Walk on the downtown Arts Mile
+    body: >-
+      Monthly first-Friday art night with about fourteen galleries, live and virtual exhibits.
+    when: Fri Dec 4, evening
+    where: Downtown Bloomington
+    source: Visit Bloomington
+  - section: Local Events
     title: Another Round's Winter Show
     body: >-
       IU's all-male a cappella group sings holiday songs, pop throwbacks and classic R&B.
     when: Fri Dec 4
     where: Buskirk-Chumley Theater
     source: Visit Bloomington
-    image: img/another-round.jpg
+  - section: Local Events
+    title: Reimagining Opera for Kids gala
+    body: >-
+      Free family gala for the group's 19th season, with food, activities and two live performances.
+    when: Fri Dec 4
+    source: Visit Bloomington
+    image: img/opera-for-kids.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Seasons Greetings, a new holiday workplace comedy
+    body: >-
+      World premiere by Bloomington playwrights, presented by Fourth Wall.
+    when: Fri Dec 4 - Sun Dec 6
+    source: Visit Bloomington
+    image: img/seasons-greetings.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: The Gringos play The Bishop with Sunnyside Down
@@ -46,13 +75,6 @@ stories:
     when: Fri Dec 4, 9pm
     where: The Bishop
     source: The Bloomingtonian
-  - section: Local Events
-    title: Gallery Walk on the downtown Arts Mile
-    body: >-
-      Monthly first-Friday art night with about fourteen galleries, live and virtual exhibits.
-    when: Fri Dec 4
-    where: Downtown Bloomington
-    source: Visit Bloomington
   - section: Local Events
     title: Cookie decorating class with Weirdough Cookie Co.
     body: >-
@@ -63,11 +85,10 @@ stories:
   - section: Local Events
     title: Wheeler Mission Dash 4 Shelter 5K
     body: >-
-      Fourth annual Christmas-themed run and walk raising awareness of the winter challenges facing people experiencing homelessness, and money for Wheeler Mission's shelter and services. Register online at runsignup.com.
+      Fourth annual Christmas-themed run and walk raising awareness of the winter challenges facing people experiencing homelessness, and money for Wheeler Mission's shelter and services.
     when: Sat Dec 5, 10:30am
     where: Karst Farm Park
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/02/wheeler-mission-to-hold-dash-4-shelter-5k-on-saturday/
   - section: Local Events
     title: Mayor's final Traveling Town Hall of 2026
     body: >-
@@ -91,27 +112,26 @@ stories:
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-    image: img/photographic-reflex.jpg
-    image_credit: Visit Bloomington
+  - section: Local News
+    title: City awards $55,000 to 17 local arts groups
+    body: >-
+      The Bloomington Arts Commission granted up to $5,000 each in Arts Operations Support Grants. Recipients include Pillar Arts, Bloomington Symphony Orchestra, Girls Rock Bloomington, Windfall Dancers and WFHB. The Urban Enterprise Association supplied $29,000 and the city's general fund the rest.
+    source: City of Bloomington
   - section: Local News
     title: Novo Nordisk confirms 31 job cuts at Bloomington plant
     body: >-
-      The company confirmed Wednesday it is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people. It said the cuts match current and expected operational needs, and affected workers get severance, outplacement help and transition support.
-
-
-      Novo Nordisk did not say which positions are affected or when the cuts take effect. The confirmation followed former employees' LinkedIn posts about losing their jobs.
+      The company confirmed Wednesday it is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/02/novo-nordisk-confirms-31-job-cuts-at-bloomington-manufacturing-site/
+  - section: Local News
+    title: Ellettsville clerk-treasurer Noelle Conyer seeks reelection
+    body: >-
+      Conyer, in the job since Jan. 1, 2024, announced a 2027 bid. She is also helping prepare for the Ellettsville-Richland Township reorganization, which takes effect Jan. 1, 2027.
+    source: The Bloomingtonian
   - section: Local News
     title: Mayor won't sign council's superintelligence ban as written
     body: >-
       Mayor Kerry Thomson announced Nov. 19 that she will not sign Ordinance 2026-29, which the Common Council passed Nov. 4 to prohibit distributing and deploying artificial superintelligence.
     source: City of Bloomington
-  - section: Local News
-    title: Police link three suspects to downtown attacks on three men
-    body: >-
-      Investigators have tied three people to assaults in downtown Bloomington that injured three men.
-    source: The Bloomingtonian
   - section: Local News
     title: City offers up to $4,000 for home stormwater improvements
     body: >-
@@ -123,12 +143,17 @@ stories:
       The city is recruiting Snow Buddies volunteers and taking applications from residents who need winter assistance.
     source: City of Bloomington
   - section: On This Day
-    title: '1942: First self-sustaining nuclear chain reaction'
+    title: '1967: First human heart transplant in Cape Town'
     body: >-
-      Manhattan Project scientists led by Enrico Fermi achieved the first self-sustaining nuclear chain reaction in Chicago Pile-1.
+      Christiaan Barnard performed the first human heart transplant at Groote Schuur Hospital.
     source: Wikipedia
   - section: On This Day
-    title: '1956: Granma lands in Cuba'
+    title: '1999: NASA loses contact with Mars Polar Lander'
     body: >-
-      The yacht Granma landed in Cuba carrying Fidel Castro, Che Guevara and about 80 others.
+      Contact was lost just before the lander reached Mars's atmosphere.
+    source: Wikipedia
+  - section: On This Day
+    title: '1968: Elvis Presley comeback special airs on NBC'
+    body: >-
+      The television special marked Presley's return to live performance on screen.
     source: Wikipedia
