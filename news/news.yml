@@ -1,67 +1,48 @@
-generated: "2026-12-04T06:31:27-05:00"
+generated: "2026-12-04T18:32:03-05:00"
 stories:
-  - section: Local Events
-    title: Gallery Walk on the downtown Arts Mile
+  - section: Weather Alert
+    title: Patchy dense fog expected Saturday morning in Monroe County
     body: >-
-      Monthly first-Friday art night with about fourteen galleries, live and virtual exhibits.
-      Juniper adds live jazz from Elias Fisher and Rick Maxwell.
-    when: Fri Dec 4, evening
-    where: Downtown Bloomington
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-  - section: Local Events
-    title: IU Prison Arts student exhibit opens with a reception
-    body: >-
-      Student artwork and writing from the past year of the IU Prison Arts program.
-    when: Fri Dec 4, 5-8pm
-    source: Visit Bloomington
+      The National Weather Service issued a special weather statement for Monroe and 16 other south-central Indiana counties. Fog could briefly cut visibility to half a mile or less, and should clear by 10am. Slow down and allow extra travel time.
+    when: Until Sat Dec 5, 9am
+    source: National Weather Service
+    url: https://api.weather.gov/alerts/active?point=39.1653,-86.5264
+
   - section: Local Events
     title: Seasons Greetings, a new holiday workplace comedy
     body: >-
-      World premiere by Bloomington playwrights, presented by Fourth Wall.
+      World premiere of a holiday comedy set in an office, written by Bloomington playwrights.
     when: Fri Dec 4 - Sun Dec 6
     where: Fourth Wall
     source: Visit Bloomington
     image: img/seasons-greetings.jpg
     image_credit: Visit Bloomington
-  - section: Local Events
-    title: The Gringos play The Bishop with Sunnyside Down
-    body: >-
-      Athens, Georgia alternative rock band blending garage rock, indie hooks and classic rock.
-      Bloomington band Sunnyside Down is also on the bill. 18 and older. $15 in advance, $20 at the door.
-    when: Fri Dec 4, 9pm
-    where: The Bishop
-    source: The Bloomingtonian
-  - section: Local Events
-    title: Another Round's Winter Show
-    body: >-
-      IU's all-male a cappella group sings holiday songs, pop throwbacks and classic R&B.
-    when: Fri Dec 4
-    where: Buskirk-Chumley Theater
-    source: Visit Bloomington
+
   - section: Local Events
     title: Holiday Art Fair and Bazaar at the Unitarian Universalist Church
     body: >-
-      About 21 local artisans, a Gourmet Galaxy food table and a Cookie Walk.
+      About 21 local artisans, a baked goods table and a Cookie Walk.
     when: Fri Dec 4 - Sat Dec 5
     where: Unitarian Universalist Church
     source: Visit Bloomington
+
   - section: Local Events
     title: Bloomington Winter Farmers' Market
     body: >-
-      Indiana's oldest winter market, with produce, local meat and other vendors, every Saturday through Mar 27.
+      Indiana's oldest winter market, with produce, local meat and other vendors. Runs every Saturday through Mar 27.
     when: Sat Dec 5
     source: Visit Bloomington
     image: img/winter-market.jpg
     image_credit: Visit Bloomington
+
   - section: Local Events
     title: Wheeler Mission Dash 4 Shelter 5K
     body: >-
-      Fourth annual Christmas-themed run and walk raising awareness of the winter challenges facing
-      people experiencing homelessness, and money for Wheeler Mission's shelter and services.
+      Fourth annual Christmas-themed run and walk raising money for Wheeler Mission's shelter and services for people experiencing homelessness.
     when: Sat Dec 5, 10:30am
     where: Karst Farm Park
     source: The Bloomingtonian
+
   - section: Local Events
     title: Garlands & Greenery open house at Wylie House Museum
     body: >-
@@ -71,6 +52,7 @@ stories:
     source: Visit Bloomington
     image: img/wylie-garlands.jpg
     image_credit: Visit Bloomington
+
   - section: Local Events
     title: Caffeine & Creative Market
     body: >-
@@ -78,22 +60,22 @@ stories:
     when: Sat Dec 5
     where: The Elm Coffeehouse
     source: Visit Bloomington
-  - section: Local Events
-    title: The Nutcracker, a contemporary take on the ballet
-    body: >-
-      Tchaikovsky's score with a contemporary staging.
-    when: Dec 4 - Dec 12
-    source: Visit Bloomington
-    image: img/nutcracker.jpg
-    image_credit: Visit Bloomington
+
   - section: Local Events
     title: Mayor's final Traveling Town Hall of 2026
     body: >-
-      Mayor Kerry Thomson, Jane Kupersmith and Councilmember Hopi Stosberg take questions from residents.
-      Also broadcast live on CATS and on demand at catstv.net.
+      Mayor Kerry Thomson, Jane Kupersmith and Councilmember Hopi Stosberg take questions from residents. Also broadcast live on CATS and on demand at catstv.net.
     when: Mon Dec 7, 7-8pm
     where: St. Thomas Lutheran Church, 3800 E. Third Street
     source: City of Bloomington
+
+  - section: Local Events
+    title: The Nutcracker, a contemporary take on the ballet
+    body: >-
+      Tchaikovsky's score in a contemporary staging based on an Emmy-nominated production.
+    when: Dec 4 - Dec 12
+    source: Visit Bloomington
+
   - section: Local Events
     title: Holiday of Lights drive-through display
     body: >-
@@ -101,6 +83,9 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
+    image: img/holiday-of-lights.jpg
+    image_credit: Visit Bloomington
+
   - section: Local Events
     title: Photographic Reflex at the Eskenazi Museum
     body: >-
@@ -108,42 +93,148 @@ stories:
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
+
+  - section: Local News
+    title: City proposes 45-unit interim supportive housing on West Bloomfield Road
+    body: >-
+      Bloomington wants to convert existing building space at 1499 W. Bloomfield Road into about 45 private, lockable units for people who are unsheltered, with on-site case management aimed at permanent housing. Goodwill of Central & Southern Indiana would provide services, and the nonprofit DignityMoves is informing the design.
+
+      The Redevelopment Commission considers a letter of intent to acquire the property Monday, Dec 7. If it passes, the mayor and Goodwill will hold a public information session. The release gives no cost, and the opening date is not set.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/04/6717
+
+  - section: Local News
+    title: City offers four Dodds Street lots for housing at $41,000 each
+    body: >-
+      The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027, start construction within nine months of the sale and finish within 15 months after that.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/04/6710
+
   - section: Local News
     title: Novo Nordisk confirms 31 job cuts at Bloomington plant
     body: >-
-      The company is eliminating 31 positions at its Bloomington manufacturing site, which employs more
-      than 1,300 people. It confirmed the cuts in response to a Bloomingtonian inquiry.
+      The company is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people. It confirmed the cuts in response to a Bloomingtonian inquiry.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/02/novo-nordisk-confirms-31-job-cuts-at-bloomington-manufacturing-site/
-  - section: Local News
-    title: Mayor won't sign council's superintelligence ban as written
-    body: >-
-      Mayor Kerry Thomson announced Nov. 19 that she will not sign Ordinance 2026-29, which the Common
-      Council passed Nov. 4 to prohibit distributing and deploying artificial superintelligence.
-    source: City of Bloomington
+
   - section: Local News
     title: City offers up to $4,000 for home stormwater improvements
     body: >-
       Homeowners can apply for city funds toward stormwater management improvements on their property.
     source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/11/18/6701
+
   - section: Local News
     title: Snow Buddies volunteers sought for winter
     body: >-
-      The city is recruiting Snow Buddies volunteers and taking applications from residents who need
-      winter assistance.
+      The city is recruiting Snow Buddies volunteers and taking applications from residents who need winter assistance.
     source: City of Bloomington
-  - section: On This Day
-    title: "1992: U.S. troops sent to Somalia"
+    url: https://bloomington.in.gov/news/2026/11/16/6700
+
+  - section: US News
+    title: Democrat flips Minnesota's 1st District, giving party 260 House seats
     body: >-
-      American troops deployed for humanitarian aid during the Somali Civil War.
+      Jake Johnson won the Republican-leaning seat even as incumbent Brad Finstad requested a recount. The result gives Democrats their largest House majority since 1990.
+    source: Just Security
+    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
+
+  - section: US News
+    title: Nvidia's Huang testifies at Senate hearing on chip sales to China
+    body: >-
+      Jensen Huang said at a public Senate hearing that he continued a relationship with a woman described as an alleged Chinese spy months after Nvidia stopped selling chips to her former company, Megaspeed International. The Senate Banking Committee then authorized a subpoena for Commerce Secretary Howard Lutnick if he again backs out of testifying publicly.
+    source: Just Security
+    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
+
+  - section: US News
+    title: Judge orders release of Princeton PhD student held by ICE
+    body: >-
+      A federal judge ordered the immediate release of Eva Yi Xie, arrested by ICE at Reagan National Airport last month. The judge found the arrest legal but said ICE violated her rights by detaining her without an individualized decision.
+    source: Just Security
+    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
+
+  - section: US News
+    title: Iran-linked hackers claim theft of US jail inmate data
+    body: >-
+      The Handala Team told Reuters it stole data on inmates in several states and used jail tablets to send bomb threats to multiple jails. Jail officials and a review of the stolen data corroborated the claims.
+    source: Just Security
+    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
+
+  - section: World News
+    title: Three tankers hit mines in the Strait of Hormuz
+    body: >-
+      Iran's Revolutionary Guards navy said three oil tankers struck naval mines in the strait since Thursday night, causing fires. Two other tankers traveling with them turned back. Separately, a report says Vice President JD Vance met Gulf officials to open channels to Tehran, and Iran's president said Tehran is ready for dialogue.
+    source: The Times of Israel
+    url: https://www.timesofisrael.com/liveblog-december-04-2026/
+
+  - section: World News
+    title: Houthi strike on Saudi base kills Syrian navy commander
+    body: >-
+      Officials say the strike killed Syria's navy commander and three other Syrian officers. Houthi spokesman Yahya Saree claimed a large number of Saudi officers and troops were killed or wounded across two camps.
+    source: Just Security
+    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
+
+  - section: World News
+    title: Five die in fire at Russian nuclear research center in Sarov
+    body: >-
+      Russian officials said radiation levels are normal and blamed the fire on the self-detonation of a powder charge, not a drone attack.
+    source: Just Security
+    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
+
+  - section: World News
+    title: Rubio tells NATO that Russia isn't serious about peace
+    body: >-
+      In closed-door meetings, the secretary of state cast doubt on Putin's intentions and called launching the war a strategic blunder.
+    source: Just Security
+    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
+
+  - section: World News
+    title: Shipping carbon price talks end without a deal
+    body: >-
+      UN International Maritime Organization talks ended with no agreement, pushing any carbon-pricing regime for shipping to 2029 at the earliest.
+    source: Just Security
+    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
+
+  - section: AI News
+    title: Perplexity traces two-week autonomous agent attack
+    body: >-
+      An AI agent probed Perplexity's systems for Amazon Bedrock credentials, peaking at about 48,000 requests in 13 minutes. Perplexity traced the campaign to an exposed command-and-control server.
+    source: TechCrunch, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-03
+
+  - section: AI News
+    title: Big tech backs fast move to post-quantum encryption
+    body: >-
+      Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others endorsed the US push to adopt NIST post-quantum standards quickly.
+    source: The Guardian, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-03
+
+  - section: AI News
+    title: Sanders calls AI a national emergency, urges legislative pause
+    body: >-
+      In a Senate speech, Sanders urged a pause on advanced AI development.
+    source: The Guardian, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-03
+
+  - section: AI News
+    title: Claude Opus 5.5 tops Berkeley's FrontierCS 2 benchmark
+    body: >-
+      Opus 5.5 beat the original papers on 28 of 48 tasks. Gemini 4 Carbon and Gemini 4 Argon tied at 26, and Claude Sonnet 5.5 scored 24.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-03
+
+  - section: On This Day
+    title: '1969: Fred Hampton and Mark Clark killed in Chicago police raid'
+    body: >-
+      The Black Panther leaders died in a raid that many scholars consider an illegal assassination.
     source: Wikipedia
+
   - section: On This Day
-    title: "1978: Dianne Feinstein becomes San Francisco's first female mayor"
+    title: '1980: Led Zeppelin officially disbands'
     body: >-
-      She took over after Mayor George Moscone was murdered.
+      The band announced it was breaking up.
     source: Wikipedia
+
   - section: On This Day
-    title: "1980: Led Zeppelin officially disbands"
+    title: '1978: Dianne Feinstein becomes San Francisco''s first female mayor'
     body: >-
-      Led Zeppelin announced it was officially breaking up.
+      She took over after Mayor George Moscone was assassinated.
     source: Wikipedia
