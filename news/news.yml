@@ -1,49 +1,37 @@
-generated: "2026-12-03T18:31:19-05:00"
+generated: "2026-12-04T06:31:27-05:00"
 stories:
-  - section: Local Events
-    title: Sarah Jarosz marks 10 years of Undercurrent
-    body: >-
-      The six-time Grammy winner plays songs from her album's anniversary tour.
-    when: Thu Dec 3
-    source: Visit Bloomington
-    image: img/sarah-jarosz.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Cosmic Songwriter Showcase
-    body: >-
-      Curated showcase of local songwriters, held the first Thursday of each month.
-    when: Thu Dec 3, 7pm
-    where: Blockhouse Bar
-    source: Visit Bloomington
-  - section: Local Events
-    title: Free live holiday music at Cardinal Spirits
-    body: >-
-      Thursday-night holiday music, an annual December tradition, runs through Dec 31.
-    when: Thursdays through Dec 31
-    where: Cardinal Spirits
-    source: Visit Bloomington
-  - section: Local Events
-    title: Weekly trivia at The Vault Pub
-    body: >-
-      Free pub trivia run by Bloomington Pub Quiz, Thursdays through Dec 17.
-    when: Thu Dec 3, 8:30pm
-    where: The Vault Pub, Indiana Memorial Union
-    source: Visit Bloomington
   - section: Local Events
     title: Gallery Walk on the downtown Arts Mile
     body: >-
       Monthly first-Friday art night with about fourteen galleries, live and virtual exhibits.
+      Juniper adds live jazz from Elias Fisher and Rick Maxwell.
     when: Fri Dec 4, evening
     where: Downtown Bloomington
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
   - section: Local Events
     title: IU Prison Arts student exhibit opens with a reception
     body: >-
-      Student artwork and writing from the IU Prison Arts program. Opening reception 5-8pm.
+      Student artwork and writing from the past year of the IU Prison Arts program.
     when: Fri Dec 4, 5-8pm
     source: Visit Bloomington
-    image: img/gray-walls.jpg
+  - section: Local Events
+    title: Seasons Greetings, a new holiday workplace comedy
+    body: >-
+      World premiere by Bloomington playwrights, presented by Fourth Wall.
+    when: Fri Dec 4 - Sun Dec 6
+    where: Fourth Wall
+    source: Visit Bloomington
+    image: img/seasons-greetings.jpg
     image_credit: Visit Bloomington
+  - section: Local Events
+    title: The Gringos play The Bishop with Sunnyside Down
+    body: >-
+      Athens, Georgia alternative rock band blending garage rock, indie hooks and classic rock.
+      Bloomington band Sunnyside Down is also on the bill. 18 and older. $15 in advance, $20 at the door.
+    when: Fri Dec 4, 9pm
+    where: The Bishop
+    source: The Bloomingtonian
   - section: Local Events
     title: Another Round's Winter Show
     body: >-
@@ -51,45 +39,58 @@ stories:
     when: Fri Dec 4
     where: Buskirk-Chumley Theater
     source: Visit Bloomington
-    image: img/another-round.jpg
+  - section: Local Events
+    title: Holiday Art Fair and Bazaar at the Unitarian Universalist Church
+    body: >-
+      About 21 local artisans, a Gourmet Galaxy food table and a Cookie Walk.
+    when: Fri Dec 4 - Sat Dec 5
+    where: Unitarian Universalist Church
+    source: Visit Bloomington
+  - section: Local Events
+    title: Bloomington Winter Farmers' Market
+    body: >-
+      Indiana's oldest winter market, with produce, local meat and other vendors, every Saturday through Mar 27.
+    when: Sat Dec 5
+    source: Visit Bloomington
+    image: img/winter-market.jpg
     image_credit: Visit Bloomington
-  - section: Local Events
-    title: Reimagining Opera for Kids gala
-    body: >-
-      Free family gala for the group's 19th season, with food, activities and two live performances.
-    when: Fri Dec 4
-    source: Visit Bloomington
-  - section: Local Events
-    title: Seasons Greetings, a new holiday workplace comedy
-    body: >-
-      World premiere by Bloomington playwrights, presented by Fourth Wall.
-    when: Fri Dec 4 - Sun Dec 6
-    source: Visit Bloomington
-  - section: Local Events
-    title: The Gringos play The Bishop with Sunnyside Down
-    body: >-
-      Athens, Georgia alternative rock band blending garage rock, indie hooks and classic rock. Bloomington band Sunnyside Down is also on the bill. 18 and older. $15 in advance, $20 at the door.
-    when: Fri Dec 4, 9pm
-    where: The Bishop
-    source: The Bloomingtonian
-  - section: Local Events
-    title: Cookie decorating class with Weirdough Cookie Co.
-    body: >-
-      Hands-on decorating class with tips from the Weirdough Cookie Co.
-    when: Fri Dec 4
-    where: Oliver Winery
-    source: Visit Bloomington
   - section: Local Events
     title: Wheeler Mission Dash 4 Shelter 5K
     body: >-
-      Fourth annual Christmas-themed run and walk raising awareness of the winter challenges facing people experiencing homelessness, and money for Wheeler Mission's shelter and services.
+      Fourth annual Christmas-themed run and walk raising awareness of the winter challenges facing
+      people experiencing homelessness, and money for Wheeler Mission's shelter and services.
     when: Sat Dec 5, 10:30am
     where: Karst Farm Park
     source: The Bloomingtonian
   - section: Local Events
+    title: Garlands & Greenery open house at Wylie House Museum
+    body: >-
+      Free drop-in open house with the museum decorated for the holidays.
+    when: Sat Dec 5, 10am-4pm
+    where: Wylie House Museum
+    source: Visit Bloomington
+    image: img/wylie-garlands.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Caffeine & Creative Market
+    body: >-
+      Holiday shopping from local artists, plus coffee, pastries and chili.
+    when: Sat Dec 5
+    where: The Elm Coffeehouse
+    source: Visit Bloomington
+  - section: Local Events
+    title: The Nutcracker, a contemporary take on the ballet
+    body: >-
+      Tchaikovsky's score with a contemporary staging.
+    when: Dec 4 - Dec 12
+    source: Visit Bloomington
+    image: img/nutcracker.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
     title: Mayor's final Traveling Town Hall of 2026
     body: >-
-      Mayor Kerry Thomson, Jane Kupersmith and Councilmember Hopi Stosberg take questions from residents. Also broadcast live on CATS and on demand at catstv.net.
+      Mayor Kerry Thomson, Jane Kupersmith and Councilmember Hopi Stosberg take questions from residents.
+      Also broadcast live on CATS and on demand at catstv.net.
     when: Mon Dec 7, 7-8pm
     where: St. Thomas Lutheran Church, 3800 E. Third Street
     source: City of Bloomington
@@ -110,17 +111,15 @@ stories:
   - section: Local News
     title: Novo Nordisk confirms 31 job cuts at Bloomington plant
     body: >-
-      The company confirmed Wednesday it is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people.
+      The company is eliminating 31 positions at its Bloomington manufacturing site, which employs more
+      than 1,300 people. It confirmed the cuts in response to a Bloomingtonian inquiry.
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/02/novo-nordisk-confirms-31-job-cuts-at-bloomington-manufacturing-site/
   - section: Local News
     title: Mayor won't sign council's superintelligence ban as written
     body: >-
-      Mayor Kerry Thomson announced Nov. 19 that she will not sign Ordinance 2026-29, which the Common Council passed Nov. 4 to prohibit distributing and deploying artificial superintelligence.
-    source: City of Bloomington
-  - section: Local News
-    title: City awards $55,000 to 17 local arts groups
-    body: >-
-      The Bloomington Arts Commission granted up to $5,000 each in Arts Operations Support Grants. Recipients include Pillar Arts, Bloomington Symphony Orchestra, Girls Rock Bloomington, Windfall Dancers and WFHB.
+      Mayor Kerry Thomson announced Nov. 19 that she will not sign Ordinance 2026-29, which the Common
+      Council passed Nov. 4 to prohibit distributing and deploying artificial superintelligence.
     source: City of Bloomington
   - section: Local News
     title: City offers up to $4,000 for home stormwater improvements
@@ -130,30 +129,21 @@ stories:
   - section: Local News
     title: Snow Buddies volunteers sought for winter
     body: >-
-      The city is recruiting Snow Buddies volunteers and taking applications from residents who need winter assistance.
+      The city is recruiting Snow Buddies volunteers and taking applications from residents who need
+      winter assistance.
     source: City of Bloomington
-  - section: AI News
-    title: Anthropic reportedly delays next frontier model pretraining to January
-    body: >-
-      The Neuron reports Anthropic pushed back pretraining of its next frontier model by at least six weeks, from November to January.
-    source: The Neuron
-  - section: AI News
-    title: Oxford picks "slopaganda" as 2026 word of the year
-    body: >-
-      Oxford University Press chose the blend of "AI slop" and propaganda, according to a BBC item listed by AI Weekly.
-    source: AI Weekly
   - section: On This Day
-    title: '1967: First human heart transplant in Cape Town'
+    title: "1992: U.S. troops sent to Somalia"
     body: >-
-      Christiaan Barnard performed the first human heart transplant at Groote Schuur Hospital.
+      American troops deployed for humanitarian aid during the Somali Civil War.
     source: Wikipedia
   - section: On This Day
-    title: '1999: NASA loses contact with Mars Polar Lander'
+    title: "1978: Dianne Feinstein becomes San Francisco's first female mayor"
     body: >-
-      Contact was lost just before the lander reached Mars's atmosphere.
+      She took over after Mayor George Moscone was murdered.
     source: Wikipedia
   - section: On This Day
-    title: '1968: Elvis Presley comeback special airs on NBC'
+    title: "1980: Led Zeppelin officially disbands"
     body: >-
-      The television special marked Presley's return to live performance on screen.
+      Led Zeppelin announced it was officially breaking up.
     source: Wikipedia
