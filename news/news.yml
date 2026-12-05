@@ -1,240 +1,210 @@
-generated: "2026-12-04T18:32:03-05:00"
+generated: "2026-12-05T06:32:05-05:00"
 stories:
   - section: Weather Alert
-    title: Patchy dense fog expected Saturday morning in Monroe County
+    title: Patchy dense fog this morning in Monroe County
     body: >-
-      The National Weather Service issued a special weather statement for Monroe and 16 other south-central Indiana counties. Fog could briefly cut visibility to half a mile or less, and should clear by 10am. Slow down and allow extra travel time.
+      The National Weather Service has a special weather statement for Monroe and 16 other south-central Indiana counties. Fog may cut visibility to half a mile or less. Drivers should slow down and allow extra time. Fog should clear by 10am.
     when: Until Sat Dec 5, 9am
     source: National Weather Service
-    url: https://api.weather.gov/alerts/active?point=39.1653,-86.5264
-
-  - section: Local Events
-    title: Seasons Greetings, a new holiday workplace comedy
-    body: >-
-      World premiere of a holiday comedy set in an office, written by Bloomington playwrights.
-    when: Fri Dec 4 - Sun Dec 6
-    where: Fourth Wall
-    source: Visit Bloomington
-    image: img/seasons-greetings.jpg
-    image_credit: Visit Bloomington
-
-  - section: Local Events
-    title: Holiday Art Fair and Bazaar at the Unitarian Universalist Church
-    body: >-
-      About 21 local artisans, a baked goods table and a Cookie Walk.
-    when: Fri Dec 4 - Sat Dec 5
-    where: Unitarian Universalist Church
-    source: Visit Bloomington
-
-  - section: Local Events
-    title: Bloomington Winter Farmers' Market
-    body: >-
-      Indiana's oldest winter market, with produce, local meat and other vendors. Runs every Saturday through Mar 27.
-    when: Sat Dec 5
-    source: Visit Bloomington
-    image: img/winter-market.jpg
-    image_credit: Visit Bloomington
-
-  - section: Local Events
-    title: Wheeler Mission Dash 4 Shelter 5K
-    body: >-
-      Fourth annual Christmas-themed run and walk raising money for Wheeler Mission's shelter and services for people experiencing homelessness.
-    when: Sat Dec 5, 10:30am
-    where: Karst Farm Park
-    source: The Bloomingtonian
-
+    url: https://www.weather.gov/ind/
   - section: Local Events
     title: Garlands & Greenery open house at Wylie House Museum
-    body: >-
-      Free drop-in open house with the museum decorated for the holidays.
+    body: Drop-in open house with the museum decorated for the holidays.
     when: Sat Dec 5, 10am-4pm
     where: Wylie House Museum
     source: Visit Bloomington
-    image: img/wylie-garlands.jpg
+    url: https://www.visitbloomington.com/event/rss/
+    image: img/garlands-greenery.jpg
     image_credit: Visit Bloomington
-
+  - section: Local Events
+    title: St. Mark's Holiday Cookie Shoppe, Craft Bazaar and Jingle Jam
+    body: Homemade cookies sold by the pound, plus a craft bazaar hosted by United Women in Faith.
+    when: Sat Dec 5, 8:30am-1pm
+    where: St. Mark's
+    source: Visit Bloomington
+  - section: Local Events
+    title: Wheeler Mission Dash 4 Shelter 5K
+    body: Fourth annual Christmas-themed run and walk raising money for Wheeler Mission's shelter and services for people experiencing homelessness.
+    when: Sat Dec 5, 10:30am
+    where: Karst Farm Park
+    source: The Bloomingtonian
+  - section: Local Events
+    title: Holiday Pottery Market
+    body: Handmade pottery and gifts by Pottery House students and staff, at a range of prices. Runs Saturday and Sunday.
+    when: Sat Dec 5 - Sun Dec 6
+    where: Pottery House Youth & Event Center
+    source: Visit Bloomington
+    image: img/pottery-market.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Holiday Market at the Lake
+    body: Annual holiday vendor market with a visit from Santa.
+    when: Sat Dec 5
+    source: Visit Bloomington
+    image: img/holiday-market-lake.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Caffeine & Creative Market
-    body: >-
-      Holiday shopping from local artists, plus coffee, pastries and chili.
+    body: Holiday shopping from local artists, plus coffee, pastries, bar drinks and veggie chili.
     when: Sat Dec 5
     where: The Elm Coffeehouse
     source: Visit Bloomington
-
+  - section: Local Events
+    title: Winter Farmers' Market and Stinesville Christmas Bazaar
+    body: Indiana's oldest winter market runs every Saturday through Mar 27. Stinesville also holds its Christmas bazaar today, with holiday shopping and food.
+    when: Sat Dec 5
+    source: Visit Bloomington
+  - section: Local Events
+    title: Pierce Arrow vocal group in concert
+    body: Harmony-driven vocal group show with high-energy performances.
+    when: Sat Dec 5
+    source: Visit Bloomington
+    image: img/pierce-arrow.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Seasons Greetings, a new holiday workplace comedy
+    body: World premiere of an office holiday comedy by Bloomington playwrights. Last weekend.
+    when: Through Sun Dec 6
+    where: Fourth Wall
+    source: Visit Bloomington
   - section: Local Events
     title: Mayor's final Traveling Town Hall of 2026
-    body: >-
-      Mayor Kerry Thomson, Jane Kupersmith and Councilmember Hopi Stosberg take questions from residents. Also broadcast live on CATS and on demand at catstv.net.
+    body: Mayor Kerry Thomson, Jane Kupersmith and Councilmember Hopi Stosberg take questions from residents. Also broadcast live on CATS and on demand at catstv.net.
     when: Mon Dec 7, 7-8pm
     where: St. Thomas Lutheran Church, 3800 E. Third Street
     source: City of Bloomington
-
+    url: https://bloomington.in.gov/news
   - section: Local Events
     title: The Nutcracker, a contemporary take on the ballet
-    body: >-
-      Tchaikovsky's score in a contemporary staging based on an Emmy-nominated production.
-    when: Dec 4 - Dec 12
+    body: Tchaikovsky's score in a contemporary staging.
+    when: Through Sat Dec 12
     source: Visit Bloomington
-
+    image: img/nutcracker.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
-    body: >-
-      Drive-through display of thousands of Christmas lights, running through Jan 2.
+    body: Drive-through display of thousands of Christmas lights, running through Jan 2.
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
     image: img/holiday-of-lights.jpg
     image_credit: Visit Bloomington
-
   - section: Local Events
     title: Photographic Reflex at the Eskenazi Museum
-    body: >-
-      More than 100 works by 80 artists from the Lee Marks and John C. DePrez Jr. gift. Closes Dec 20.
+    body: More than 100 works by 80 artists spanning over 150 years, from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-
   - section: Local News
-    title: City proposes 45-unit interim supportive housing on West Bloomfield Road
+    title: City takes first step toward 45-unit supportive housing site
     body: >-
-      Bloomington wants to convert existing building space at 1499 W. Bloomfield Road into about 45 private, lockable units for people who are unsheltered, with on-site case management aimed at permanent housing. Goodwill of Central & Southern Indiana would provide services, and the nonprofit DignityMoves is informing the design.
+      The Redevelopment Commission meets Monday, Dec 7, to consider a letter of intent to acquire 1499 W. Bloomfield Road. The city wants to convert existing building space into about 45 private units for people who are unsheltered, using an indoor modular model.
 
-      The Redevelopment Commission considers a letter of intent to acquire the property Monday, Dec 7. If it passes, the mayor and Goodwill will hold a public information session. The release gives no cost, and the opening date is not set.
+      Development would run through 2027, with an opening date to be set. If the letter is approved, Mayor Thomson and Goodwill would host a public information session; no date is set yet.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/04/6717
-
   - section: Local News
     title: City offers four Dodds Street lots for housing at $41,000 each
-    body: >-
-      The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027, start construction within nine months of the sale and finish within 15 months after that.
+    body: The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/04/6710
-
   - section: Local News
     title: Novo Nordisk confirms 31 job cuts at Bloomington plant
-    body: >-
-      The company is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people. It confirmed the cuts in response to a Bloomingtonian inquiry.
+    body: The company is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people.
     source: The Bloomingtonian
-
+    url: https://bloomingtonian.com/2026/12/02/novo-nordisk-confirms-31-job-cuts-at-bloomington-manufacturing-site/
   - section: Local News
     title: City offers up to $4,000 for home stormwater improvements
-    body: >-
-      Homeowners can apply for city funds toward stormwater management improvements on their property.
+    body: Homeowners can apply for city funds toward stormwater management improvements on their property.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/11/18/6701
-
   - section: Local News
     title: Snow Buddies volunteers sought for winter
-    body: >-
-      The city is recruiting Snow Buddies volunteers and taking applications from residents who need winter assistance.
+    body: The city is recruiting Snow Buddies volunteers and taking applications from residents who need winter assistance.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/11/16/6700
-
   - section: US News
-    title: Democrat flips Minnesota's 1st District, giving party 260 House seats
-    body: >-
-      Jake Johnson won the Republican-leaning seat even as incumbent Brad Finstad requested a recount. The result gives Democrats their largest House majority since 1990.
+    title: MAGA Inc. spent $471 million in the midterms, ended with $3.5 million
+    body: FEC filings show Trump's super PAC spent heavily through the midterms. Online donors gave more than $1.5 million to the Trump National Committee in the three weeks after the election.
     source: Just Security
     url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
-
   - section: US News
-    title: Nvidia's Huang testifies at Senate hearing on chip sales to China
-    body: >-
-      Jensen Huang said at a public Senate hearing that he continued a relationship with a woman described as an alleged Chinese spy months after Nvidia stopped selling chips to her former company, Megaspeed International. The Senate Banking Committee then authorized a subpoena for Commerce Secretary Howard Lutnick if he again backs out of testifying publicly.
+    title: Commerce paid $35 million to Trump Jr.-linked magnet maker without meeting a condition
+    body: Rare earth magnet maker Vulcan Elements received the full payout in September 2026 under a department waiver, though it had not met a $50 million equipment-spending requirement.
     source: Just Security
     url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
-
   - section: US News
-    title: Judge orders release of Princeton PhD student held by ICE
-    body: >-
-      A federal judge ordered the immediate release of Eva Yi Xie, arrested by ICE at Reagan National Airport last month. The judge found the arrest legal but said ICE violated her rights by detaining her without an individualized decision.
+    title: NIH plans to require preprint posting of funded research
+    body: Director Jay Bhattacharya wants NIH-funded researchers to post manuscripts to public repositories when they submit to journals, before peer review. A formal policy is expected soon.
     source: Just Security
     url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
-
-  - section: US News
-    title: Iran-linked hackers claim theft of US jail inmate data
-    body: >-
-      The Handala Team told Reuters it stole data on inmates in several states and used jail tablets to send bomb threats to multiple jails. Jail officials and a review of the stolen data corroborated the claims.
-    source: Just Security
-    url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
-
   - section: World News
-    title: Three tankers hit mines in the Strait of Hormuz
-    body: >-
-      Iran's Revolutionary Guards navy said three oil tankers struck naval mines in the strait since Thursday night, causing fires. Two other tankers traveling with them turned back. Separately, a report says Vice President JD Vance met Gulf officials to open channels to Tehran, and Iran's president said Tehran is ready for dialogue.
-    source: The Times of Israel
-    url: https://www.timesofisrael.com/liveblog-december-04-2026/
-
-  - section: World News
-    title: Houthi strike on Saudi base kills Syrian navy commander
-    body: >-
-      Officials say the strike killed Syria's navy commander and three other Syrian officers. Houthi spokesman Yahya Saree claimed a large number of Saudi officers and troops were killed or wounded across two camps.
+    title: Salvadoran troops and Haitian forces move into gang-held Carrefour
+    body: The operation began by sea on Wednesday and secured a power facility and coast guard headquarters in the Port-au-Prince suburb, which gangs have controlled for over two years.
     source: Just Security
     url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
-
   - section: World News
-    title: Five die in fire at Russian nuclear research center in Sarov
-    body: >-
-      Russian officials said radiation levels are normal and blamed the fire on the self-detonation of a powder charge, not a drone attack.
+    title: Poland warns NATO of air defense gaps after Russian missiles cross border
+    body: Polish military chief Wieslaw Kukula wrote to allied counterparts that NATO lacks enough air defense systems and asked for help after three Russian cruise missiles entered Polish airspace.
     source: Just Security
     url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
-
   - section: World News
-    title: Rubio tells NATO that Russia isn't serious about peace
-    body: >-
-      In closed-door meetings, the secretary of state cast doubt on Putin's intentions and called launching the war a strategic blunder.
+    title: Satellite images show Russia expanding bases along NATO's northeast flank
+    body: Analysts reviewing imagery found rapid military buildup at five sites, from the Leningrad region to the Arctic, since Finland and Sweden joined NATO.
     source: Just Security
     url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
-
   - section: World News
-    title: Shipping carbon price talks end without a deal
-    body: >-
-      UN International Maritime Organization talks ended with no agreement, pushing any carbon-pricing regime for shipping to 2029 at the earliest.
+    title: Bessent says Iran sanctions cut government pay 30 percent
+    body: The Treasury secretary called the "Operation Economic Outcast" campaign unprecedented and claimed Tehran faces blackouts of up to two hours a day. These are his claims. Iran meanwhile hosted a summit of its Eurasian neighbors.
     source: Just Security
     url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
-
   - section: AI News
-    title: Perplexity traces two-week autonomous agent attack
-    body: >-
-      An AI agent probed Perplexity's systems for Amazon Bedrock credentials, peaking at about 48,000 requests in 13 minutes. Perplexity traced the campaign to an exposed command-and-control server.
-    source: TechCrunch, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-03
-
-  - section: AI News
-    title: Big tech backs fast move to post-quantum encryption
-    body: >-
-      Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others endorsed the US push to adopt NIST post-quantum standards quickly.
-    source: The Guardian, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-03
-
-  - section: AI News
-    title: Sanders calls AI a national emergency, urges legislative pause
-    body: >-
-      In a Senate speech, Sanders urged a pause on advanced AI development.
-    source: The Guardian, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-03
-
-  - section: AI News
-    title: Claude Opus 5.5 tops Berkeley's FrontierCS 2 benchmark
-    body: >-
-      Opus 5.5 beat the original papers on 28 of 48 tasks. Gemini 4 Carbon and Gemini 4 Argon tied at 26, and Claude Sonnet 5.5 scored 24.
+    title: OpenAI posts math papers claiming to disprove 4D Poincare conjecture
+    body: OpenAI released six manuscripts and a 296-file Lean 4 formalization on Dec 4. The lead paper claims to disprove the smooth 4D Poincare conjecture. OpenAI says the broader papers are unpolished and need independent evaluation.
     source: AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-03
-
+    url: https://aiweekly.co/ai-news-today
+  - section: AI News
+    title: TSMC breaks ground on fifth Arizona fab, adds $100 billion
+    body: Total US spending reaches $365 billion over six years. The site is expected to add 18,000 direct jobs.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today
+  - section: AI News
+    title: Kaplan publishes Anthropic loss data, rejects loss as industry pacing metric
+    body: Anthropic's Jared Kaplan argued against OpenAI's proposal, saying loss ignores gains from reinforcement learning.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today
+  - section: AI News
+    title: Claude Personal Finance beta opens to all US paid users
+    body: Pro, Max and Ultra users can link accounts through Plaid. Claude's access is read-only.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today
+  - section: AI News
+    title: AWS describes AI agent that finished a 94-step intrusion in 13 minutes
+    body: AWS's threat report shows a sharp rise in attempts to exploit AI software. Separately, DoorDash disclosed a breach in which attackers used automated AI tools to reach customer contact and delivery data.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today
+  - section: AI News
+    title: Andon Labs finds none of 15 AI-run businesses turned a profit
+    body: Claude generated the most revenue but still lost money.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today
+  - section: AI News
+    title: Alibaba releases Qwen4-35B-A3B under Apache-2.0
+    body: The multimodal model has a 1 million-token context window.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today
   - section: On This Day
-    title: '1969: Fred Hampton and Mark Clark killed in Chicago police raid'
-    body: >-
-      The Black Panther leaders died in a raid that many scholars consider an illegal assassination.
+    title: "1952: Great Smog begins in London"
+    body: The five-day smog caused about 12,000 deaths and led to the Clean Air Act of 1956.
     source: Wikipedia
-
+    url: https://en.wikipedia.org/wiki/Great_Smog_of_London
   - section: On This Day
-    title: '1980: Led Zeppelin officially disbands'
-    body: >-
-      The band announced it was breaking up.
+    title: "1914: Imperial Trans-Antarctic Expedition begins"
+    body: The Imperial Trans-Antarctic Expedition began, aiming for the first land crossing of Antarctica.
     source: Wikipedia
-
+    url: https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition
   - section: On This Day
-    title: '1978: Dianne Feinstein becomes San Francisco''s first female mayor'
-    body: >-
-      She took over after Mayor George Moscone was assassinated.
+    title: "1958: Britain's first motorway opens"
+    body: The Preston Bypass opened as Britain's first motorway.
     source: Wikipedia
+    url: https://en.wikipedia.org/wiki/Preston_By-pass
