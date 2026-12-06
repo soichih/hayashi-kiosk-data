@@ -1,44 +1,5 @@
-generated: "2026-12-06T06:31:45-05:00"
+generated: "2026-12-06T18:31:33-05:00"
 stories:
-  - section: Weather Alert
-    title: Dense fog advisory for Monroe County until 7am
-    body: >-
-      The National Weather Service has a dense fog advisory for Monroe and 38 other central and southern Indiana counties. Visibility is a quarter mile or less. Drivers should slow down, use headlights and leave extra distance.
-    when: Until Sun Dec 6, 7am
-    source: National Weather Service
-  - section: Local Events
-    title: Writers Guild reading with graphic novelist Nate Powell
-    body: >-
-      Award-winning graphic novelist Nate Powell reads from his work at the bookstore's new Kirkwood location.
-    when: Sun Dec 6
-    where: Redbud Books, 408 W. Kirkwood
-    source: Visit Bloomington
-    image: img/nate-powell.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Bingo Brunch at Cardinal Spirits
-    body: >-
-      Free bingo with prizes and community celebrity callers. Runs Sundays through Dec 27.
-    when: Sun Dec 6, 12-2pm
-    where: Cardinal Spirits
-    source: Visit Bloomington
-    image: img/bingo-brunch.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Pillar Arts Holiday Arts & Crafts Fair
-    body: >-
-      Sixth annual holiday fair, open weekends through Dec 20, including this weekend and Dec 12-13.
-    when: Weekends through Dec 20
-    where: Pillar Arts Alliance Center
-    source: Visit Bloomington
-    image: img/pillar-arts-fair.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Messiah Sing-Along
-    body: >-
-      Bloomington Chamber Singers invite singers and nonsingers to join them with a chamber orchestra.
-    when: Sun Dec 6
-    source: Visit Bloomington
   - section: Local Events
     title: Mayor's final Traveling Town Hall of 2026
     body: >-
@@ -46,21 +7,24 @@ stories:
     when: Mon Dec 7, 7-8pm
     where: St. Thomas Lutheran Church, 3800 E. Third Street
     source: City of Bloomington
+    url: https://bloomington.in.gov/news
   - section: Local Events
     title: Savoy Soirée III with the Gilbert & Sullivan Society
     body: >-
       An afternoon of Gilbert and Sullivan songs and solos from the University Gilbert & Sullivan Society.
-    when: Mon Dec 7
+    when: Mon Dec 7, afternoon
     source: Visit Bloomington
     image: img/savoy-soiree.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: YMCA Holiday Bazaar
     body: >-
-      Handcrafted gifts, including hand-knitted items. Final day is Dec 8.
-    when: Mon Dec 7 and Tue Dec 8
+      Handcrafted gifts, including hand-knitted items. Final day is Tuesday.
+    when: Mon Dec 7 - Tue Dec 8
     where: Southeast Y
     source: Visit Bloomington
+    image: img/ymca-bazaar.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Easy Honey live music
     body: >-
@@ -75,11 +39,29 @@ stories:
     where: Lennie's
     source: Visit Bloomington
   - section: Local Events
+    title: Bingo Brunch at Cardinal Spirits
+    body: >-
+      Free bingo with prizes each round and a different community celebrity caller. Sundays through Dec 27.
+    when: Sun Dec 13, 12-2pm
+    where: Cardinal Spirits
+    source: Visit Bloomington
+  - section: Local Events
     title: The Nutcracker, a contemporary take on the ballet
     body: >-
-      Tchaikovsky's score in a contemporary staging. Closes Dec 12.
+      Tchaikovsky's score in a contemporary staging from an Emmy-nominated production. Closes Dec 12.
     when: Through Sat Dec 12
     source: Visit Bloomington
+    image: img/nutcracker.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Pillar Arts Holiday Arts & Crafts Fair
+    body: >-
+      Sixth annual holiday fair, open Saturdays and Sundays through Dec 20.
+    when: Weekends through Dec 20
+    where: Pillar Arts Alliance Center
+    source: Visit Bloomington
+    image: img/pillar-arts-fair.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
     body: >-
@@ -94,12 +76,20 @@ stories:
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
+    image: img/photoreflex.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Samuel Levi Jones exhibit uses found encyclopedias and law books
+    body: >-
+      Abstract assemblages made from found printed and bound material such as encyclopedias and law books. Runs through Feb 14, 2027.
+    when: Through Feb 14, 2027
+    source: Visit Bloomington
+    image: img/samuel-levi-jones.jpg
+    image_credit: Visit Bloomington
   - section: Local News
     title: Redevelopment Commission votes Monday on 45-unit supportive housing site
     body: >-
-      On Dec 7 the commission considers a letter of intent to acquire 1499 W. Bloomfield Road. The city would convert existing space into about 45 private, lockable units with on-site case management, using an indoor modular model. Goodwill of Central & Southern Indiana would provide services, with national nonprofit DignityMoves helping design the build.
-
-      Approval is only a first step. If it passes, the mayor and Goodwill would hold a public information session. Development would run through 2027, with no opening date yet.
+      On Dec 7 the commission considers a letter of intent to acquire 1499 W. Bloomfield Road. The city would convert existing space into about 45 private, lockable units with on-site case management for people who are unsheltered.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/04/6717
   - section: Local News
@@ -107,6 +97,7 @@ stories:
     body: >-
       The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
     source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/04/6710
   - section: Local News
     title: Novo Nordisk confirms 31 job cuts at Bloomington plant
     body: >-
@@ -117,6 +108,12 @@ stories:
     body: >-
       Homeowners can apply for city funds toward stormwater management improvements on their property.
     source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/11/18/6701
+  - section: US News
+    title: Nvidia's Huang faces Senate hearing over chip smuggling to China
+    body: >-
+      Jensen Huang acknowledged AI chips had been smuggled into China and was questioned about a relationship with an alleged Chinese spy. Congress is moving toward tougher limits on chips and chipmaking equipment bound for China.
+    source: Just Security
   - section: US News
     title: Democrat flips Minnesota's 1st District, giving party 260 House seats
     body: >-
@@ -127,55 +124,30 @@ stories:
     body: >-
       A federal judge ordered the immediate release of Eva Yi Xie, arrested by ICE last month. The judge found ICE detained her without an individualized decision.
     source: Just Security
-  - section: US News
-    title: Nvidia's Huang faces Senate hearing over chip smuggling to China
-    body: >-
-      Jensen Huang acknowledged AI chips had been smuggled into China and was questioned about a relationship with an alleged Chinese spy. The Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he refuses to testify publicly.
-    source: Just Security
-  - section: US News
-    title: NIH plans to require preprint posting of funded research
-    body: >-
-      Director Jay Bhattacharya wants NIH-funded researchers to post manuscripts to public repositories when they submit to journals, before peer review. A formal policy is expected soon.
-    source: Just Security
-  - section: World News
-    title: Rubio tells NATO that Russia isn't serious about peace
-    body: >-
-      In closed-door meetings, the secretary of state called launching the war a strategic blunder and urged Europe to increase support for Ukraine.
-    source: Just Security
   - section: World News
     title: Poland warns NATO of air defense gaps after Russian missiles cross border
     body: >-
       Polish military chief Wieslaw Kukula told allied counterparts NATO lacks enough air defenses after three Russian cruise missiles entered Polish airspace.
     source: Just Security
   - section: World News
-    title: Five die in fire at Russian nuclear research center in Sarov
+    title: Haitian and Salvadoran forces secure parts of gang-held Carrefour
     body: >-
-      Russian officials said radiation levels are normal and denied a link to drone attacks.
+      El Salvador said the joint force secured a power facility and a coast guard base in the area near Port-au-Prince.
     source: Just Security
   - section: World News
     title: ICJ finds Myanmar committed genocide against the Rohingya
     body: >-
       In The Gambia v. Myanmar, the International Court of Justice found genocide through measures intended to prevent births, described as a legal first for an international court.
     source: Just Security
-  - section: World News
-    title: Haitian and Salvadoran forces secure parts of gang-held Carrefour
-    body: >-
-      El Salvador said the joint force secured a power facility and a coast guard base in the area near Port-au-Prince.
-    source: Just Security
   - section: AI News
-    title: OpenAI model's paper resolves a 1970s circuit problem
+    title: DeepSeek sets criteria for withholding its most capable models
     body: >-
-      An unreleased OpenAI model wrote a matrix-multiplication paper whose proof resolved a 1970s open problem on superlinear Boolean-circuit lower bounds. Researchers Or Zamir and Ryan Williams spotted it after publication, according to New Scientist.
-    source: AI Weekly
+      Reuters reported Dec. 3 that DeepSeek adopted a risk management policy under which it will withhold its most capable frontier models from public open-weight download.
+    source: Reuters, via search summary
   - section: AI News
     title: OpenAI's claimed disproof of 4D Poincare conjecture awaits checking
     body: >-
       OpenAI posted a 177-page manuscript on Dec 4 claiming to disprove the smooth 4D Poincare conjecture. It is one of six manuscripts and has not been independently verified.
-    source: AI Weekly
-  - section: AI News
-    title: Anthropic's Kaplan rejects pretraining loss as industry pacing metric
-    body: >-
-      Responding to a November OpenAI proposal, Kaplan argued loss misses reinforcement learning, which now drives most capability gains.
     source: AI Weekly
   - section: AI News
     title: eBay bans AI chatbot toys for children
@@ -187,28 +159,18 @@ stories:
     body: >-
       AB 1609 covers companies with over $500 million in revenue. They must connect a customer to a human within 15 minutes or schedule one within a business day, and chatbots must disclose they are AI.
     source: AI Weekly
-  - section: AI News
-    title: Cambridge AI flags all 13 kidney cancers in UK screening trial
-    body: >-
-      The RADAR model caught every confirmed case among 3,999 participants using low-dose CT, with 93.4 percent specificity.
-    source: AI Weekly
-  - section: AI News
-    title: TSMC adds $100 billion to Arizona investment
-    body: >-
-      At a Phoenix groundbreaking, TSMC raised its total Arizona commitment to $365 billion.
-    source: AI Weekly
   - section: On This Day
     title: "1989: Gunman kills 14 women at Montreal's Ecole Polytechnique"
     body: >-
-      A gunman killed 14 women at the Montreal engineering school.
-    source: Wikipedia
-  - section: On This Day
-    title: "1999: RIAA sues Napster"
-    body: >-
-      The recording industry sued the file-sharing service over alleged copyright infringement.
+      A gunman killed 14 women at the Montreal engineering school, saying he was fighting feminism.
     source: Wikipedia
   - section: On This Day
     title: "1957: First US satellite launch attempt explodes on the pad"
     body: >-
-      The first American attempt to put a satellite into orbit ended in an explosion on the launch pad.
+      The first American attempt to put a satellite into orbit ended in an explosion on the launch pad at Cape Canaveral.
+    source: Wikipedia
+  - section: On This Day
+    title: "1988: Australian Capital Territory gains self-government"
+    body: >-
+      The territory containing Canberra was granted self-government.
     source: Wikipedia
