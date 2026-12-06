@@ -1,35 +1,44 @@
-generated: "2026-12-05T18:31:50-05:00"
+generated: "2026-12-06T06:31:45-05:00"
 stories:
   - section: Weather Alert
-    title: Dense fog likely tonight across Monroe County
+    title: Dense fog advisory for Monroe County until 7am
     body: >-
-      The National Weather Service issued a special weather statement for Monroe and 38 other central and southern Indiana counties. Fog should develop this evening and last overnight, with visibility possibly down to a quarter mile in places. Expect sudden drops in visibility and allow extra travel time.
-    when: Until Sat Dec 5, 10pm
+      The National Weather Service has a dense fog advisory for Monroe and 38 other central and southern Indiana counties. Visibility is a quarter mile or less. Drivers should slow down, use headlights and leave extra distance.
+    when: Until Sun Dec 6, 7am
     source: National Weather Service
   - section: Local Events
-    title: Pierce Arrow vocal group in concert
+    title: Writers Guild reading with graphic novelist Nate Powell
     body: >-
-      Harmony-driven vocal group show with high-energy performances.
-    when: Sat Dec 5
+      Award-winning graphic novelist Nate Powell reads from his work at the bookstore's new Kirkwood location.
+    when: Sun Dec 6
+    where: Redbud Books, 408 W. Kirkwood
     source: Visit Bloomington
+    image: img/nate-powell.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
-    title: Seasons Greetings, a new holiday workplace comedy
+    title: Bingo Brunch at Cardinal Spirits
     body: >-
-      World premiere of an original office holiday comedy by Fourth Wall. Final day is Sunday.
-    when: Through Sun Dec 6
-    where: Fourth Wall
+      Free bingo with prizes and community celebrity callers. Runs Sundays through Dec 27.
+    when: Sun Dec 6, 12-2pm
+    where: Cardinal Spirits
     source: Visit Bloomington
-    image: img/seasons-greetings.jpg
-    image_credit: Fourth Wall
+    image: img/bingo-brunch.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
-    title: Holiday Pottery Market continues Sunday
+    title: Pillar Arts Holiday Arts & Crafts Fair
     body: >-
-      Handmade pottery and gifts by Pottery House students and staff, in the new Youth & Event Center.
-    when: Through Sun Dec 6
-    where: Pottery House Youth & Event Center
+      Sixth annual holiday fair, open weekends through Dec 20, including this weekend and Dec 12-13.
+    when: Weekends through Dec 20
+    where: Pillar Arts Alliance Center
     source: Visit Bloomington
-    image: img/pottery-market.jpg
-    image_credit: Pottery House
+    image: img/pillar-arts-fair.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Messiah Sing-Along
+    body: >-
+      Bloomington Chamber Singers invite singers and nonsingers to join them with a chamber orchestra.
+    when: Sun Dec 6
+    source: Visit Bloomington
   - section: Local Events
     title: Mayor's final Traveling Town Hall of 2026
     body: >-
@@ -38,19 +47,38 @@ stories:
     where: St. Thomas Lutheran Church, 3800 E. Third Street
     source: City of Bloomington
   - section: Local Events
-    title: The Nutcracker, a contemporary take on the ballet
+    title: Savoy Soirée III with the Gilbert & Sullivan Society
     body: >-
-      Tchaikovsky's score in a contemporary staging.
-    when: Through Sat Dec 12
+      An afternoon of Gilbert and Sullivan songs and solos from the University Gilbert & Sullivan Society.
+    when: Mon Dec 7
     source: Visit Bloomington
-    image: img/nutcracker.jpg
+    image: img/savoy-soiree.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Pillar Arts Holiday Arts & Crafts Fair
+    title: YMCA Holiday Bazaar
     body: >-
-      Sixth annual fair at the Pillar Arts Alliance Center, open weekends through Dec 20, including this weekend and Dec 12-13.
-    when: Weekends through Dec 20
-    where: Pillar Arts Alliance Center
+      Handcrafted gifts, including hand-knitted items. Final day is Dec 8.
+    when: Mon Dec 7 and Tue Dec 8
+    where: Southeast Y
+    source: Visit Bloomington
+  - section: Local Events
+    title: Easy Honey live music
+    body: >-
+      Doors at 7pm, show at 8pm. 21 and older.
+    when: Tue Dec 8, 8pm
+    source: Visit Bloomington
+  - section: Local Events
+    title: Bloomington Pub Quiz at Lennie's
+    body: >-
+      Free trivia, all ages. Seating at 8pm, trivia at 8:30pm, with gift cards for the top three teams. Wednesdays through Dec 30.
+    when: Wed Dec 9, 8:30pm
+    where: Lennie's
+    source: Visit Bloomington
+  - section: Local Events
+    title: The Nutcracker, a contemporary take on the ballet
+    body: >-
+      Tchaikovsky's score in a contemporary staging. Closes Dec 12.
+    when: Through Sat Dec 12
     source: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
@@ -59,24 +87,19 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-    image: img/holiday-of-lights.jpg
-    image_credit: Holiday of Lights
   - section: Local Events
     title: Photographic Reflex at the Eskenazi Museum
     body: >-
-      More than 100 works by 80 artists from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
+      More than 100 works by 80 artists spanning 150 years, from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-    image: img/photographic-reflex.jpg
-    image_credit: Eskenazi Museum of Art
   - section: Local News
     title: Redevelopment Commission votes Monday on 45-unit supportive housing site
     body: >-
-      On Dec 7 the commission considers a letter of intent to acquire 1499 W. Bloomfield Road, where the city would convert existing building space into about 45 private units using an indoor modular model. Goodwill of Central & Southern Indiana would provide services, and the nonprofit DignityMoves is advising on design.
+      On Dec 7 the commission considers a letter of intent to acquire 1499 W. Bloomfield Road. The city would convert existing space into about 45 private, lockable units with on-site case management, using an indoor modular model. Goodwill of Central & Southern Indiana would provide services, with national nonprofit DignityMoves helping design the build.
 
-
-      If approved, the mayor and Goodwill will hold a public information session. Development is expected through 2027; no cost or opening date has been given.
+      Approval is only a first step. If it passes, the mayor and Goodwill would hold a public information session. Development would run through 2027, with no opening date yet.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/04/6717
   - section: Local News
@@ -84,92 +107,108 @@ stories:
     body: >-
       The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
     source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/04/6710
   - section: Local News
     title: Novo Nordisk confirms 31 job cuts at Bloomington plant
     body: >-
       The company is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people.
     source: The Bloomingtonian
   - section: Local News
-    title: Snow Buddies volunteers sought for winter
+    title: City offers up to $4,000 for home stormwater improvements
     body: >-
-      The city is recruiting Snow Buddies volunteers and taking applications from residents who need winter assistance.
+      Homeowners can apply for city funds toward stormwater management improvements on their property.
     source: City of Bloomington
+  - section: US News
+    title: Democrat flips Minnesota's 1st District, giving party 260 House seats
+    body: >-
+      Jake Johnson won the seat even as Republican incumbent Brad Finstad requested a recount. The result gives Democrats their largest House majority since 1990.
+    source: Just Security
   - section: US News
     title: Judge orders release of Princeton PhD student held by ICE
     body: >-
-      A federal judge ordered the immediate release of Eva Yi Xie, arrested by ICE at Reagan National Airport last month. The judge found the arrest legal but said ICE violated her rights by detaining her.
+      A federal judge ordered the immediate release of Eva Yi Xie, arrested by ICE last month. The judge found ICE detained her without an individualized decision.
     source: Just Security
   - section: US News
-    title: Nvidia's Huang acknowledges chips were smuggled into China
+    title: Nvidia's Huang faces Senate hearing over chip smuggling to China
     body: >-
-      Testifying at a Senate hearing, Jensen Huang acknowledged that AI chips had been smuggled into China. Congress is moving toward tougher limits on chips and chipmaking equipment bound for China.
-    source: The Neuron
+      Jensen Huang acknowledged AI chips had been smuggled into China and was questioned about a relationship with an alleged Chinese spy. The Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he refuses to testify publicly.
+    source: Just Security
   - section: US News
-    title: MAGA Inc. spent $471 million in the midterms, ended with $3.5 million
+    title: NIH plans to require preprint posting of funded research
     body: >-
-      FEC filings show Trump's super PAC spent heavily through the midterms. Online donors gave more than $1.5 million to the Trump National Committee in the three weeks after the election.
+      Director Jay Bhattacharya wants NIH-funded researchers to post manuscripts to public repositories when they submit to journals, before peer review. A formal policy is expected soon.
     source: Just Security
   - section: World News
-    title: ICJ finds Myanmar committed genocide against the Rohingya
+    title: Rubio tells NATO that Russia isn't serious about peace
     body: >-
-      In The Gambia v. Myanmar, the International Court of Justice found genocide through measures intended to prevent births, which Just Security describes as a first for an international court.
-    source: Just Security
-  - section: World News
-    title: Salvadoran troops and Haitian forces move into gang-held Carrefour
-    body: >-
-      The operation began by sea on Wednesday and secured a power facility and coast guard headquarters in the Port-au-Prince suburb, which gangs have controlled for over two years.
+      In closed-door meetings, the secretary of state called launching the war a strategic blunder and urged Europe to increase support for Ukraine.
     source: Just Security
   - section: World News
     title: Poland warns NATO of air defense gaps after Russian missiles cross border
     body: >-
-      Polish military chief Wieslaw Kukula wrote to allied counterparts that NATO lacks enough air defense systems after three Russian cruise missiles entered Polish airspace.
+      Polish military chief Wieslaw Kukula told allied counterparts NATO lacks enough air defenses after three Russian cruise missiles entered Polish airspace.
+    source: Just Security
+  - section: World News
+    title: Five die in fire at Russian nuclear research center in Sarov
+    body: >-
+      Russian officials said radiation levels are normal and denied a link to drone attacks.
+    source: Just Security
+  - section: World News
+    title: ICJ finds Myanmar committed genocide against the Rohingya
+    body: >-
+      In The Gambia v. Myanmar, the International Court of Justice found genocide through measures intended to prevent births, described as a legal first for an international court.
+    source: Just Security
+  - section: World News
+    title: Haitian and Salvadoran forces secure parts of gang-held Carrefour
+    body: >-
+      El Salvador said the joint force secured a power facility and a coast guard base in the area near Port-au-Prince.
     source: Just Security
   - section: AI News
-    title: OpenAI claims disproof of the smooth 4D Poincare conjecture
+    title: OpenAI model's paper resolves a 1970s circuit problem
     body: >-
-      OpenAI posted a 177-page manuscript to its public math repository claiming to disprove the conjecture. It is signed only "OpenAI" and awaits independent verification.
-
-
-      Separately, New Scientist reports an unreleased OpenAI model wrote a matrix-multiplication paper whose proof also addressed a 1970s open problem on Boolean-circuit lower bounds. Two researchers found it after publication.
+      An unreleased OpenAI model wrote a matrix-multiplication paper whose proof resolved a 1970s open problem on superlinear Boolean-circuit lower bounds. Researchers Or Zamir and Ryan Williams spotted it after publication, according to New Scientist.
     source: AI Weekly
   - section: AI News
-    title: OpenAI's revenue metric shifts as run-rate stalls near $50 billion
+    title: OpenAI's claimed disproof of 4D Poincare conjecture awaits checking
     body: >-
-      Greg Brockman reportedly told staff that "time-discounted revenue" is now the north-star metric ahead of weekly users, as OpenAI prepares a 2027 IPO. The WSJ puts annual run-rate near $50 billion, about 20 percent below plan.
+      OpenAI posted a 177-page manuscript on Dec 4 claiming to disprove the smooth 4D Poincare conjecture. It is one of six manuscripts and has not been independently verified.
     source: AI Weekly
   - section: AI News
-    title: eBay bans toys that connect to AI chatbots
+    title: Anthropic's Kaplan rejects pretraining loss as industry pacing metric
     body: >-
-      The global ban follows NBC News tests in which some toys gave inappropriate or violent responses. Amazon has already delisted such toys, and New York and California have paused them.
+      Responding to a November OpenAI proposal, Kaplan argued loss misses reinforcement learning, which now drives most capability gains.
+    source: AI Weekly
+  - section: AI News
+    title: eBay bans AI chatbot toys for children
+    body: >-
+      The global ban follows NBC News tests in which some toys gave inappropriate or violent responses. Amazon has delisted such toys, and New York and California have paused them.
+    source: AI Weekly
+  - section: AI News
+    title: California law gives customers a right to a human from Jan. 1
+    body: >-
+      AB 1609 covers companies with over $500 million in revenue. They must connect a customer to a human within 15 minutes or schedule one within a business day, and chatbots must disclose they are AI.
     source: AI Weekly
   - section: AI News
     title: Cambridge AI flags all 13 kidney cancers in UK screening trial
     body: >-
-      The RADAR model caught every confirmed case among 3,999 participants, with 93.4 percent specificity, according to a Nature Health paper.
+      The RADAR model caught every confirmed case among 3,999 participants using low-dose CT, with 93.4 percent specificity.
     source: AI Weekly
   - section: AI News
-    title: California chatbot law requires human handoff from Jan. 1
+    title: TSMC adds $100 billion to Arizona investment
     body: >-
-      AB 1609 applies to companies with over $500 million in annual revenue. They must connect customers to a human within 15 minutes or schedule one within a business day, and chatbots must disclose they are AI.
+      At a Phoenix groundbreaking, TSMC raised its total Arizona commitment to $365 billion.
     source: AI Weekly
-  - section: AI News
-    title: Google releases open MedGemma 2 healthcare model
-    body: >-
-      Developers can run it on servers or offline devices to retrieve information from authorized medical records, evaluate clinical scores and answer questions from clinical guidelines.
-    source: The Neuron
   - section: On This Day
-    title: '1952: Great Smog begins in London'
+    title: "1989: Gunman kills 14 women at Montreal's Ecole Polytechnique"
     body: >-
-      The five-day smog caused about 12,000 deaths and led to the Clean Air Act of 1956.
+      A gunman killed 14 women at the Montreal engineering school.
     source: Wikipedia
   - section: On This Day
-    title: '1965: First public political demonstration in the postwar Soviet Union'
+    title: "1999: RIAA sues Napster"
     body: >-
-      The "glasnost meeting" in Moscow was the first spontaneous public political demonstration in the USSR since World War II.
+      The recording industry sued the file-sharing service over alleged copyright infringement.
     source: Wikipedia
   - section: On This Day
-    title: '1775: Henry Knox reaches Fort Ticonderoga'
+    title: "1957: First US satellite launch attempt explodes on the pad"
     body: >-
-      Knox arrived to arrange hauling 60 tons of artillery to support the siege of Boston.
+      The first American attempt to put a satellite into orbit ended in an explosion on the launch pad.
     source: Wikipedia
