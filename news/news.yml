@@ -1,4 +1,4 @@
-generated: "2026-12-06T18:31:33-05:00"
+generated: "2026-12-07T06:31:41-05:00"
 stories:
   - section: Local Events
     title: Mayor's final Traveling Town Hall of 2026
@@ -7,24 +7,14 @@ stories:
     when: Mon Dec 7, 7-8pm
     where: St. Thomas Lutheran Church, 3800 E. Third Street
     source: City of Bloomington
-    url: https://bloomington.in.gov/news
+    url: https://bloomington.in.gov/news/2026/11/18/6703
   - section: Local Events
-    title: Savoy Soirée III with the Gilbert & Sullivan Society
+    title: YMCA Holiday Bazaar ends Tuesday
     body: >-
-      An afternoon of Gilbert and Sullivan songs and solos from the University Gilbert & Sullivan Society.
-    when: Mon Dec 7, afternoon
-    source: Visit Bloomington
-    image: img/savoy-soiree.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: YMCA Holiday Bazaar
-    body: >-
-      Handcrafted gifts, including hand-knitted items. Final day is Tuesday.
-    when: Mon Dec 7 - Tue Dec 8
+      Handcrafted gifts, including hand-knitted items.
+    when: Through Tue Dec 8
     where: Southeast Y
     source: Visit Bloomington
-    image: img/ymca-bazaar.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Easy Honey live music
     body: >-
@@ -34,33 +24,70 @@ stories:
   - section: Local Events
     title: Bloomington Pub Quiz at Lennie's
     body: >-
-      Free trivia, all ages. Seating at 8pm, trivia at 8:30pm, with gift cards for the top three teams. Wednesdays through Dec 30.
+      Free trivia, all ages. Seating at 8pm, trivia at 8:30pm, with $50, $25 and $15 gift cards for the top three teams. $10 off bottles of wine.
     when: Wed Dec 9, 8:30pm
     where: Lennie's
     source: Visit Bloomington
   - section: Local Events
-    title: Bingo Brunch at Cardinal Spirits
+    title: Stationery Club meetup for junk journaling and letter writing
     body: >-
-      Free bingo with prizes each round and a different community celebrity caller. Sundays through Dec 27.
-    when: Sun Dec 13, 12-2pm
-    where: Cardinal Spirits
+      Monthly drop-in for junk journaling, letter writing and crafts.
+    when: Wed Dec 9, 5-7pm
+    where: Cook Center for Public Arts and Humanities
     source: Visit Bloomington
   - section: Local Events
-    title: The Nutcracker, a contemporary take on the ballet
+    title: Straight No Chaser holiday concert
     body: >-
-      Tchaikovsky's score in a contemporary staging from an Emmy-nominated production. Closes Dec 12.
-    when: Through Sat Dec 12
-    source: Visit Bloomington
-    image: img/nutcracker.jpg
+      The IU-born a cappella group brings its Making Spirits Bright tour home.
+    when: Thu Dec 10, 7:30pm
+    where: IU Auditorium
+    source: IU Auditorium
+    url: https://www.iuauditorium.com/events/detail/snc-2026
+    image: img/straight-no-chaser.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Pillar Arts Holiday Arts & Crafts Fair
+    title: Annie opens at Constellation Stage & Screen
     body: >-
-      Sixth annual holiday fair, open Saturdays and Sundays through Dec 20.
-    when: Weekends through Dec 20
-    where: Pillar Arts Alliance Center
+      The musical runs from Dec 10 through Jan 3 at Waldron Auditorium.
+    when: Opens Thu Dec 10
+    where: Waldron Auditorium
     source: Visit Bloomington
-    image: img/pillar-arts-fair.jpg
+    image: img/annie.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Winter at the Museum
+    body: >-
+      Festive evening of crafts, including decorating a wreath or dreidel, with food and live music.
+    when: Thu Dec 10
+    where: IU Eskenazi Museum of Art
+    source: Visit Bloomington
+    image: img/winter-museum.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: 20th Annual Bloomington Christmas Sing-Along
+    body: >-
+      Family-friendly carol sing-along. Doors open at 6:30pm.
+    when: Fri Dec 11
+    where: Trinity Reformed Church, 2401 S. Endwright Rd.
+    source: Visit Bloomington
+    image: img/christmas-sing-along.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Bloomington Poetry Slam
+    body: >-
+      Open mic for local artists and writers, followed by a competitive slam.
+    when: Fri Dec 11
+    source: Visit Bloomington
+    image: img/poetry-slam.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Photographic Reflex at the Eskenazi Museum
+    body: >-
+      More than 100 works by 80 artists spanning 150 years, from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
+    when: Through Dec 20
+    where: Eskenazi Museum of Art
+    source: Visit Bloomington
+    image: img/photographic-reflex.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
@@ -69,27 +96,10 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-  - section: Local Events
-    title: Photographic Reflex at the Eskenazi Museum
-    body: >-
-      More than 100 works by 80 artists spanning 150 years, from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
-    when: Through Dec 20
-    where: Eskenazi Museum of Art
-    source: Visit Bloomington
-    image: img/photoreflex.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Samuel Levi Jones exhibit uses found encyclopedias and law books
-    body: >-
-      Abstract assemblages made from found printed and bound material such as encyclopedias and law books. Runs through Feb 14, 2027.
-    when: Through Feb 14, 2027
-    source: Visit Bloomington
-    image: img/samuel-levi-jones.jpg
-    image_credit: Visit Bloomington
   - section: Local News
-    title: Redevelopment Commission votes Monday on 45-unit supportive housing site
+    title: Redevelopment Commission takes up 45-unit supportive housing site today
     body: >-
-      On Dec 7 the commission considers a letter of intent to acquire 1499 W. Bloomfield Road. The city would convert existing space into about 45 private, lockable units with on-site case management for people who are unsheltered.
+      The commission considers a letter of intent to acquire 1499 W. Bloomfield Road. The city would convert existing building space into about 45 private, lockable units for people who are unsheltered, with on-site case management.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/04/6717
   - section: Local News
@@ -103,22 +113,13 @@ stories:
     body: >-
       The company is eliminating 31 positions at its Bloomington manufacturing site, which employs more than 1,300 people.
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/02/novo-nordisk-confirms-31-job-cuts-at-bloomington-manufacturing-site/
   - section: Local News
     title: City offers up to $4,000 for home stormwater improvements
     body: >-
       Homeowners can apply for city funds toward stormwater management improvements on their property.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/11/18/6701
-  - section: US News
-    title: Nvidia's Huang faces Senate hearing over chip smuggling to China
-    body: >-
-      Jensen Huang acknowledged AI chips had been smuggled into China and was questioned about a relationship with an alleged Chinese spy. Congress is moving toward tougher limits on chips and chipmaking equipment bound for China.
-    source: Just Security
-  - section: US News
-    title: Democrat flips Minnesota's 1st District, giving party 260 House seats
-    body: >-
-      Jake Johnson won the seat even as Republican incumbent Brad Finstad requested a recount. The result gives Democrats their largest House majority since 1990.
-    source: Just Security
   - section: US News
     title: Judge orders release of Princeton PhD student held by ICE
     body: >-
@@ -130,47 +131,47 @@ stories:
       Polish military chief Wieslaw Kukula told allied counterparts NATO lacks enough air defenses after three Russian cruise missiles entered Polish airspace.
     source: Just Security
   - section: World News
-    title: Haitian and Salvadoran forces secure parts of gang-held Carrefour
-    body: >-
-      El Salvador said the joint force secured a power facility and a coast guard base in the area near Port-au-Prince.
-    source: Just Security
-  - section: World News
     title: ICJ finds Myanmar committed genocide against the Rohingya
     body: >-
       In The Gambia v. Myanmar, the International Court of Justice found genocide through measures intended to prevent births, described as a legal first for an international court.
     source: Just Security
   - section: AI News
-    title: DeepSeek sets criteria for withholding its most capable models
+    title: Blue Origin raises over $10 billion at a roughly $140 billion valuation
     body: >-
-      Reuters reported Dec. 3 that DeepSeek adopted a risk management policy under which it will withhold its most capable frontier models from public open-weight download.
-    source: Reuters, via search summary
+      Coatue co-led the round, and Jeff Bezos contributed $2 billion. Amazon, Nvidia and OpenAI also invested. The money is partly earmarked for a proposed orbital AI data-center constellation.
+    source: CNBC, via AI Weekly
   - section: AI News
-    title: OpenAI's claimed disproof of 4D Poincare conjecture awaits checking
+    title: DatologyAI raises $100 million at a $1 billion valuation
     body: >-
-      OpenAI posted a 177-page manuscript on Dec 4 claiming to disprove the smooth 4D Poincare conjecture. It is one of six manuscripts and has not been independently verified.
+      The startup filters pretraining data for frontier labs. Bain Capital Ventures and NEA co-led the Series B.
     source: AI Weekly
   - section: AI News
-    title: eBay bans AI chatbot toys for children
+    title: Meta open-sources Mini-Frontier-Lab benchmark for AI research agents
     body: >-
-      The global ban follows NBC News tests in which some toys gave inappropriate or violent responses. Amazon has delisted such toys, and New York and California have paused them.
+      The MIT-licensed benchmark has 29 tasks covering pretraining, reinforcement learning, agents and alignment. The top agent cleared 3.4 percent.
     source: AI Weekly
   - section: AI News
-    title: California law gives customers a right to a human from Jan. 1
+    title: South Korea's national AI data center breached through an Nvidia GPU driver flaw
     body: >-
-      AB 1609 covers companies with over $500 million in revenue. They must connect a customer to a human within 15 minutes or schedule one within a business day, and chatbots must disclose they are AI.
+      Operator NHN Cloud said an attacker escaped a container and reached hypervisors hosting customer virtual machines. The intrusion began Nov. 29. A leak of personal data has not been confirmed.
+    source: AI Weekly
+  - section: AI News
+    title: Tencent claims its Hy4 model solved 65 open math problems
+    body: >-
+      Tencent released the weights and 416 reasoning traces under Apache 2.0. The results are self-evaluated and await independent verification.
     source: AI Weekly
   - section: On This Day
-    title: "1989: Gunman kills 14 women at Montreal's Ecole Polytechnique"
+    title: '1988: Earthquake in Armenia kills at least 25,000'
     body: >-
-      A gunman killed 14 women at the Montreal engineering school, saying he was fighting feminism.
+      A magnitude-6.8 earthquake struck the Spitak region of Armenia.
     source: Wikipedia
   - section: On This Day
-    title: "1957: First US satellite launch attempt explodes on the pad"
+    title: '1995: Galileo spacecraft reaches Jupiter'
     body: >-
-      The first American attempt to put a satellite into orbit ended in an explosion on the launch pad at Cape Canaveral.
+      The probe arrived about six years after Space Shuttle Atlantis launched it.
     source: Wikipedia
   - section: On This Day
-    title: "1988: Australian Capital Territory gains self-government"
+    title: '2015: Akatsuki enters orbit around Venus'
     body: >-
-      The territory containing Canberra was granted self-government.
+      The Japanese probe made it into orbit five years after an earlier attempt failed.
     source: Wikipedia
