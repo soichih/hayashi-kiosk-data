@@ -1,4 +1,4 @@
-generated: "2026-12-07T06:31:41-05:00"
+generated: "2026-12-07T18:32:17-05:00"
 stories:
   - section: Local Events
     title: Mayor's final Traveling Town Hall of 2026
@@ -9,17 +9,17 @@ stories:
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/11/18/6703
   - section: Local Events
+    title: Easy Honey live music
+    body: >-
+      Doors at 7pm, show at 8pm. 21 and older.
+    when: Tue Dec 8, 8pm
+    source: Visit Bloomington
+  - section: Local Events
     title: YMCA Holiday Bazaar ends Tuesday
     body: >-
       Handcrafted gifts, including hand-knitted items.
     when: Through Tue Dec 8
     where: Southeast Y
-    source: Visit Bloomington
-  - section: Local Events
-    title: Easy Honey live music
-    body: >-
-      Doors at 7pm, show at 8pm. 21 and older.
-    when: Tue Dec 8, 8pm
     source: Visit Bloomington
   - section: Local Events
     title: Bloomington Pub Quiz at Lennie's
@@ -31,9 +31,15 @@ stories:
   - section: Local Events
     title: Stationery Club meetup for junk journaling and letter writing
     body: >-
-      Monthly drop-in for junk journaling, letter writing and crafts.
+      Final meetup of the year for junk journaling, letter writing and stationery crafts.
     when: Wed Dec 9, 5-7pm
     where: Cook Center for Public Arts and Humanities
+    source: Visit Bloomington
+  - section: Local Events
+    title: Jeremy Denk returns for a guest alumnus piano recital
+    body: >-
+      The IU alumnus and pianist plays a Jacobs School of Music recital.
+    when: Wed Dec 9
     source: Visit Bloomington
   - section: Local Events
     title: Straight No Chaser holiday concert
@@ -48,7 +54,7 @@ stories:
   - section: Local Events
     title: Annie opens at Constellation Stage & Screen
     body: >-
-      The musical runs from Dec 10 through Jan 3 at Waldron Auditorium.
+      The musical runs from Dec 10 through Jan 3.
     when: Opens Thu Dec 10
     where: Waldron Auditorium
     source: Visit Bloomington
@@ -57,11 +63,19 @@ stories:
   - section: Local Events
     title: Winter at the Museum
     body: >-
-      Festive evening of crafts, including decorating a wreath or dreidel, with food and live music.
+      Festive evening of crafts, including decorating a wreath or dreidel, with food, drink and live music.
     when: Thu Dec 10
     where: IU Eskenazi Museum of Art
     source: Visit Bloomington
     image: img/winter-museum.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Parlor Music with Sounds From the Black Hole
+    body: >-
+      Experimental world music and audiovisual performance by Sitar Outreach Ministry and Black Sink. Family friendly.
+    when: Thu Dec 10
+    source: Visit Bloomington
+    image: img/parlor-music.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: 20th Annual Bloomington Christmas Sing-Along
@@ -70,16 +84,12 @@ stories:
     when: Fri Dec 11
     where: Trinity Reformed Church, 2401 S. Endwright Rd.
     source: Visit Bloomington
-    image: img/christmas-sing-along.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Bloomington Poetry Slam
     body: >-
       Open mic for local artists and writers, followed by a competitive slam.
     when: Fri Dec 11
     source: Visit Bloomington
-    image: img/poetry-slam.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Photographic Reflex at the Eskenazi Museum
     body: >-
@@ -87,8 +97,6 @@ stories:
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-    image: img/photographic-reflex.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
     body: >-
@@ -121,19 +129,49 @@ stories:
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/11/18/6701
   - section: US News
+    title: Nidal Hasan executed by firing squad
+    body: >-
+      Hasan, who killed 13 people at Fort Hood in 2009, was executed Saturday after the Supreme Court declined to block it.
+    source: Just Security
+  - section: US News
+    title: Bolton sentenced to six months for mishandling classified information
+    body: >-
+      John Bolton was also fined $2.25 million.
+    source: Just Security
+  - section: US News
+    title: Mike Waltz named White House press secretary
+    body: >-
+      Waltz starts Jan. 1, 2027.
+    source: Just Security
+  - section: US News
     title: Judge orders release of Princeton PhD student held by ICE
     body: >-
       A federal judge ordered the immediate release of Eva Yi Xie, arrested by ICE last month. The judge found ICE detained her without an individualized decision.
+    source: Just Security
+  - section: World News
+    title: Israel says it killed Hamas military wing leader in Gaza City strike
+    body: >-
+      The Israeli military said the strike killed Nafez Sabih. Gaza's Hamas-run health ministry said six people died in the strike.
+    source: Just Security
+  - section: World News
+    title: Russian attacks kill at least 12 in Ukraine
+    body: >-
+      Ukrainian officials said the overnight strikes killed at least 12 people and that the Kaniv hydroelectric plant was a primary target. Zelenskyy urged the US to apply more economic and military pressure on Russia.
+    source: Just Security
+  - section: World News
+    title: US F-16 crashes near Strait of Hormuz after friendly fire
+    body: >-
+      CENTCOM said the pilot ejected and is in good condition. Separately, President Trump suggested large-scale strikes on Iran could resume soon, while Iran's president said Tehran is ready for dialogue.
     source: Just Security
   - section: World News
     title: Poland warns NATO of air defense gaps after Russian missiles cross border
     body: >-
       Polish military chief Wieslaw Kukula told allied counterparts NATO lacks enough air defenses after three Russian cruise missiles entered Polish airspace.
     source: Just Security
-  - section: World News
-    title: ICJ finds Myanmar committed genocide against the Rohingya
+  - section: AI News
+    title: OpenAI and Anthropic jointly confirm weaknesses in some internet encryption
     body: >-
-      In The Gambia v. Myanmar, the International Court of Justice found genocide through measures intended to prevent births, described as a legal first for an international court.
+      Researchers at both companies independently found mathematical weaknesses in some encryption used on the internet. The companies say new quantum-resistant standards are unaffected.
     source: Just Security
   - section: AI News
     title: Blue Origin raises over $10 billion at a roughly $140 billion valuation
@@ -151,11 +189,6 @@ stories:
       The MIT-licensed benchmark has 29 tasks covering pretraining, reinforcement learning, agents and alignment. The top agent cleared 3.4 percent.
     source: AI Weekly
   - section: AI News
-    title: South Korea's national AI data center breached through an Nvidia GPU driver flaw
-    body: >-
-      Operator NHN Cloud said an attacker escaped a container and reached hypervisors hosting customer virtual machines. The intrusion began Nov. 29. A leak of personal data has not been confirmed.
-    source: AI Weekly
-  - section: AI News
     title: Tencent claims its Hy4 model solved 65 open math problems
     body: >-
       Tencent released the weights and 416 reasoning traces under Apache 2.0. The results are self-evaluated and await independent verification.
@@ -171,7 +204,7 @@ stories:
       The probe arrived about six years after Space Shuttle Atlantis launched it.
     source: Wikipedia
   - section: On This Day
-    title: '2015: Akatsuki enters orbit around Venus'
+    title: '1972: Martin Bormann''s remains found in Berlin'
     body: >-
-      The Japanese probe made it into orbit five years after an earlier attempt failed.
+      Construction workers found the remains near Lehrter Station, ending a decades-long search for the Nazi official convicted in absentia at Nuremberg.
     source: Wikipedia
