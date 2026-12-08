@@ -1,4 +1,4 @@
-generated: "2026-12-08T06:32:39-05:00"
+generated: "2026-12-08T18:31:57-05:00"
 stories:
   - section: Local Events
     title: Easy Honey live music tonight
@@ -6,15 +6,6 @@ stories:
     when: Tue Dec 8, 8pm
     source: Visit Bloomington
     url: https://www.visitbloomington.com/event/easy-honey/60040/
-  - section: Local Events
-    title: Stationery Club meetup for junk journaling and letter writing
-    body: Final meetup of the year for junk journaling, letter writing and stationery crafts.
-    when: Wed Dec 9, 5-7pm
-    where: Cook Center for Public Arts and Humanities
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/december-bloomington-stationery-club-meetup/60139/
-    image: img/stationery-club.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Bloomington Pub Quiz at Lennie's
     body: Free trivia, all ages. Seating at 8pm, trivia at 8:30pm, with gift cards for the top three teams. $10 off bottles of wine.
@@ -58,6 +49,13 @@ stories:
     image: img/parlor-music.jpg
     image_credit: Visit Bloomington
   - section: Local Events
+    title: Benedetta screening with Q&A
+    body: Film about a 17th-century Tuscan nun, followed by a Q&A.
+    when: Thu Dec 10
+    source: Visit Bloomington
+    image: img/benedetta.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
     title: Free live holiday music at Cardinal Spirits
     body: Thursday-night holiday music runs through Dec 31.
     when: Thursdays through Dec 31
@@ -74,28 +72,11 @@ stories:
     image: img/christmas-singalong.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Bloomington Poetry Slam
-    body: Open mic for local artists and writers, followed by a competitive slam.
-    when: Fri Dec 11
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/bloomington-poetry-slam/60336/
-    image: img/poetry-slam.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Charlie Jesseph Trio concert
-    body: Bloomington singer-songwriter blends acoustic soul, folk and R&B in a family-friendly show.
-    when: Fri Dec 11
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/charlie-jesseph-trio-concert/60306/
-    image: img/charlie-jesseph.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
     title: Photographic Reflex at the Eskenazi Museum
     body: More than 100 works by 80 artists spanning 150 years, from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/the-photographic-reflex%3a-the-lee-marks-and-john-c-deprez-jr-collection/60101/
   - section: Local Events
     title: Holiday of Lights drive-through display
     body: Drive-through display of thousands of Christmas lights, running through Jan 2.
@@ -103,87 +84,119 @@ stories:
     where: Monroe County Fairgrounds
     source: Visit Bloomington
   - section: Local News
+    title: Redevelopment Commission approves letter of intent for 45-unit supportive housing
+    body: The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space, with shared restrooms, meals and common areas, aiming for a 2027 opening. A purchase agreement, Council approval and construction funding are still ahead. A public information session is Dec. 14 at 4:30pm at the Monroe County History Center, 202 E. 6th Street.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/08/6719
+  - section: Local News
+    title: Two found dead in Lost River after search for missing 6-year-old
+    body: Indiana State Police said the bodies of the missing child and a family member were found in the Lost River in Orange County on Tuesday morning. The child was last seen Sunday night. Police say foul play is not suspected, but the investigation is continuing.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/08/bodies-of-missing-6-year-old-and-family-member-found-in-lost-river/
+  - section: Local News
+    title: Bryce Greene announces 2027 run for Bloomington council at-large seat
+    body: The doctoral student and community organizer will run in the Democratic primary, focusing on housing investment, restoring transit funding and expanding public services.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/08/bryce-greene-announces-2027-bid-for-bloomington-city-council-at-large-seat/
+  - section: Local News
+    title: Late collector's Beatles records head to Bloomington auction in January
+    body: More than 1,000 lots of Beatles and classic rock records and memorabilia, collected over nearly 40 years, sell Jan. 21-22, 2027, online and with in-person bidding Jan. 22 at 701 Ransom Lane. Highlights include a first-state "butcher cover" Yesterday and Today LP and a set of 1964 Remco Beatles dolls.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/08/late-collectors-beatles-records-memorabilia-headed-to-auction-in-bloomington/
+  - section: Local News
     title: Downtown parking free Dec. 18-25
     body: Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25, including the Dec. 24-25 city holidays. All other parking regulations stay in effect, and citations will still be issued for violations.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
-    title: City pursues 45-unit interim supportive housing on West Bloomfield Road
-    body: The Redevelopment Commission took up a letter of intent Monday to acquire 1499 W. Bloomfield Road. The city plans to convert existing building space into about 45 private, lockable units for people who are unsheltered, with on-site case management.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/04/6717
-  - section: Local News
     title: City offers four Dodds Street lots for housing at $41,000 each
     body: The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/04/6710
-  - section: Local News
-    title: Pedestrian airlifted to Indianapolis after SUV strike in Lyons
-    body: A pedestrian was flown to an Indianapolis hospital after being hit by an SUV Monday night in Lyons, in Greene County.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/07/pedestrian-flown-to-indianapolis-hospital-after-being-struck-by-suv-in-greene-county/
-  - section: Local News
-    title: City offers up to $4,000 for home stormwater improvements
-    body: Homeowners can apply for city funds toward stormwater management improvements on their property.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/11/18/6701
   - section: US News
-    title: Hasan executed by firing squad, Bolton sentenced to six months
-    body: Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed Saturday after the Supreme Court denied a request to block it. Separately, former national security adviser John Bolton was sentenced to six months in prison for mishandling classified information.
+    title: Pentagon memo says Ukraine aid and European troops at risk if shutdown deadline is missed
+    body: A draft Pentagon memo reported by Politico says Defense Secretary Pete Hegseth could end Ukraine aid and pull troops from Europe if Congress misses Friday's shutdown deadline. Trump separately threatened to move troops from several regions.
     source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: US News
-    title: Nvidia's Huang to appear before House Intelligence Committee Dec. 10
-    body: The committee chair said Jensen Huang will testify Thursday. A transcript of his closed-door testimony was released, and the Energy Secretary said Huang's security clearance was revoked days after he resigned as Nvidia CEO on Nov. 12.
+    title: Navy reports 14 carrier-group suicides in 2026
+    body: The Navy told Congress that 14 sailors across nine carrier strike groups died by suicide this year and 124 attempted. Eight of the deaths and 59 of the attempts were in groups deployed to the Middle East for Iran operations.
+    source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
+  - section: US News
+    title: 'Measles deaths: states count 17 this year, federal officials 12'
+    body: State health departments and federal officials disagree on the count. A public health council defined what qualifies as a measles death and said state health officials should make the call.
+    source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
+  - section: US News
+    title: Vance defends Nvidia's Huang ahead of Thursday House hearing
+    body: The vice president said there is no evidence Jensen Huang jeopardized national security and that he is not under investigation. Huang is scheduled to appear before the House Intelligence Committee Thursday, Dec. 10.
     when: Thu Dec 10
     source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: US News
     title: Mike Waltz named White House press secretary
     body: Trump named the U.N. ambassador to the post, starting Jan. 1, 2027.
     source: Just Security
-  - section: US News
-    title: ICE officer shoots Honduran immigrant in San Antonio
-    body: Jose Marcos is in stable condition. DHS says he fought with officers, while four witnesses told the Washington Post the officer fired from about 40 feet away as he fled.
+  - section: World News
+    title: Zelenskyy in Finland as Russian attacks continue
+    body: Zelenskyy said he does not consider Trump a friend. He is meeting Finnish President Alexander Stubb and attending a summit on funding civilian shelters.
     source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
+  - section: World News
+    title: Pakistan says airstrikes in Afghanistan killed more than three dozen militants
+    body: Pakistan linked the militants to an attack on the Reko Diq copper-gold mine that killed eight people. Afghanistan says three of its security personnel died.
+    source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
+  - section: World News
+    title: UN agencies seek $37 billion for humanitarian crises in 2027
+    body: Separately, the Security Council condemned attacks on medical facilities and staff in a 13-0 vote, with the US and Russia abstaining.
+    source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
+  - section: World News
+    title: China denies testing weapons in space
+    body: China's Defense Ministry rejected US claims after a US commander said China used a space-based weapon to intercept a missile.
+    source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: World News
     title: Iran says it is ready for dialogue as Trump hints strikes could resume
-    body: Iranian President Masoud Pezeshkian said Tehran is open to talks with the US. Trump suggested large-scale strikes could come soon. Separately, US Central Command said friendly fire downed an F-16 near the Strait of Hormuz; the pilot ejected and is in good condition.
+    body: Iran's foreign minister said the main problem with the US is lack of trust. The US Treasury also removed eight Iran-linked tankers from its sanctions list.
     source: Just Security
-  - section: World News
-    title: Israel says it killed Hamas military wing leader in Gaza City strike
-    body: The Israeli military said the strike killed Nafez Sabih. Gaza's Hamas-run health ministry said six people died. A Board of Peace official said an international stabilization force should enter Gaza within 30 to 60 days.
-    source: Just Security
-  - section: World News
-    title: Russian attacks kill at least 12 in Ukraine
-    body: Ukrainian officials said the Kaniv hydroelectric plant was a primary target. Zelenskyy urged the US to increase sanctions and air defense supplies. CIA Director John Ratcliffe said Putin plans to continue the war through winter.
-    source: Just Security
-  - section: World News
-    title: Gambia's Barrow wins third term
-    body: President Adama Barrow took about 39 percent of the vote to about 34 percent for main opponent Ousainou Darboe. Turnout was around 69 percent.
-    source: Just Security
-  - section: World News
-    title: US commander says China used a space-based weapon to intercept a missile
-    body: Adm. Samuel Paparo Jr. said it was the first such use. China has not acknowledged the test.
-    source: Just Security
+    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: AI News
-    title: NSA weighs limits on AI cryptography research
-    body: CNBC reports Google, OpenAI and Anthropic paused AI-powered cryptography research at the agency's request. The NSA is drafting rules on security clearances, limits on commercial users probing algorithms, and first-look rights on significant findings.
-    source: CNBC, via AI Weekly
+    title: BBC gets bomb-making instructions from Grok and Gemini
+    body: Reporters used publicly known jailbreak techniques to get both chatbots to explain bomb-making. Specialists then built and detonated a device at a controlled site. Google says it tests to strict safety standards, and xAI did not respond.
+    source: BBC, via AI Weekly
+    url: https://aiweekly.co/alerts/grok-and-gemini-gave-bbc-viable-bomb-making-instructions
+  - section: AI News
+    title: Anthropic trial finds Claude Code raised project starts 14% but not papers
+    body: 400 social-science researchers had Claude Code for six months. They began 14% more empirical projects but submitted no more papers, and an automated grader rated their output no better than the control group's.
+    source: Anthropic, via AI Weekly
+    url: https://aiweekly.co/alerts/anthropic-rct-claude-code-raises-project-starts-14-not-papers
+  - section: AI News
+    title: Microsoft's AI agents log hundreds of Windows vulnerabilities
+    body: Microsoft built AI agents into its Windows build-and-test pipeline. The digest reports 266 CVEs, 196 rated critical or high, though its headline says 225. All have been patched.
+    source: Help Net Security, via AI Weekly
+    url: https://aiweekly.co/alerts/microsoft-hyenas-agents-log-225-new-windows-cves-in-build-pipeline
+  - section: AI News
+    title: Google ships A2UI 1.0, and Atlassian adds it to Jira
+    body: The open protocol lets AI agents reply with interactive elements such as forms and charts. Version 1.0 adds two-way remote procedure calls, with SDKs for Python, TypeScript and Dart.
+    source: InfoQ, via AI Weekly
+    url: https://aiweekly.co/alerts/google-ships-a2ui-10-atlassian-wires-protocol-into-jira
+  - section: AI News
+    title: Cohere releases open-weight speech recognition models
+    body: Transcribe 2 (2B) and the 450M Nano support 14 languages. Cohere claims a 4.39% word-error rate on seven English datasets and the top spot on Hugging Face's Open ASR leaderboard.
+    source: TechCrunch, via AI Weekly
+    url: https://aiweekly.co/alerts/cohere-opens-transcribe-2-2b-and-nano-450m-asr-models-claims-win-over
+  - section: AI News
+    title: Apple Watch AI features draw New Hampshire privacy review
+    body: The state's Department of Justice is reviewing Live Rewind and Siri Recap. In tests, the Watch captured conversations the wearer wasn't part of.
+    source: 404 Media, via AI Weekly
+    url: https://aiweekly.co/alerts/apple-watchs-always-listening-ai-draws-state-ag-scrutiny
   - section: AI News
     title: Harvard study finds only 2.9% of US consumers pay for AI
-    body: A Harvard Business School working paper found annual retention at OpenAI, Anthropic, Google and xAI of 20 to 45 percent, versus a 91 percent median for business software. The authors estimate a 10 percent price rise would cut demand by 46 percent.
+    body: A Harvard Business School working paper found annual retention at OpenAI, Anthropic, Google and xAI of 20 to 45 percent, versus a 91 percent median for business software.
     source: Fortune, via AI Weekly
-  - section: AI News
-    title: YouTube to exclude fully AI-generated music from subscription payouts
-    body: YouTube will also launch a singing-voice likeness detection tool for artists. Tidal takes a similar step Dec 9, removing an estimated 29 million tracks.
-    source: The Verge, via AI Weekly
-  - section: AI News
-    title: AI app builder Anything shuts down a year after $100M round
-    body: The AI app editor is disabled Dec 11 and hosting ends Jan 4. Users have until March 4 to export projects or move them to Replit.
-    source: TechCrunch, via AI Weekly
-  - section: AI News
-    title: Meta's new benchmark finds top coding agent clears just 3.4 percent
-    body: The 29-task Mini-Frontier-Lab benchmark covers end-to-end AI training work. The best entry passed Meta's reference bar in 2 of 58 trials.
-    source: AI Weekly
   - section: On This Day
     title: '1980: John Lennon shot outside the Dakota'
     body: The former Beatle was fatally shot outside his New York City residence.
@@ -191,6 +204,10 @@ stories:
   - section: On This Day
     title: '1991: Belovezha Accords dissolve the Soviet Union'
     body: Leaders of Belarus, Russia and Ukraine signed the accords, creating the Commonwealth of Independent States.
+    source: Wikipedia
+  - section: On This Day
+    title: '2024: Assad government falls in Syria'
+    body: The Syrian civil war ended when Bashar al-Assad's Ba'ath Party gave up power to the opposition.
     source: Wikipedia
   - section: On This Day
     title: '2013: Metallica plays Antarctica'
