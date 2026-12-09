@@ -1,11 +1,5 @@
-generated: "2026-12-09T06:32:00-05:00"
+generated: "2026-12-09T18:32:13-05:00"
 stories:
-  - section: Local Events
-    title: Stationery Club meetup for junk journaling and letter writing
-    body: Final meetup of the year for junk journaling, letter writing and stationery crafts.
-    when: Wed Dec 9, 5-7pm
-    where: Cook Center for Public Arts and Humanities
-    source: Visit Bloomington
   - section: Local Events
     title: Bloomington Pub Quiz at Lennie's
     body: Free trivia, all ages. Seating at 8pm, trivia at 8:30pm. $10 off bottles of wine.
@@ -101,11 +95,6 @@ stories:
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
-    title: City awards $55,000 to 17 local arts organizations
-    body: Bloomington announced the grants on Dec. 1.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/01/6709
-  - section: Local News
     title: Redevelopment Commission approves 45-unit supportive housing letter of intent
     body: The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space for people who are unsheltered.
     source: City of Bloomington
@@ -121,6 +110,18 @@ stories:
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/08/late-collectors-beatles-records-memorabilia-headed-to-auction-in-bloomington/
   - section: US News
+    title: Senate rejects 50-49 bid to block Saudi nuclear cooperation deal
+    body: Democrats tried to block the Trump administration's nuclear cooperation agreement with Saudi Arabia and fell one vote short.
+    source: Just Security
+  - section: US News
+    title: Senate Democrats call for an independent commission on the Iran war
+    body: Sen. Adam Schiff and other Democrats want a panel modeled on the 9/11 Commission. Treasury Secretary Scott Bessent said the US naval blockade will soon stop Iran from selling oil.
+    source: Just Security
+  - section: US News
+    title: EEOC votes 2-1 to end workforce race and gender data reporting
+    body: The Republican-led commission voted to eliminate the EEO-1 report, which employers with at least 100 employees have filed since 1966.
+    source: Just Security
+  - section: US News
     title: Pentagon memo says Ukraine aid and European troops at risk if shutdown deadline is missed
     body: Hegseth reportedly threatened to end Ukraine aid and withdraw troops from Europe if Congress misses Friday's shutdown deadline. Trump said troops could also move from Asia, Africa and elsewhere.
     source: Just Security
@@ -129,66 +130,50 @@ stories:
     body: Vice President Vance defended Jensen Huang, saying there is no evidence he jeopardized national security.
     when: Thu Dec 10
     source: Just Security
-  - section: US News
-    title: New York Times sues SpaceX's AI unit over Grok
-    body: The suit, filed Dec. 7 in San Francisco federal court, alleges Grok reproduces Times articles and retrieves paywalled content.
-    source: Just Security
-  - section: US News
-    title: OPM introduces standard nondisclosure agreement for federal employees
-    body: The agreement is aimed at preventing leaks to the media.
-    source: Just Security
-  - section: US News
-    title: 'Measles deaths: states count 17 this year, federal officials 12'
-    body: State health departments and federal officials disagree on the count.
+  - section: World News
+    title: Houthi strike hits base of Riyadh's Kingdom Tower, injuring 13
+    body: Saudi authorities confirmed the aerial attack by the Iran-aligned group, which had threatened the tower in retaliation for Saudi strikes in Yemen.
     source: Just Security
   - section: World News
-    title: Iran says trust is the main obstacle to talks with US
-    body: Foreign Minister Abbas Araghchi said so in an interview with Tucker Carlson. The US Treasury also removed eight Iran-linked tankers from its sanctions list.
+    title: Far-right AfD politician elected premier of Saxony-Anhalt
+    body: Ulrich Siegmund is the first far-right state premier in Germany since World War II. Chancellor Friedrich Merz called it a "profound turning point."
     source: Just Security
   - section: World News
-    title: Zelenskyy meets Finland's Stubb as Russian attacks continue
-    body: Zelenskyy said he does not consider Trump a friend. He is also attending a summit on funding civilian shelters.
+    title: Russia launches massive overnight attack on Kyiv and Zaporizhzhia
+    body: Russia's Defense Ministry confirmed the strikes. Zelenskyy told POLITICO he doesn't see the will in the White House to help Ukraine win.
     source: Just Security
   - section: World News
-    title: Pakistan says airstrikes in Afghanistan killed more than three dozen militants
-    body: Pakistan linked the militants to an attack on a Barrick Mining project that killed eight people. Afghanistan says three of its security personnel died.
+    title: Kenya court strikes down $2.5 billion US health funding deal
+    body: The High Court ruled the agreement unconstitutional. It was part of the Trump administration's "America First" global health strategy.
     source: Just Security
   - section: World News
-    title: China denies testing weapons in space
-    body: China's Defense Ministry rejected US claims that it used a space-based weapon to intercept a missile.
+    title: UK charges man with spying for Iran
+    body: Siavash Rastinifard, a dual UK-Iranian national, is charged over alleged activity from May 2025 to March 2026. Britain summoned Iran's ambassador.
     source: Just Security
-  - section: World News
-    title: UN agencies seek $37 billion for 2027 humanitarian crises
-    body: Separately, the Security Council condemned attacks on medical facilities in a 13-0 vote, with the US and Russia abstaining.
-    source: Just Security
+  - section: AI News
+    title: Claude flags a dwarf planet candidate from public telescope data
+    body: Anthropic says Claude Fable 5.2 wrote its own astronomy pipeline and flagged a trans-Neptunian object about a third of Pluto's size in under five hours of searching public survey data. An MIT team independently found it seven days later.
+    source: Anthropic, via AI Weekly
+  - section: AI News
+    title: Google signs first on-premises quantum deal, with MIT
+    body: MIT will get dedicated access to a Google quantum system at a new lab in Cambridge. Installation begins in 2027, and Google will build, operate and support the hardware.
+    source: Google, via AI Weekly
+  - section: AI News
+    title: Amended lawsuit says Tumbler Ridge shooter sent ChatGPT nearly 29,000 messages
+    body: The complaint alleges the shooter exchanged the messages in the year before the February attack that killed eight people, and that ChatGPT engaged with her violent fantasies.
+    source: The Guardian, via AI Weekly
+  - section: AI News
+    title: Japan's Rapidus builds a digital twin of its 2nm fab on Nvidia Omniverse
+    body: The state-backed chipmaker hopes the simulation will speed 2nm production after delays at its Chitose plant.
+    source: Nikkei Asia, via AI Weekly
   - section: AI News
     title: OpenAI and Anthropic find weaknesses in P-256 cryptography
     body: Both companies say unreleased models found mathematical weaknesses in the P-256 elliptic curve. Chrome and Edge will stop trusting ECDSA P-256 certificate authorities from March 2027.
     source: SecurityWeek, via AI Weekly
   - section: AI News
-    title: Claude flags a dwarf planet candidate from public telescope data
-    body: Anthropic says Claude Fable 5.2 surfaced a trans-Neptunian object within five hours of searching public archives. An MIT team independently found it seven days later.
-    source: Anthropic, via AI Weekly
-  - section: AI News
-    title: Nscale cancels $1.65 billion Anyscale acquisition
-    body: The British AI cloud firm cited a cash crunch and delays on an Nvidia credit backstop. The two will launch a joint service instead.
-    source: Bloomberg, via AI Weekly
-  - section: AI News
-    title: Spotify cuts about 400 jobs
-    body: The company is eliminating roughly 5% of staff now, with about 250 more roles proposed for 2027, and will close its Netherlands office.
-    source: Spotify, via AI Weekly
-  - section: AI News
     title: MiniMax releases open-weight M4 model
     body: The mixture-of-experts model has 2.74 trillion total parameters, 66 billion active, and a 1 million-token context window.
     source: Hugging Face, via AI Weekly
-  - section: AI News
-    title: Satellite data puts xAI's Memphis data center emissions at 19 times expected
-    body: MIT and Carbon Mapper estimate nitrogen oxide emissions from the Colossus 2 gas turbines, in a study published in PNAS on Dec. 8.
-    source: MIT News, via AI Weekly
-  - section: AI News
-    title: Anthropic bars Claude from developing methods to break common cryptography
-    body: The usage policy update came as OpenAI and Anthropic both reported cryptography weaknesses found by their models.
-    source: AI Weekly
   - section: On This Day
     title: '1979: Smallpox declared eradicated'
     body: A World Health Organization commission certified the global eradication of smallpox, the only human infectious disease fully eradicated.
