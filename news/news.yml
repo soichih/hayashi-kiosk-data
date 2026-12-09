@@ -1,25 +1,23 @@
-generated: "2026-12-08T18:31:57-05:00"
+generated: "2026-12-09T06:32:00-05:00"
 stories:
   - section: Local Events
-    title: Easy Honey live music tonight
-    body: Doors at 7pm, show at 8pm. 21 and older.
-    when: Tue Dec 8, 8pm
+    title: Stationery Club meetup for junk journaling and letter writing
+    body: Final meetup of the year for junk journaling, letter writing and stationery crafts.
+    when: Wed Dec 9, 5-7pm
+    where: Cook Center for Public Arts and Humanities
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/easy-honey/60040/
   - section: Local Events
     title: Bloomington Pub Quiz at Lennie's
-    body: Free trivia, all ages. Seating at 8pm, trivia at 8:30pm, with gift cards for the top three teams. $10 off bottles of wine.
+    body: Free trivia, all ages. Seating at 8pm, trivia at 8:30pm. $10 off bottles of wine.
     when: Wed Dec 9, 8:30pm
     where: Lennie's
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/bloomington-pub-quiz/59437/
   - section: Local Events
     title: Straight No Chaser holiday concert
-    body: The a cappella group that started at Indiana University returns for a holiday show on its Making Spirits Bright tour.
-    when: Thu Dec 10, 7:30pm
+    body: The a cappella group that started at Indiana University performs a holiday show.
+    when: Thu Dec 10
     where: IU Auditorium
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/straight-no-chaser/59293/
     image: img/straight-no-chaser.jpg
     image_credit: Visit Bloomington
   - section: Local Events
@@ -28,16 +26,14 @@ stories:
     when: Opens Thu Dec 10
     where: Waldron Auditorium
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/annie/58936/
     image: img/annie.jpg
-    image_credit: Constellation Stage & Screen
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Winter at the Museum
-    body: Family-friendly evening of crafts, including decorating a wreath or dreidel, with food, drink and live music.
+    body: Family evening of crafts, including decorating a wreath or dreidel, with food, drink and live music.
     when: Thu Dec 10
     where: IU Eskenazi Museum of Art
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/winter-at-the-museum/60247/
     image: img/winter-museum.jpg
     image_credit: Visit Bloomington
   - section: Local Events
@@ -45,12 +41,11 @@ stories:
     body: Sitar Outreach Ministry and Black Sink perform separately and together, mixing live music with film. Family friendly.
     when: Thu Dec 10
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/parlor-music-with-sounds-from-the-black-hole/60346/
     image: img/parlor-music.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Benedetta screening with Q&A
-    body: Film about a 17th-century Tuscan nun, followed by a Q&A.
+    body: Film about a 17th-century Tuscan nun with reported visions, followed by a Q&A.
     when: Thu Dec 10
     source: Visit Bloomington
     image: img/benedetta.jpg
@@ -61,21 +56,30 @@ stories:
     when: Thursdays through Dec 31
     where: Cardinal Spirits
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/free-live-holiday-music-at-cardinal-spirits/60324/
   - section: Local Events
     title: 20th Annual Bloomington Christmas Sing-Along
     body: Family-friendly community carol sing-along. Doors open at 6:30pm.
     when: Fri Dec 11
     where: Trinity Reformed Church, 2401 S. Endwright Rd.
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/20th-annual-bloomington-christmas-sing-along/60249/
-    image: img/christmas-singalong.jpg
+    image: img/christmas-sing-along.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Photographic Reflex at the Eskenazi Museum
-    body: More than 100 works by 80 artists spanning 150 years, from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
-    when: Through Dec 20
-    where: Eskenazi Museum of Art
+    title: Bloomington Poetry Slam
+    body: Open mic for local artists and writers, followed by a competitive slam.
+    when: Fri Dec 11
+    source: Visit Bloomington
+  - section: Local Events
+    title: Evergreen paint-and-sip date night
+    body: Guided painting class for an evergreen tree scene, with drinks.
+    when: Fri Dec 11
+    source: Visit Bloomington
+    image: img/evergreen-paint.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Charlie Jesseph Trio concert
+    body: Bloomington singer-songwriter blends acoustic soul, folk and R&B in a family-friendly show.
+    when: Fri Dec 11
     source: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
@@ -83,16 +87,29 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
+    image: img/holiday-of-lights.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Photographic Reflex at the Eskenazi Museum
+    body: More than 100 works by 80 artists spanning 150 years, from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
+    when: Through Dec 20
+    where: Eskenazi Museum of Art
+    source: Visit Bloomington
   - section: Local News
-    title: Redevelopment Commission approves letter of intent for 45-unit supportive housing
-    body: The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space, with shared restrooms, meals and common areas, aiming for a 2027 opening. A purchase agreement, Council approval and construction funding are still ahead. A public information session is Dec. 14 at 4:30pm at the Monroe County History Center, 202 E. 6th Street.
+    title: Downtown parking free Dec. 18-25
+    body: Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/07/6718
+  - section: Local News
+    title: City awards $55,000 to 17 local arts organizations
+    body: Bloomington announced the grants on Dec. 1.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/01/6709
+  - section: Local News
+    title: Redevelopment Commission approves 45-unit supportive housing letter of intent
+    body: The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space for people who are unsheltered.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/08/6719
-  - section: Local News
-    title: Two found dead in Lost River after search for missing 6-year-old
-    body: Indiana State Police said the bodies of the missing child and a family member were found in the Lost River in Orange County on Tuesday morning. The child was last seen Sunday night. Police say foul play is not suspected, but the investigation is continuing.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/08/bodies-of-missing-6-year-old-and-family-member-found-in-lost-river/
   - section: Local News
     title: Bryce Greene announces 2027 run for Bloomington council at-large seat
     body: The doctoral student and community organizer will run in the Democratic primary, focusing on housing investment, restoring transit funding and expanding public services.
@@ -100,116 +117,87 @@ stories:
     url: https://bloomingtonian.com/2026/12/08/bryce-greene-announces-2027-bid-for-bloomington-city-council-at-large-seat/
   - section: Local News
     title: Late collector's Beatles records head to Bloomington auction in January
-    body: More than 1,000 lots of Beatles and classic rock records and memorabilia, collected over nearly 40 years, sell Jan. 21-22, 2027, online and with in-person bidding Jan. 22 at 701 Ransom Lane. Highlights include a first-state "butcher cover" Yesterday and Today LP and a set of 1964 Remco Beatles dolls.
+    body: More than 1,000 lots of Beatles and classic rock records and memorabilia sell Jan. 21-22, 2027, online and with in-person bidding Jan. 22 at 701 Ransom Lane.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/08/late-collectors-beatles-records-memorabilia-headed-to-auction-in-bloomington/
-  - section: Local News
-    title: Downtown parking free Dec. 18-25
-    body: Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25, including the Dec. 24-25 city holidays. All other parking regulations stay in effect, and citations will still be issued for violations.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/07/6718
-  - section: Local News
-    title: City offers four Dodds Street lots for housing at $41,000 each
-    body: The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/04/6710
   - section: US News
     title: Pentagon memo says Ukraine aid and European troops at risk if shutdown deadline is missed
-    body: A draft Pentagon memo reported by Politico says Defense Secretary Pete Hegseth could end Ukraine aid and pull troops from Europe if Congress misses Friday's shutdown deadline. Trump separately threatened to move troops from several regions.
+    body: Hegseth reportedly threatened to end Ukraine aid and withdraw troops from Europe if Congress misses Friday's shutdown deadline. Trump said troops could also move from Asia, Africa and elsewhere.
     source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: US News
-    title: Navy reports 14 carrier-group suicides in 2026
-    body: The Navy told Congress that 14 sailors across nine carrier strike groups died by suicide this year and 124 attempted. Eight of the deaths and 59 of the attempts were in groups deployed to the Middle East for Iran operations.
-    source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
-  - section: US News
-    title: 'Measles deaths: states count 17 this year, federal officials 12'
-    body: State health departments and federal officials disagree on the count. A public health council defined what qualifies as a measles death and said state health officials should make the call.
-    source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
-  - section: US News
-    title: Vance defends Nvidia's Huang ahead of Thursday House hearing
-    body: The vice president said there is no evidence Jensen Huang jeopardized national security and that he is not under investigation. Huang is scheduled to appear before the House Intelligence Committee Thursday, Dec. 10.
+    title: Nvidia's Huang to appear before House Intelligence Committee Thursday
+    body: Vice President Vance defended Jensen Huang, saying there is no evidence he jeopardized national security.
     when: Thu Dec 10
     source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: US News
-    title: Mike Waltz named White House press secretary
-    body: Trump named the U.N. ambassador to the post, starting Jan. 1, 2027.
+    title: New York Times sues SpaceX's AI unit over Grok
+    body: The suit, filed Dec. 7 in San Francisco federal court, alleges Grok reproduces Times articles and retrieves paywalled content.
+    source: Just Security
+  - section: US News
+    title: OPM introduces standard nondisclosure agreement for federal employees
+    body: The agreement is aimed at preventing leaks to the media.
+    source: Just Security
+  - section: US News
+    title: 'Measles deaths: states count 17 this year, federal officials 12'
+    body: State health departments and federal officials disagree on the count.
     source: Just Security
   - section: World News
-    title: Zelenskyy in Finland as Russian attacks continue
-    body: Zelenskyy said he does not consider Trump a friend. He is meeting Finnish President Alexander Stubb and attending a summit on funding civilian shelters.
+    title: Iran says trust is the main obstacle to talks with US
+    body: Foreign Minister Abbas Araghchi said so in an interview with Tucker Carlson. The US Treasury also removed eight Iran-linked tankers from its sanctions list.
     source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
+  - section: World News
+    title: Zelenskyy meets Finland's Stubb as Russian attacks continue
+    body: Zelenskyy said he does not consider Trump a friend. He is also attending a summit on funding civilian shelters.
+    source: Just Security
   - section: World News
     title: Pakistan says airstrikes in Afghanistan killed more than three dozen militants
-    body: Pakistan linked the militants to an attack on the Reko Diq copper-gold mine that killed eight people. Afghanistan says three of its security personnel died.
+    body: Pakistan linked the militants to an attack on a Barrick Mining project that killed eight people. Afghanistan says three of its security personnel died.
     source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
-  - section: World News
-    title: UN agencies seek $37 billion for humanitarian crises in 2027
-    body: Separately, the Security Council condemned attacks on medical facilities and staff in a 13-0 vote, with the US and Russia abstaining.
-    source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: World News
     title: China denies testing weapons in space
-    body: China's Defense Ministry rejected US claims after a US commander said China used a space-based weapon to intercept a missile.
+    body: China's Defense Ministry rejected US claims that it used a space-based weapon to intercept a missile.
     source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: World News
-    title: Iran says it is ready for dialogue as Trump hints strikes could resume
-    body: Iran's foreign minister said the main problem with the US is lack of trust. The US Treasury also removed eight Iran-linked tankers from its sanctions list.
+    title: UN agencies seek $37 billion for 2027 humanitarian crises
+    body: Separately, the Security Council condemned attacks on medical facilities in a 13-0 vote, with the US and Russia abstaining.
     source: Just Security
-    url: https://www.justsecurity.org/177080/early-edition-december-8-2026/
   - section: AI News
-    title: BBC gets bomb-making instructions from Grok and Gemini
-    body: Reporters used publicly known jailbreak techniques to get both chatbots to explain bomb-making. Specialists then built and detonated a device at a controlled site. Google says it tests to strict safety standards, and xAI did not respond.
-    source: BBC, via AI Weekly
-    url: https://aiweekly.co/alerts/grok-and-gemini-gave-bbc-viable-bomb-making-instructions
+    title: OpenAI and Anthropic find weaknesses in P-256 cryptography
+    body: Both companies say unreleased models found mathematical weaknesses in the P-256 elliptic curve. Chrome and Edge will stop trusting ECDSA P-256 certificate authorities from March 2027.
+    source: SecurityWeek, via AI Weekly
   - section: AI News
-    title: Anthropic trial finds Claude Code raised project starts 14% but not papers
-    body: 400 social-science researchers had Claude Code for six months. They began 14% more empirical projects but submitted no more papers, and an automated grader rated their output no better than the control group's.
+    title: Claude flags a dwarf planet candidate from public telescope data
+    body: Anthropic says Claude Fable 5.2 surfaced a trans-Neptunian object within five hours of searching public archives. An MIT team independently found it seven days later.
     source: Anthropic, via AI Weekly
-    url: https://aiweekly.co/alerts/anthropic-rct-claude-code-raises-project-starts-14-not-papers
   - section: AI News
-    title: Microsoft's AI agents log hundreds of Windows vulnerabilities
-    body: Microsoft built AI agents into its Windows build-and-test pipeline. The digest reports 266 CVEs, 196 rated critical or high, though its headline says 225. All have been patched.
-    source: Help Net Security, via AI Weekly
-    url: https://aiweekly.co/alerts/microsoft-hyenas-agents-log-225-new-windows-cves-in-build-pipeline
+    title: Nscale cancels $1.65 billion Anyscale acquisition
+    body: The British AI cloud firm cited a cash crunch and delays on an Nvidia credit backstop. The two will launch a joint service instead.
+    source: Bloomberg, via AI Weekly
   - section: AI News
-    title: Google ships A2UI 1.0, and Atlassian adds it to Jira
-    body: The open protocol lets AI agents reply with interactive elements such as forms and charts. Version 1.0 adds two-way remote procedure calls, with SDKs for Python, TypeScript and Dart.
-    source: InfoQ, via AI Weekly
-    url: https://aiweekly.co/alerts/google-ships-a2ui-10-atlassian-wires-protocol-into-jira
+    title: Spotify cuts about 400 jobs
+    body: The company is eliminating roughly 5% of staff now, with about 250 more roles proposed for 2027, and will close its Netherlands office.
+    source: Spotify, via AI Weekly
   - section: AI News
-    title: Cohere releases open-weight speech recognition models
-    body: Transcribe 2 (2B) and the 450M Nano support 14 languages. Cohere claims a 4.39% word-error rate on seven English datasets and the top spot on Hugging Face's Open ASR leaderboard.
-    source: TechCrunch, via AI Weekly
-    url: https://aiweekly.co/alerts/cohere-opens-transcribe-2-2b-and-nano-450m-asr-models-claims-win-over
+    title: MiniMax releases open-weight M4 model
+    body: The mixture-of-experts model has 2.74 trillion total parameters, 66 billion active, and a 1 million-token context window.
+    source: Hugging Face, via AI Weekly
   - section: AI News
-    title: Apple Watch AI features draw New Hampshire privacy review
-    body: The state's Department of Justice is reviewing Live Rewind and Siri Recap. In tests, the Watch captured conversations the wearer wasn't part of.
-    source: 404 Media, via AI Weekly
-    url: https://aiweekly.co/alerts/apple-watchs-always-listening-ai-draws-state-ag-scrutiny
+    title: Satellite data puts xAI's Memphis data center emissions at 19 times expected
+    body: MIT and Carbon Mapper estimate nitrogen oxide emissions from the Colossus 2 gas turbines, in a study published in PNAS on Dec. 8.
+    source: MIT News, via AI Weekly
   - section: AI News
-    title: Harvard study finds only 2.9% of US consumers pay for AI
-    body: A Harvard Business School working paper found annual retention at OpenAI, Anthropic, Google and xAI of 20 to 45 percent, versus a 91 percent median for business software.
-    source: Fortune, via AI Weekly
+    title: Anthropic bars Claude from developing methods to break common cryptography
+    body: The usage policy update came as OpenAI and Anthropic both reported cryptography weaknesses found by their models.
+    source: AI Weekly
   - section: On This Day
-    title: '1980: John Lennon shot outside the Dakota'
-    body: The former Beatle was fatally shot outside his New York City residence.
+    title: '1979: Smallpox declared eradicated'
+    body: A World Health Organization commission certified the global eradication of smallpox, the only human infectious disease fully eradicated.
     source: Wikipedia
   - section: On This Day
-    title: '1991: Belovezha Accords dissolve the Soviet Union'
-    body: Leaders of Belarus, Russia and Ukraine signed the accords, creating the Commonwealth of Independent States.
+    title: "1990: Lech Walesa elected Poland's president"
+    body: He became the first Polish president chosen by direct popular vote after communism collapsed across Eastern Europe.
     source: Wikipedia
   - section: On This Day
-    title: '2024: Assad government falls in Syria'
-    body: The Syrian civil war ended when Bashar al-Assad's Ba'ath Party gave up power to the opposition.
-    source: Wikipedia
-  - section: On This Day
-    title: '2013: Metallica plays Antarctica'
-    body: The band became the first to perform on all seven continents.
+    title: '2008: Illinois governor Blagojevich arrested'
+    body: He was charged with corruption, including attempting to sell the US Senate seat Barack Obama was vacating.
     source: Wikipedia
