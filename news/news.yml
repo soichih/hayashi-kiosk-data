@@ -1,14 +1,9 @@
-generated: "2026-12-09T18:32:13-05:00"
+generated: "2026-12-10T06:32:12-05:00"
 stories:
   - section: Local Events
-    title: Bloomington Pub Quiz at Lennie's
-    body: Free trivia, all ages. Seating at 8pm, trivia at 8:30pm. $10 off bottles of wine.
-    when: Wed Dec 9, 8:30pm
-    where: Lennie's
-    source: Visit Bloomington
-  - section: Local Events
-    title: Straight No Chaser holiday concert
-    body: The a cappella group that started at Indiana University performs a holiday show.
+    title: Straight No Chaser holiday concert tonight
+    body: >-
+      The a cappella group that started at Indiana University performs its holiday show.
     when: Thu Dec 10
     where: IU Auditorium
     source: Visit Bloomington
@@ -16,7 +11,8 @@ stories:
     image_credit: Visit Bloomington
   - section: Local Events
     title: Annie opens at Constellation Stage & Screen
-    body: The Broadway musical runs through Jan 3, 2027.
+    body: >-
+      The Broadway musical opens today and runs through Jan 3, 2027.
     when: Opens Thu Dec 10
     where: Waldron Auditorium
     source: Visit Bloomington
@@ -24,7 +20,8 @@ stories:
     image_credit: Visit Bloomington
   - section: Local Events
     title: Winter at the Museum
-    body: Family evening of crafts, including decorating a wreath or dreidel, with food, drink and live music.
+    body: >-
+      Family evening of crafts, including decorating a wreath or dreidel, with food, drink and live music.
     when: Thu Dec 10
     where: IU Eskenazi Museum of Art
     source: Visit Bloomington
@@ -32,52 +29,62 @@ stories:
     image_credit: Visit Bloomington
   - section: Local Events
     title: Parlor Music with Sounds From the Black Hole
-    body: Sitar Outreach Ministry and Black Sink perform separately and together, mixing live music with film. Family friendly.
+    body: >-
+      Sitar Outreach Ministry (world music) and Black Sink (audiovisual synthesis) perform separately and together. Family friendly.
     when: Thu Dec 10
     source: Visit Bloomington
     image: img/parlor-music.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Benedetta screening with Q&A
-    body: Film about a 17th-century Tuscan nun with reported visions, followed by a Q&A.
+    title: Pat Otto and Chris Dollar play Thursday Music
+    body: >-
+      Multi-instrumentalists play covers and originals.
     when: Thu Dec 10
-    source: Visit Bloomington
-    image: img/benedetta.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Free live holiday music at Cardinal Spirits
-    body: Thursday-night holiday music runs through Dec 31.
-    when: Thursdays through Dec 31
-    where: Cardinal Spirits
+    where: Juniper Art Gallery
     source: Visit Bloomington
   - section: Local Events
     title: 20th Annual Bloomington Christmas Sing-Along
-    body: Family-friendly community carol sing-along. Doors open at 6:30pm.
+    body: >-
+      Family-friendly community carol sing-along. Doors open at 6:30pm.
     when: Fri Dec 11
     where: Trinity Reformed Church, 2401 S. Endwright Rd.
     source: Visit Bloomington
-    image: img/christmas-sing-along.jpg
+    image: img/christmas-singalong.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Winter at Wylie House student showcase
+    body: >-
+      IU students present a showcase of local history. Drop in any time during the window.
+    when: Fri Dec 11, 4:30-6:30pm
+    where: Wylie House Museum
+    source: Visit Bloomington
+    image: img/wylie-house.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Bloomington Poetry Slam
-    body: Open mic for local artists and writers, followed by a competitive slam.
+    body: >-
+      Open mic for local artists and writers, followed by a competitive slam.
     when: Fri Dec 11
     source: Visit Bloomington
-  - section: Local Events
-    title: Evergreen paint-and-sip date night
-    body: Guided painting class for an evergreen tree scene, with drinks.
-    when: Fri Dec 11
-    source: Visit Bloomington
-    image: img/evergreen-paint.jpg
+    image: img/poetry-slam.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Charlie Jesseph Trio concert
-    body: Bloomington singer-songwriter blends acoustic soul, folk and R&B in a family-friendly show.
-    when: Fri Dec 11
+    title: Comedian Lace Larrabee returns to Bloomington
+    body: >-
+      The nationally touring comedian, actress and host performs two nights.
+    when: Fri Dec 11 - Sat Dec 12
+    source: Visit Bloomington
+  - section: Local Events
+    title: Bingo Brunch at Cardinal Spirits
+    body: >-
+      Free bingo with prizes each round and a different community celebrity caller. Sundays through Dec 27.
+    when: Sun Dec 13, 12-2pm
+    where: Cardinal Spirits
     source: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
-    body: Drive-through display of thousands of Christmas lights, running through Jan 2.
+    body: >-
+      Drive-through display of thousands of Christmas lights, running through Jan 2.
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
@@ -85,104 +92,147 @@ stories:
     image_credit: Visit Bloomington
   - section: Local Events
     title: Photographic Reflex at the Eskenazi Museum
-    body: More than 100 works by 80 artists spanning 150 years, from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
+    body: >-
+      More than 100 works by 80 artists from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
+    image: img/photographic-reflex.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Free live holiday music at Cardinal Spirits
+    body: >-
+      Thursday-night holiday music runs through Dec 31.
+    when: Thursdays through Dec 31
+    where: Cardinal Spirits
+    source: Visit Bloomington
   - section: Local News
     title: Downtown parking free Dec. 18-25
-    body: Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
+    body: >-
+      Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
     title: Redevelopment Commission approves 45-unit supportive housing letter of intent
-    body: The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space for people who are unsheltered.
+    body: >-
+      The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space for people who are unsheltered.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/08/6719
   - section: Local News
-    title: Bryce Greene announces 2027 run for Bloomington council at-large seat
-    body: The doctoral student and community organizer will run in the Democratic primary, focusing on housing investment, restoring transit funding and expanding public services.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/08/bryce-greene-announces-2027-bid-for-bloomington-city-council-at-large-seat/
+    title: City offers four Dodds Street lots for housing at $41,000 each
+    body: >-
+      The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/04/6710
   - section: Local News
-    title: Late collector's Beatles records head to Bloomington auction in January
-    body: More than 1,000 lots of Beatles and classic rock records and memorabilia sell Jan. 21-22, 2027, online and with in-person bidding Jan. 22 at 701 Ransom Lane.
+    title: Bodies of missing 6-year-old and family member found in Lost River
+    body: >-
+      Indiana State Police said searchers found the two in the Lost River in Orange County on Tuesday morning. The child was last seen Sunday night.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/08/late-collectors-beatles-records-memorabilia-headed-to-auction-in-bloomington/
+  - section: Local News
+    title: Bryce Greene announces 2027 run for Bloomington council at-large seat
+    body: >-
+      The doctoral student and community organizer will run in the Democratic primary, focusing on housing investment, restoring transit funding and expanding public services.
+    source: The Bloomingtonian
   - section: US News
-    title: Senate rejects 50-49 bid to block Saudi nuclear cooperation deal
-    body: Democrats tried to block the Trump administration's nuclear cooperation agreement with Saudi Arabia and fell one vote short.
+    title: Nvidia's Huang appears before House Intelligence Committee today
+    body: >-
+      Vice President Vance has defended Jensen Huang, saying there is no evidence he jeopardized national security. Separately, the Justice Department named Singapore-based Megaspeed over an alleged scheme to smuggle Nvidia AI chips to China.
+    when: Thu Dec 10
     source: Just Security
   - section: US News
-    title: Senate Democrats call for an independent commission on the Iran war
-    body: Sen. Adam Schiff and other Democrats want a panel modeled on the 9/11 Commission. Treasury Secretary Scott Bessent said the US naval blockade will soon stop Iran from selling oil.
+    title: Senate rejects 50-49 bid to block Saudi nuclear cooperation deal
+    body: >-
+      Democrats tried to block the Trump administration's nuclear cooperation agreement with Saudi Arabia and fell one vote short. The final defense policy bill also omits the provision to rename the Defense Department the "Department of War."
+    source: Just Security
+  - section: US News
+    title: Senate Democrats seek independent commission on the Iran war
+    body: >-
+      Sen. Adam Schiff and others want a panel modeled on the 9/11 Commission. Treasury Secretary Scott Bessent said the US naval blockade will soon stop Iran from selling oil.
     source: Just Security
   - section: US News
     title: EEOC votes 2-1 to end workforce race and gender data reporting
-    body: The Republican-led commission voted to eliminate the EEO-1 report, which employers with at least 100 employees have filed since 1966.
+    body: >-
+      The commission voted to eliminate the EEO-1 report, which employers with at least 100 employees have filed since 1966.
     source: Just Security
   - section: US News
-    title: Pentagon memo says Ukraine aid and European troops at risk if shutdown deadline is missed
-    body: Hegseth reportedly threatened to end Ukraine aid and withdraw troops from Europe if Congress misses Friday's shutdown deadline. Trump said troops could also move from Asia, Africa and elsewhere.
-    source: Just Security
-  - section: US News
-    title: Nvidia's Huang to appear before House Intelligence Committee Thursday
-    body: Vice President Vance defended Jensen Huang, saying there is no evidence he jeopardized national security.
-    when: Thu Dec 10
+    title: Justice Department moves to overturn Peter Navarro's convictions
+    body: >-
+      The convictions stem from his refusal to comply with a Jan. 6 committee subpoena.
     source: Just Security
   - section: World News
     title: Houthi strike hits base of Riyadh's Kingdom Tower, injuring 13
-    body: Saudi authorities confirmed the aerial attack by the Iran-aligned group, which had threatened the tower in retaliation for Saudi strikes in Yemen.
+    body: >-
+      Saudi authorities confirmed the aerial attack by the Iran-aligned group, which had threatened the tower in retaliation for Saudi strikes in Yemen.
     source: Just Security
   - section: World News
     title: Far-right AfD politician elected premier of Saxony-Anhalt
-    body: Ulrich Siegmund is the first far-right state premier in Germany since World War II. Chancellor Friedrich Merz called it a "profound turning point."
+    body: >-
+      Ulrich Siegmund is the first far-right state premier in Germany since World War II. Chancellor Friedrich Merz called it a "profound turning point."
     source: Just Security
   - section: World News
-    title: Russia launches massive overnight attack on Kyiv and Zaporizhzhia
-    body: Russia's Defense Ministry confirmed the strikes. Zelenskyy told POLITICO he doesn't see the will in the White House to help Ukraine win.
+    title: Russia's massive overnight attack hits Kyiv and Zaporizhzhia regions
+    body: >-
+      Russia's Defense Ministry confirmed the strikes. Zelenskyy told POLITICO he doesn't see the will in the White House to help Ukraine win.
+    source: Just Security
+  - section: World News
+    title: Israel's new government faces confidence vote today
+    body: >-
+      Prime Minister-elect Gadi Eisenkot's government faces a parliamentary confidence vote at 2pm local time.
+    when: Thu Dec 10
+    source: Just Security
+  - section: World News
+    title: Australia fines TikTok over under-16 social media ban
+    body: >-
+      The eSafety regulator fined TikTok for failing to hand over requested documents, the first fine of a social media company under the ban.
     source: Just Security
   - section: World News
     title: Kenya court strikes down $2.5 billion US health funding deal
-    body: The High Court ruled the agreement unconstitutional. It was part of the Trump administration's "America First" global health strategy.
-    source: Just Security
-  - section: World News
-    title: UK charges man with spying for Iran
-    body: Siavash Rastinifard, a dual UK-Iranian national, is charged over alleged activity from May 2025 to March 2026. Britain summoned Iran's ambassador.
+    body: >-
+      The High Court ruled the agreement unconstitutional. It was part of the Trump administration's "America First" global health strategy.
     source: Just Security
   - section: AI News
     title: Claude flags a dwarf planet candidate from public telescope data
-    body: Anthropic says Claude Fable 5.2 wrote its own astronomy pipeline and flagged a trans-Neptunian object about a third of Pluto's size in under five hours of searching public survey data. An MIT team independently found it seven days later.
+    body: >-
+      Anthropic says Claude Fable 5.2 wrote its own astronomy pipeline and found a trans-Neptunian object about a third of Pluto's size in under five hours. University of Toronto PhD student Nolan Koblischke had prompted it to search public survey data.
     source: Anthropic, via AI Weekly
   - section: AI News
-    title: Google signs first on-premises quantum deal, with MIT
-    body: MIT will get dedicated access to a Google quantum system at a new lab in Cambridge. Installation begins in 2027, and Google will build, operate and support the hardware.
-    source: Google, via AI Weekly
-  - section: AI News
-    title: Amended lawsuit says Tumbler Ridge shooter sent ChatGPT nearly 29,000 messages
-    body: The complaint alleges the shooter exchanged the messages in the year before the February attack that killed eight people, and that ChatGPT engaged with her violent fantasies.
+    title: Tumbler Ridge shooter sent ChatGPT nearly 29,000 messages, lawsuit says
+    body: >-
+      An amended federal complaint says the messages came in the year before the February attack, and alleges ChatGPT engaged with her violent fantasies.
     source: The Guardian, via AI Weekly
   - section: AI News
-    title: Japan's Rapidus builds a digital twin of its 2nm fab on Nvidia Omniverse
-    body: The state-backed chipmaker hopes the simulation will speed 2nm production after delays at its Chitose plant.
-    source: Nikkei Asia, via AI Weekly
+    title: Google signs first on-premises quantum deal, with MIT
+    body: >-
+      MIT gets dedicated access to a Google quantum system at a new Cambridge lab. Installation begins in 2027, and Google will build, operate and support the hardware.
+    source: Google, via AI Weekly
   - section: AI News
-    title: OpenAI and Anthropic find weaknesses in P-256 cryptography
-    body: Both companies say unreleased models found mathematical weaknesses in the P-256 elliptic curve. Chrome and Edge will stop trusting ECDSA P-256 certificate authorities from March 2027.
-    source: SecurityWeek, via AI Weekly
+    title: UK AISI says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges
+    body: >-
+      The report is among the day's alerts, alongside the EU naming AWS and Azure its first cloud gatekeepers under the Digital Markets Act.
+    source: AI Weekly
   - section: AI News
-    title: MiniMax releases open-weight M4 model
-    body: The mixture-of-experts model has 2.74 trillion total parameters, 66 billion active, and a 1 million-token context window.
+    title: ByteDance team's 0.39B model generates and edits images on a phone
+    body: >-
+      DreamLite2 handles text-to-image generation and editing. The paper reports a 1024x1024 image in 1.93 seconds on an iPhone 17 Pro.
     source: Hugging Face, via AI Weekly
+  - section: AI News
+    title: Cloudflare ships cf CLI 1.0 for coding agents
+    body: >-
+      The command-line tool has more than 2,900 commands generated from Cloudflare's API schema and outputs structured JSON. It supports dry-run previews and can migrate from Wrangler in one command.
+    source: Cloudflare, via AI Weekly
   - section: On This Day
-    title: '1979: Smallpox declared eradicated'
-    body: A World Health Organization commission certified the global eradication of smallpox, the only human infectious disease fully eradicated.
+    title: '1993: Doom is released'
+    body: >-
+      The first-person shooter is later regarded as a forerunner of the genre.
     source: Wikipedia
   - section: On This Day
-    title: "1990: Lech Walesa elected Poland's president"
-    body: He became the first Polish president chosen by direct popular vote after communism collapsed across Eastern Europe.
+    title: '1936: Edward VIII signs his abdication'
+    body: >-
+      He gave up the throne to marry Wallis Simpson, a divorcee, despite widespread British opposition. His brother became George VI.
     source: Wikipedia
   - section: On This Day
-    title: '2008: Illinois governor Blagojevich arrested'
-    body: He was charged with corruption, including attempting to sell the US Senate seat Barack Obama was vacating.
+    title: '1932: The Emu War ends'
+    body: >-
+      The Australian government ordered all forces withdrawn from the wildlife operation.
     source: Wikipedia
