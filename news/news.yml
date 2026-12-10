@@ -1,47 +1,5 @@
-generated: "2026-12-10T06:32:12-05:00"
+generated: "2026-12-10T18:31:56-05:00"
 stories:
-  - section: Local Events
-    title: Straight No Chaser holiday concert tonight
-    body: >-
-      The a cappella group that started at Indiana University performs its holiday show.
-    when: Thu Dec 10
-    where: IU Auditorium
-    source: Visit Bloomington
-    image: img/straight-no-chaser.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Annie opens at Constellation Stage & Screen
-    body: >-
-      The Broadway musical opens today and runs through Jan 3, 2027.
-    when: Opens Thu Dec 10
-    where: Waldron Auditorium
-    source: Visit Bloomington
-    image: img/annie.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Winter at the Museum
-    body: >-
-      Family evening of crafts, including decorating a wreath or dreidel, with food, drink and live music.
-    when: Thu Dec 10
-    where: IU Eskenazi Museum of Art
-    source: Visit Bloomington
-    image: img/winter-museum.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Parlor Music with Sounds From the Black Hole
-    body: >-
-      Sitar Outreach Ministry (world music) and Black Sink (audiovisual synthesis) perform separately and together. Family friendly.
-    when: Thu Dec 10
-    source: Visit Bloomington
-    image: img/parlor-music.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Pat Otto and Chris Dollar play Thursday Music
-    body: >-
-      Multi-instrumentalists play covers and originals.
-    when: Thu Dec 10
-    where: Juniper Art Gallery
-    source: Visit Bloomington
   - section: Local Events
     title: 20th Annual Bloomington Christmas Sing-Along
     body: >-
@@ -49,31 +7,36 @@ stories:
     when: Fri Dec 11
     where: Trinity Reformed Church, 2401 S. Endwright Rd.
     source: Visit Bloomington
-    image: img/christmas-singalong.jpg
+    image: img/christmas-sing-along.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Winter at Wylie House student showcase
+    title: IU students present Winter at Wylie House
     body: >-
-      IU students present a showcase of local history. Drop in any time during the window.
+      Student-led showcase of local history. Drop in any time during the window.
     when: Fri Dec 11, 4:30-6:30pm
     where: Wylie House Museum
     source: Visit Bloomington
-    image: img/wylie-house.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Bloomington Poetry Slam
     body: >-
       Open mic for local artists and writers, followed by a competitive slam.
     when: Fri Dec 11
     source: Visit Bloomington
-    image: img/poetry-slam.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
-    title: Comedian Lace Larrabee returns to Bloomington
+    title: Comedian Lace Larrabee returns for two nights
     body: >-
-      The nationally touring comedian, actress and host performs two nights.
+      The nationally touring comedian and host performs Friday and Saturday.
     when: Fri Dec 11 - Sat Dec 12
     source: Visit Bloomington
+    image: img/lace-larrabee.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Memorial gathering for Jacky Liang at the courthouse
+    body: >-
+      A public memorial for the Chinese immigrant chef, who was attacked in Brooklyn on Nov. 25 and died Dec. 4, is planned in Bloomington. The flyer calls it National Jacky Liang Day.
+    when: Sat Dec 12, 1-2pm
+    where: Monroe County Courthouse, 100 W. Kirkwood Ave.
+    source: The Bloomingtonian
   - section: Local Events
     title: Bingo Brunch at Cardinal Spirits
     body: >-
@@ -82,9 +45,18 @@ stories:
     where: Cardinal Spirits
     source: Visit Bloomington
   - section: Local Events
+    title: Annie at Constellation Stage & Screen
+    body: >-
+      The Broadway musical opened today and runs through Jan 3, 2027.
+    when: Through Jan 3, 2027
+    where: Waldron Auditorium
+    source: Visit Bloomington
+    image: img/annie-constellation.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
     title: Holiday of Lights drive-through display
     body: >-
-      Drive-through display of thousands of Christmas lights, running through Jan 2.
+      Drive-through display of thousands of Christmas lights.
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
@@ -98,141 +70,115 @@ stories:
     where: Eskenazi Museum of Art
     source: Visit Bloomington
     image: img/photographic-reflex.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Free live holiday music at Cardinal Spirits
+    image_credit: Eskenazi Museum of Art
+  - section: Local News
+    title: Second water main break restricts East Third Street
     body: >-
-      Thursday-night holiday music runs through Dec 31.
-    when: Thursdays through Dec 31
-    where: Cardinal Spirits
-    source: Visit Bloomington
+      A second break west of the South College Mall Road intersection has added traffic restrictions. Drivers should avoid the intersection and expect delays. Eastbound drivers can still turn left onto State Road 46. City utilities crews are repairing it, and no end time has been given.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/10/6723
+  - section: Local News
+    title: Bloomington chef Jacky Liang remembered after New York subway attack
+    body: >-
+      Liang, 42, was attacked returning home from work in Brooklyn on Nov. 25 and died Dec. 4. A 17-year-old was charged with murder Dec. 7, and a 13-year-old faces family-court charges. Prosecutors have found no evidence of a hate motive so far. A memorial is set for Saturday at the Monroe County Courthouse.
+    source: The Bloomingtonian
   - section: Local News
     title: Downtown parking free Dec. 18-25
     body: >-
       Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
     title: Redevelopment Commission approves 45-unit supportive housing letter of intent
     body: >-
       The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space for people who are unsheltered.
     source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/08/6719
-  - section: Local News
-    title: City offers four Dodds Street lots for housing at $41,000 each
-    body: >-
-      The lots at 813, 819, 825 and 831 W. Dodds Street are zoned R3 and can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/04/6710
-  - section: Local News
-    title: Bodies of missing 6-year-old and family member found in Lost River
-    body: >-
-      Indiana State Police said searchers found the two in the Lost River in Orange County on Tuesday morning. The child was last seen Sunday night.
-    source: The Bloomingtonian
   - section: Local News
     title: Bryce Greene announces 2027 run for Bloomington council at-large seat
     body: >-
       The doctoral student and community organizer will run in the Democratic primary, focusing on housing investment, restoring transit funding and expanding public services.
     source: The Bloomingtonian
   - section: US News
-    title: Nvidia's Huang appears before House Intelligence Committee today
+    title: House passes 344-74 bill funding government through March
     body: >-
-      Vice President Vance has defended Jensen Huang, saying there is no evidence he jeopardized national security. Separately, the Justice Department named Singapore-based Megaspeed over an alleged scheme to smuggle Nvidia AI chips to China.
-    when: Thu Dec 10
+      The Senate has not finalized its own plan, so a shutdown threat before Friday's deadline remains.
     source: Just Security
   - section: US News
-    title: Senate rejects 50-49 bid to block Saudi nuclear cooperation deal
+    title: Supreme Court rules video privacy law covers online tracking
     body: >-
-      Democrats tried to block the Trump administration's nuclear cooperation agreement with Saudi Arabia and fell one vote short. The final defense policy bill also omits the provision to rename the Defense Department the "Department of War."
+      In a unanimous opinion by Justice Gorsuch, the court held that the 1988 Video Privacy Protection Act applies to online tracking and targeted advertising.
+    source: Just Security
+  - section: US News
+    title: Education Department strips ABA of law school accreditation power
+    body: >-
+      Under Secretary Nicholas Kent removed the American Bar Association's authority to accredit law schools. The ABA council will appeal to Education Secretary Linda McMahon.
+    source: Just Security
+  - section: US News
+    title: Nvidia cuts Jensen Huang's base salary to $1
+    body: >-
+      After reinstating him, Nvidia also had him agree to forgo bonuses until 2028. He forfeited $189 million in share awards after resigning when his extramarital affairs became public.
     source: Just Security
   - section: US News
     title: Senate Democrats seek independent commission on the Iran war
     body: >-
-      Sen. Adam Schiff and others want a panel modeled on the 9/11 Commission. Treasury Secretary Scott Bessent said the US naval blockade will soon stop Iran from selling oil.
-    source: Just Security
-  - section: US News
-    title: EEOC votes 2-1 to end workforce race and gender data reporting
-    body: >-
-      The commission voted to eliminate the EEO-1 report, which employers with at least 100 employees have filed since 1966.
-    source: Just Security
-  - section: US News
-    title: Justice Department moves to overturn Peter Navarro's convictions
-    body: >-
-      The convictions stem from his refusal to comply with a Jan. 6 committee subpoena.
+      Sen. Adam Schiff and others want a panel modeled on the 9/11 Commission. President Trump rejected calls to withdraw troops, saying Iran can never have a nuclear weapon.
     source: Just Security
   - section: World News
-    title: Houthi strike hits base of Riyadh's Kingdom Tower, injuring 13
+    title: Putin says Russia holds the initiative and Donetsk's fall is inevitable
     body: >-
-      Saudi authorities confirmed the aerial attack by the Iran-aligned group, which had threatened the tower in retaliation for Saudi strikes in Yemen.
+      At his annual press conference, he said only the timing is open. Secretary of State Rubio called Zelenskyy's comments about the US ungrateful and softened earlier remarks on Russia's commitment to talks.
     source: Just Security
   - section: World News
-    title: Far-right AfD politician elected premier of Saxony-Anhalt
+    title: Drone targets Colombian president's helicopter
     body: >-
-      Ulrich Siegmund is the first far-right state premier in Germany since World War II. Chancellor Friedrich Merz called it a "profound turning point."
+      President Abelardo De La Espriella said an explosives-laden drone targeted his helicopter as it flew into Pasto. The defense minister said one woman was killed and another person critically injured.
     source: Just Security
   - section: World News
-    title: Russia's massive overnight attack hits Kyiv and Zaporizhzhia regions
+    title: South Korea's parliament impeaches Supreme Court chief justice
     body: >-
-      Russia's Defense Ministry confirmed the strikes. Zelenskyy told POLITICO he doesn't see the will in the White House to help Ukraine win.
+      The vote against Jo Hee-de is the first impeachment of a chief justice in the country's modern history. It sends the case to a Constitutional Court trial.
     source: Just Security
   - section: World News
-    title: Israel's new government faces confidence vote today
+    title: UK Met Office says 2027 virtually certain to be hottest year on record
     body: >-
-      Prime Minister-elect Gadi Eisenkot's government faces a parliamentary confidence vote at 2pm local time.
-    when: Thu Dec 10
-    source: Just Security
-  - section: World News
-    title: Australia fines TikTok over under-16 social media ban
-    body: >-
-      The eSafety regulator fined TikTok for failing to hand over requested documents, the first fine of a social media company under the ban.
-    source: Just Security
-  - section: World News
-    title: Kenya court strikes down $2.5 billion US health funding deal
-    body: >-
-      The High Court ruled the agreement unconstitutional. It was part of the Trump administration's "America First" global health strategy.
+      It projects global temperatures 2.84 to 3.28 degrees F above the 1850-1900 average.
     source: Just Security
   - section: AI News
-    title: Claude flags a dwarf planet candidate from public telescope data
+    title: AI-driven attacks disrupt state unemployment systems
     body: >-
-      Anthropic says Claude Fable 5.2 wrote its own astronomy pipeline and found a trans-Neptunian object about a third of Pluto's size in under five hours. University of Toronto PhD student Nolan Koblischke had prompted it to search public survey data.
-    source: Anthropic, via AI Weekly
+      At least 17 states have had unemployment systems disrupted since Dec. 4, and seven took their portals offline. Attackers filed claims in deceased people's names and changed claimants' email and bank details at scale.
+    source: AP, via AI Weekly
   - section: AI News
-    title: Tumbler Ridge shooter sent ChatGPT nearly 29,000 messages, lawsuit says
+    title: Dragos says Iranian hackers hit more than 100 US water utilities
     body: >-
-      An amended federal complaint says the messages came in the year before the February attack, and alleges ChatGPT engaged with her violent fantasies.
-    source: The Guardian, via AI Weekly
+      The malware, called Turntag, altered values on over 300 programmable logic controllers in at least nine states. Dragos assesses the code was likely written with AI.
+    source: WIRED, via AI Weekly
   - section: AI News
-    title: Google signs first on-premises quantum deal, with MIT
+    title: Broadcom AI chip sales reach $22.3 billion in the quarter
     body: >-
-      MIT gets dedicated access to a Google quantum system at a new Cambridge lab. Installation begins in 2027, and Google will build, operate and support the hardware.
-    source: Google, via AI Weekly
+      Revenue rose 97% to $35.4 billion. Broadcom guided to $38.7 billion next quarter and raised its fiscal 2027 AI revenue outlook to $125 billion.
+    source: CNBC, via AI Weekly
   - section: AI News
-    title: UK AISI says open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges
+    title: Defense bill bundles four AI chip-export bills
     body: >-
-      The report is among the day's alerts, alongside the EU naming AWS and Azure its first cloud gatekeepers under the Digital Markets Act.
-    source: AI Weekly
+      The package includes the AI Overwatch, Chip Security, MATCH and Remote Access Security bills. It faces floor votes ahead of Friday's shutdown deadline.
+    source: CNBC, via AI Weekly
   - section: AI News
-    title: ByteDance team's 0.39B model generates and edits images on a phone
+    title: Meta releases Universal Brain Model for five kinds of brain recordings
     body: >-
-      DreamLite2 handles text-to-image generation and editing. The paper reports a 1024x1024 image in 1.93 seconds on an iPhone 17 Pro.
-    source: Hugging Face, via AI Weekly
+      One encoder reads EEG, MEG, iEEG, fMRI and fNIRS data. It ships with NeuralBench, a 74-task evaluation suite.
+    source: GitHub, via AI Weekly
   - section: AI News
-    title: Cloudflare ships cf CLI 1.0 for coding agents
+    title: ChatGPT tops iPhone free-app chart again; Gemini climbs to second
     body: >-
-      The command-line tool has more than 2,900 commands generated from Cloudflare's API schema and outputs structured JSON. It supports dry-run previews and can migrate from Wrangler in one command.
-    source: Cloudflare, via AI Weekly
+      ChatGPT ranked first on Apple's US free-app chart for the second year running. Gemini rose from tenth to second.
+    source: TechCrunch, via AI Weekly
   - section: On This Day
-    title: '1993: Doom is released'
+    title: '1948: UN General Assembly adopts the Universal Declaration of Human Rights'
     body: >-
-      The first-person shooter is later regarded as a forerunner of the genre.
+      The declaration set out fundamental rights to be protected worldwide. Dec. 10 is observed as Human Rights Day.
     source: Wikipedia
   - section: On This Day
     title: '1936: Edward VIII signs his abdication'
     body: >-
       He gave up the throne to marry Wallis Simpson, a divorcee, despite widespread British opposition. His brother became George VI.
-    source: Wikipedia
-  - section: On This Day
-    title: '1932: The Emu War ends'
-    body: >-
-      The Australian government ordered all forces withdrawn from the wildlife operation.
     source: Wikipedia
