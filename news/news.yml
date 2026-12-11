@@ -1,42 +1,69 @@
-generated: "2026-12-10T18:31:56-05:00"
+generated: "2026-12-11T06:31:48-05:00"
 stories:
   - section: Local Events
-    title: 20th Annual Bloomington Christmas Sing-Along
+    title: Bloomington Christmas Sing-Along turns 20
     body: >-
       Family-friendly community carol sing-along. Doors open at 6:30pm.
     when: Fri Dec 11
     where: Trinity Reformed Church, 2401 S. Endwright Rd.
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
     image: img/christmas-sing-along.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: IU students present Winter at Wylie House
     body: >-
-      Student-led showcase of local history. Drop in any time during the window.
+      Student-led showcase of local history using everyday objects to explore early life. Drop in any time during the window.
     when: Fri Dec 11, 4:30-6:30pm
     where: Wylie House Museum
     source: Visit Bloomington
+    image: img/wylie-house-showcase.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
-    title: Bloomington Poetry Slam
+    title: Comedian Lace Larrabee performs two nights
     body: >-
-      Open mic for local artists and writers, followed by a competitive slam.
-    when: Fri Dec 11
-    source: Visit Bloomington
-  - section: Local Events
-    title: Comedian Lace Larrabee returns for two nights
-    body: >-
-      The nationally touring comedian and host performs Friday and Saturday.
+      The nationally touring comedian, actress and host plays Friday and Saturday.
     when: Fri Dec 11 - Sat Dec 12
+    where: Comedy Attic
     source: Visit Bloomington
     image: img/lace-larrabee.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Memorial gathering for Jacky Liang at the courthouse
+    title: Bloomington Poetry Slam
     body: >-
-      A public memorial for the Chinese immigrant chef, who was attacked in Brooklyn on Nov. 25 and died Dec. 4, is planned in Bloomington. The flyer calls it National Jacky Liang Day.
+      Open mic for local artists, musicians and writers, followed by a competitive slam.
+    when: Fri Dec 11
+    source: Visit Bloomington
+  - section: Local Events
+    title: Charlie Jesseph Trio plays tonight
+    body: >-
+      Bloomington singer-songwriter blends acoustic soul, folk and R&B in a family-friendly show.
+    when: Fri Dec 11
+    source: Visit Bloomington
+  - section: Local Events
+    title: Improv Bloomington comedy show
+    body: >-
+      Live improv with scenes built from audience suggestions.
+    when: Sat Dec 12
+    source: Visit Bloomington
+    image: img/improv-bloomington.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Memorial gathering for chef Jacky Liang at the courthouse
+    body: >-
+      A public memorial for the Chinese immigrant chef, who was attacked in Brooklyn on Nov. 25 and died Dec. 4, is planned in Bloomington.
     when: Sat Dec 12, 1-2pm
     where: Monroe County Courthouse, 100 W. Kirkwood Ave.
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/10/bloomington-memorial-planned-for-jacky-liang-chef-killed-in-new-york-subway-attack/
+  - section: Local Events
+    title: Bloomington Winter Farmers' Market
+    body: >-
+      Indiana's oldest winter market, with produce, local meat and other vendors. Runs Saturdays through Mar 27, 2027.
+    when: Sat Dec 12
+    source: Visit Bloomington
+    image: img/winter-farmers-market.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Bingo Brunch at Cardinal Spirits
     body: >-
@@ -47,7 +74,7 @@ stories:
   - section: Local Events
     title: Annie at Constellation Stage & Screen
     body: >-
-      The Broadway musical opened today and runs through Jan 3, 2027.
+      The Broadway musical runs through Jan 3, 2027.
     when: Through Jan 3, 2027
     where: Waldron Auditorium
     source: Visit Bloomington
@@ -60,125 +87,133 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-    image: img/holiday-of-lights.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
-    title: Photographic Reflex at the Eskenazi Museum
+    title: Photographic Reflex closes Dec 20 at the Eskenazi
     body: >-
-      More than 100 works by 80 artists from the Lee Marks and John C. DePrez Jr. collection. Closes Dec 20.
+      More than 100 works by 80 artists spanning over 150 years, from the Lee Marks and John C. DePrez Jr. collection.
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-    image: img/photographic-reflex.jpg
-    image_credit: Eskenazi Museum of Art
   - section: Local News
     title: Second water main break restricts East Third Street
     body: >-
-      A second break west of the South College Mall Road intersection has added traffic restrictions. Drivers should avoid the intersection and expect delays. Eastbound drivers can still turn left onto State Road 46. City utilities crews are repairing it, and no end time has been given.
+      A second break west of the South College Mall Road intersection has added traffic restrictions. Drivers should avoid the intersection and expect delays.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/10/6723
-  - section: Local News
-    title: Bloomington chef Jacky Liang remembered after New York subway attack
-    body: >-
-      Liang, 42, was attacked returning home from work in Brooklyn on Nov. 25 and died Dec. 4. A 17-year-old was charged with murder Dec. 7, and a 13-year-old faces family-court charges. Prosecutors have found no evidence of a hate motive so far. A memorial is set for Saturday at the Monroe County Courthouse.
-    source: The Bloomingtonian
   - section: Local News
     title: Downtown parking free Dec. 18-25
     body: >-
       Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
-    title: Redevelopment Commission approves 45-unit supportive housing letter of intent
+    title: Dodds Street lots offered for housing at $41,000 each
     body: >-
-      The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space for people who are unsheltered.
+      The four R3-zoned lots at 813, 819, 825 and 831 W. Dodds Street can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
     source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/04/6710
   - section: Local News
-    title: Bryce Greene announces 2027 run for Bloomington council at-large seat
+    title: Late collector's Beatles records head to Bloomington auction
     body: >-
-      The doctoral student and community organizer will run in the Democratic primary, focusing on housing investment, restoring transit funding and expanding public services.
+      More than 1,000 lots of Beatles and classic rock records and memorabilia sell Jan. 21-22, 2027, online and with in-person bidding Jan. 22 at 701 Ransom Lane.
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/08/late-collectors-beatles-records-memorabilia-headed-to-auction-in-bloomington/
   - section: US News
-    title: House passes 344-74 bill funding government through March
+    title: House passes funding bill 344-74 as shutdown deadline arrives
     body: >-
-      The Senate has not finalized its own plan, so a shutdown threat before Friday's deadline remains.
+      The bill funds the government through March 2027. The Senate has not finalized its own plan, so a shutdown threat remains this weekend.
     source: Just Security
-  - section: US News
-    title: Supreme Court rules video privacy law covers online tracking
-    body: >-
-      In a unanimous opinion by Justice Gorsuch, the court held that the 1988 Video Privacy Protection Act applies to online tracking and targeted advertising.
-    source: Just Security
-  - section: US News
-    title: Education Department strips ABA of law school accreditation power
-    body: >-
-      Under Secretary Nicholas Kent removed the American Bar Association's authority to accredit law schools. The ABA council will appeal to Education Secretary Linda McMahon.
-    source: Just Security
-  - section: US News
-    title: Nvidia cuts Jensen Huang's base salary to $1
-    body: >-
-      After reinstating him, Nvidia also had him agree to forgo bonuses until 2028. He forfeited $189 million in share awards after resigning when his extramarital affairs became public.
-    source: Just Security
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
   - section: US News
     title: Senate Democrats seek independent commission on the Iran war
     body: >-
-      Sen. Adam Schiff and others want a panel modeled on the 9/11 Commission. President Trump rejected calls to withdraw troops, saying Iran can never have a nuclear weapon.
+      Sen. Adam Schiff and others want a panel modeled on the 9/11 Commission. A New York Times-reviewed email shows CENTCOM's commander warned advisers on Feb. 13 that more rigorous planning was needed after the first strikes. President Trump rejected calls to withdraw troops.
     source: Just Security
-  - section: World News
-    title: Putin says Russia holds the initiative and Donetsk's fall is inevitable
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
+  - section: US News
+    title: Hacker theft of FBI data likely exceeds 100,000 people
     body: >-
-      At his annual press conference, he said only the timing is open. Secretary of State Rubio called Zelenskyy's comments about the US ungrateful and softened earlier remarks on Russia's commitment to talks.
+      Rep. Jamie Raskin said ShinyHunters stole data on more than 100,000 people, including security clearance files, and that the final count will likely be higher.
     source: Just Security
-  - section: World News
-    title: Drone targets Colombian president's helicopter
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
+  - section: US News
+    title: Supreme Court rules video privacy law covers online tracking
     body: >-
-      President Abelardo De La Espriella said an explosives-laden drone targeted his helicopter as it flew into Pasto. The defense minister said one woman was killed and another person critically injured.
+      In a unanimous opinion, the court held that the 1988 Video Privacy Protection Act applies to modern online tracking and targeted advertising.
     source: Just Security
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
+  - section: US News
+    title: Education Department strips ABA of law school accreditation power
+    body: >-
+      Under Secretary Nicholas Kent removed the American Bar Association's authority to accredit law schools. The ABA plans to appeal to Education Secretary Linda McMahon.
+    source: Just Security
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
+  - section: World News
+    title: Putin says Donetsk's fall is inevitable; Rubio calls Zelenskyy ungrateful
+    body: >-
+      At his annual press conference, Putin said Russia holds the strategic initiative and only the timing is undecided. Secretary of State Rubio called Zelenskyy's comments about the US ungrateful, then softened earlier remarks on whether Russia is serious about a settlement.
+    source: Just Security
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
   - section: World News
     title: South Korea's parliament impeaches Supreme Court chief justice
     body: >-
-      The vote against Jo Hee-de is the first impeachment of a chief justice in the country's modern history. It sends the case to a Constitutional Court trial.
+      The vote against Jo Hee-de is the first impeachment of a chief justice in the country's modern history. A Constitutional Court trial follows.
     source: Just Security
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
+  - section: World News
+    title: Drone targets Colombian president's helicopter
+    body: >-
+      President Abelardo De La Espriella said an explosives-laden drone targeted his helicopter as it flew into Pasto. One woman was killed and another person critically injured.
+    source: Just Security
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
   - section: World News
     title: UK Met Office says 2027 virtually certain to be hottest year on record
     body: >-
       It projects global temperatures 2.84 to 3.28 degrees F above the 1850-1900 average.
     source: Just Security
+    url: https://www.justsecurity.org/178053/early-edition-december-10-2026/
   - section: AI News
-    title: AI-driven attacks disrupt state unemployment systems
+    title: AI-driven attacks disrupt unemployment systems in 17 states
     body: >-
-      At least 17 states have had unemployment systems disrupted since Dec. 4, and seven took their portals offline. Attackers filed claims in deceased people's names and changed claimants' email and bank details at scale.
+      Seven states took their portals offline. Attackers filed claims under deceased people's names and changed claimants' email and banking details at scale. Australia's prime minister has separately called for a global response to AI-assisted hacks.
     source: AP, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-10
   - section: AI News
     title: Dragos says Iranian hackers hit more than 100 US water utilities
     body: >-
       The malware, called Turntag, altered values on over 300 programmable logic controllers in at least nine states. Dragos assesses the code was likely written with AI.
     source: WIRED, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-10
   - section: AI News
     title: Broadcom AI chip sales reach $22.3 billion in the quarter
     body: >-
       Revenue rose 97% to $35.4 billion. Broadcom guided to $38.7 billion next quarter and raised its fiscal 2027 AI revenue outlook to $125 billion.
     source: CNBC, via AI Weekly
-  - section: AI News
-    title: Defense bill bundles four AI chip-export bills
-    body: >-
-      The package includes the AI Overwatch, Chip Security, MATCH and Remote Access Security bills. It faces floor votes ahead of Friday's shutdown deadline.
-    source: CNBC, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-10
   - section: AI News
     title: Meta releases Universal Brain Model for five kinds of brain recordings
     body: >-
-      One encoder reads EEG, MEG, iEEG, fMRI and fNIRS data. It ships with NeuralBench, a 74-task evaluation suite.
+      One encoder reads EEG, MEG, iEEG, fMRI and fNIRS data. It ships with NeuralBench, a 74-task evaluation suite, and small CPU-friendly variants.
     source: GitHub, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-10
   - section: AI News
-    title: ChatGPT tops iPhone free-app chart again; Gemini climbs to second
+    title: Google AI Ultra adds Gemini 4 allowance in seven third-party coding agents
     body: >-
-      ChatGPT ranked first on Apple's US free-app chart for the second year running. Gemini rose from tenth to second.
-    source: TechCrunch, via AI Weekly
+      Subscribers get a separate monthly Gemini 4 allowance in tools including Amp, OpenCode and Pi, running through Jan. 9, 2027.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-10
   - section: On This Day
-    title: '1948: UN General Assembly adopts the Universal Declaration of Human Rights'
+    title: "1972: Apollo 17 lands on the Moon"
     body: >-
-      The declaration set out fundamental rights to be protected worldwide. Dec. 10 is observed as Human Rights Day.
+      The last Apollo mission touched down on the lunar surface.
     source: Wikipedia
   - section: On This Day
-    title: '1936: Edward VIII signs his abdication'
+    title: "2008: Bernie Madoff arrested"
     body: >-
-      He gave up the throne to marry Wallis Simpson, a divorcee, despite widespread British opposition. His brother became George VI.
+      He was charged with securities fraud over a $64.8 billion Ponzi scheme.
+    source: Wikipedia
+  - section: On This Day
+    title: "1789: University of North Carolina chartered"
+    body: >-
+      The school at Chapel Hill received its charter.
     source: Wikipedia
