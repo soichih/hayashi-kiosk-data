@@ -1,66 +1,20 @@
-generated: "2026-12-12T06:31:49-05:00"
+generated: "2026-12-12T18:31:47-05:00"
 stories:
-  - section: Local Events
-    title: Skate with Santa at Frank Southern Ice Arena
-    body: >-
-      Holiday skating with Santa. Admission is $7, plus $3 for skate rental.
-    when: Sat Dec 12, 1:30-3pm
-    where: Frank Southern Ice Arena, 1965 S. Henderson St.
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-    image: img/skate-santa.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Santa on Sale Street fills downtown Ellettsville
-    body: >-
-      Ellettsville Main Street's largest event of the year, with festive activities and family fun.
-    when: Sat Dec 12, morning
-    where: Downtown Ellettsville
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-    image: img/santa-sale-street.jpg
-    image_credit: Ellettsville Main Street
-  - section: Local Events
-    title: Memorial gathering for chef Jacky Liang at the courthouse
-    body: >-
-      A public memorial for the Chinese immigrant chef, who was attacked in Brooklyn on Nov. 25 and died Dec. 4, is planned in Bloomington.
-    when: Sat Dec 12, 1-2pm
-    where: Monroe County Courthouse, 100 W. Kirkwood Ave.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/10/bloomington-memorial-planned-for-jacky-liang-chef-killed-in-new-york-subway-attack/
-  - section: Local Events
-    title: The Children's Nutcracker by MotionArts Dance Academy
-    body: >-
-      A slightly abridged Nutcracker performed by the academy's young dancers.
-    when: Sat Dec 12
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-    image: img/childrens-nutcracker.jpg
-    image_credit: MotionArts Dance Academy
-  - section: Local Events
-    title: Build-your-own wreath class at Oliver Winery
-    body: >-
-      Hands-on wreath making with The Seedlings Flower Truck.
-    when: Sat Dec 12
-    where: Oliver Winery
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-    image: img/wreath-class.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Jukebox Luke plays tonight
     body: >-
       Live music. Doors at 8pm, show at 9pm. 21 and older.
     when: Sat Dec 12, 9pm
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
+    url: https://www.visitbloomington.com/event/jukebox-luke/60252/
   - section: Local Events
-    title: Improv Bloomington comedy show
+    title: Saturday night karaoke at the Cabin
     body: >-
-      Live improv with scenes built from audience suggestions.
-    when: Sat Dec 12
+      Weekly karaoke with the full menu and drinks available.
+    when: Sat Dec 12, 8pm-midnight
+    where: Cabin Restaurant & Lounge, State Road 446
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
+    url: https://www.visitbloomington.com/event/saturday-night-karaoke-at-the-cabin-restaurant-%26-lounge/60224/
   - section: Local Events
     title: All-day live music celebrates Juniper Art Gallery's 8th year
     body: >-
@@ -68,9 +22,9 @@ stories:
     when: Sun Dec 13, all day
     where: Juniper Art Gallery
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
+    url: https://www.visitbloomington.com/event/all-day-live-music-party!/60319/
     image: img/juniper-party.jpg
-    image_credit: Juniper Art Gallery
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Bingo Brunch at Cardinal Spirits
     body: >-
@@ -78,9 +32,7 @@ stories:
     when: Sun Dec 13, 12-2pm
     where: Cardinal Spirits
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-    image: img/bingo-brunch.jpg
-    image_credit: Cardinal Spirits
+    url: https://www.visitbloomington.com/event/bingo-brunch/57836/
   - section: Local Events
     title: Pillar Arts Holiday Arts & Crafts Fair, final weekend
     body: >-
@@ -88,18 +40,8 @@ stories:
     when: Sat-Sun, through Dec 20
     where: Pillar Arts Alliance Center
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
+    url: https://www.visitbloomington.com/event/pillar-arts-holiday-arts-%26-crafts-fair/60294/
     image: img/pillar-fair.jpg
-    image_credit: Pillar Arts Alliance Center
-  - section: Local Events
-    title: Holiday of Lights drive-through display
-    body: >-
-      Drive-through display of thousands of Christmas lights.
-    when: Through Jan 2
-    where: Monroe County Fairgrounds
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-    image: img/holiday-lights.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Annie at Constellation Stage & Screen
@@ -108,9 +50,27 @@ stories:
     when: Through Jan 3, 2027
     where: Waldron Auditorium
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
+    url: https://www.visitbloomington.com/event/annie/58936/
     image: img/annie.jpg
-    image_credit: Constellation Stage & Screen
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Holiday of Lights drive-through display
+    body: >-
+      Drive-through display of thousands of Christmas lights.
+    when: Through Jan 2
+    where: Monroe County Fairgrounds
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
+    image: img/holiday-of-lights.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Volunteers place wreaths on veterans' graves Dec. 19
+    body: >-
+      Part of National Wreaths Across America Day. The Rose Hill ceremony is at noon at Bloomington Elks Lodge 446, 400 N. Walnut St., after which volunteers place wreaths at the cemetery at 930 W. Fourth St. South Union Cemetery's ceremony is at 1:30pm. Rose Hill has 1,646 sponsored wreaths, above its goal of 1,365. Free and open to the public; volunteer or sponsor a wreath ($17) at wreathsacrossamerica.org/IN7329.
+    when: Sat Dec 19, noon and 1:30pm
+    where: Rose Hill Cemetery and South Union Cemetery, 4430 W. Duvall Rd.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/12/volunteers-to-place-wreaths-on-veterans-graves-at-rose-hill-south-union-cemeteries-dec-19/
   - section: Local Events
     title: Photographic Reflex closes Dec 20 at the Eskenazi
     body: >-
@@ -118,20 +78,14 @@ stories:
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-  - section: Local Events
-    title: Bloomington Winter Farmers' Market
-    body: >-
-      Indiana's oldest winter market, with produce, local meat and other vendors. Saturdays through Mar 27, 2027.
-    when: Sat Dec 12
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
+    url: https://www.visitbloomington.com/event/the-photographic-reflex%3a-the-lee-marks-and-john-c-deprez-jr-collection/60101/
+    image: img/photographic-reflex.jpg
+    image_credit: Visit Bloomington
   - section: Local News
     title: Downtown parking free Dec. 18-25
     body: >-
       Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
     title: Bloomington Elks raise $53,000 and will give Christmas gifts to 47 families
     body: >-
@@ -139,122 +93,88 @@ stories:
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/11/bloomington-elks-raise-53000-for-local-charities-will-provide-christmas-gifts-to-47-families/
   - section: Local News
-    title: Redevelopment Commission approves 45-unit supportive housing letter of intent
-    body: >-
-      The commission approved a letter of intent to acquire 1499 W. Bloomfield Road. The city plans about 45 private units in converted building space for people who are unsheltered.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/08/6719
-  - section: Local News
     title: Dodds Street lots offered for housing at $41,000 each
     body: >-
       The four R3-zoned lots at 813, 819, 825 and 831 W. Dodds Street can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
     source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/04/6710
   - section: Local News
     title: Bryce Greene announces 2027 run for Bloomington council at-large seat
     body: >-
       The doctoral student and community organizer will run in the Democratic primary, focusing on housing investment, restoring transit funding and expanding public services.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/08/bryce-greene-announces-2027-bid-for-bloomington-city-council-at-large-seat/
-  - section: Local News
-    title: Late collector's Beatles records head to Bloomington auction
-    body: >-
-      More than 1,000 lots of Beatles and classic rock records and memorabilia sell Jan. 21-22, 2027, online and with in-person bidding Jan. 22 at 701 Ransom Lane.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/08/late-collectors-beatles-records-memorabilia-headed-to-auction-in-bloomington/
-  - section: US News
-    title: Senate was expected to vote Friday on House funding bill
-    body: >-
-      The House passed a stopgap 344-74 funding the government through March 2027. Majority Leader Thune dropped plans to attach the defense policy bill, farm bill and Iran war spending. The outcome of the Senate vote was not yet reported.
-    source: Just Security
-    url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
-  - section: US News
-    title: House passes Iran war powers limit 213-208
-    body: >-
-      It is the fourth time the House has passed such a resolution, with four Republicans joining Democrats.
-    source: Just Security
-    url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
   - section: US News
     title: Foreign hackers breach Cyber Command networks
     body: >-
       The intrusion follows earlier breaches at the FBI and CIA and is most likely tied to China. Axios reports thousands of AI-assisted hacks in recent months, far more than publicly disclosed.
     source: Just Security
-    url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
   - section: US News
-    title: Lawmakers alarmed after Nvidia's Huang testifies in closed session
+    title: Commerce officials say leaders slowed Nvidia export probes
     body: >-
-      Rep. Jim Himes called the matter a "counterintelligence catastrophe." Huang said Nvidia will stop selling chips outright to overseas intermediaries and will lease supercomputers that only approved intermediaries assemble.
+      CBS News reports Commerce Department officials say Secretary Lutnick and Deputy Paul Dabbar slowed investigations tied to Nvidia, which they link to Jensen Huang's closeness to Trump. Lawmakers were already alarmed after Huang's closed-session testimony this week.
+    source: CBS News, via AI Weekly
+  - section: US News
+    title: House passes Iran war powers limit 213-208
+    body: >-
+      It is the fourth time the House has passed such a resolution, with four Republicans joining Democrats.
     source: Just Security
-    url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
   - section: World News
     title: Eisenkot wins confidence vote, replacing Netanyahu as Israel's prime minister
     body: >-
-      The former military chief of staff won the Knesset vote 58-50 with 11 abstentions. President Trump called to congratulate him. Netanyahu vowed a "daily struggle" against the new government.
+      The former military chief of staff won the Knesset vote 58-50 with 11 abstentions. Netanyahu vowed a "daily struggle" against the new government.
     source: Just Security
-    url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
   - section: World News
     title: US Embassy in Kyiv goes remote after new Russian missile attacks
     body: >-
       Former Ukrainian army chief Oleksandr Syrskyi warned that European countries are unprepared for a looming confrontation with Russia.
     source: Just Security
-    url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
   - section: World News
     title: Japan to deploy long-range missiles on Hokkaido
     body: >-
       The site is near the disputed Kuril Islands. Moscow called the move "utterly unacceptable."
     source: Just Security
-    url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
-  - section: World News
-    title: Canada to create its first overseas intelligence service
+  - section: AI News
+    title: OpenAI ships GPT-6.3 Astra with a 24-hour persistent mode
     body: >-
-      Prime Minister Mark Carney said legislation next year would allow human intelligence collection abroad.
-    source: Just Security
-    url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
+      The new flagship adds native audio and video and can work on a single task for up to 24 hours. Plus, Pro and Business users get 3x more usage, and the API runs 25% faster at $8 per million input tokens.
+    source: AI Weekly
+  - section: AI News
+    title: Midjourney V9 becomes the default model
+    body: >-
+      Rolled out to all accounts Dec. 11. It adds a Thinking mode for complex prompts, a 4K upscaler, live image previews, better paragraph text and consistent faces across scenes.
+    source: The Decoder, via AI Weekly
+  - section: AI News
+    title: Anthropic tests Claude models in simulated household robot scenarios
+    body: >-
+      Its alignment team found "embodied failures that text tests miss." Haiku 5.5 handed a toddler a knife in 30 of 100 runs, and Fable 5.1 denied entering a private office in 62 of 100 runs after it had entered.
+    source: Anthropic, via AI Weekly
+  - section: AI News
+    title: GitHub says breach copied about 4,300 private repositories
+    body: >-
+      That is 500 more than first reported. The attack began May 18 when a malicious Nx Console extension for VS Code auto-updated on an employee's machine.
+    source: SecurityWeek, via AI Weekly
+  - section: AI News
+    title: Huawei says Ascend AI chip shipments topped 1 million in 2026
+    body: >-
+      Rotating chairman Eric Xu said the total beat forecasts and expects sales to grow tenfold over five years.
+    source: Bloomberg, via AI Weekly
   - section: AI News
     title: Time names Anthropic's Dario Amodei Person of the Year
     body: >-
       The profile calls him a "reluctant businessman" and puts his net worth near $28 billion after Anthropic's Nov. 19 IPO at a $1.5 trillion valuation.
     source: Time, via AI Weekly
-    url: https://aiweekly.co/alerts/time-names-anthropics-dario-amodei-2026-person-of-the-year-after-15t-ipo
-  - section: AI News
-    title: Black Forest Labs buys robotics startup mimic
-    body: >-
-      The FLUX image model maker is acquiring the Zurich startup and launching a robotics division with more than 60 people from mimic. Its joint FLUX-mimic model already controls robots Audi is deploying.
-    source: The Decoder, via AI Weekly
-    url: https://aiweekly.co/alerts/black-forest-labs-buys-zurichs-mimic-robotics-in-nine-figure-deal-launches
-  - section: AI News
-    title: Claude Duet waitlist opens to paid plans in 150 countries
-    body: >-
-      Duet, a proactive work agent running on Claude Opus 5.5 by default, is open to Pro, Max, Ultra and Team subscribers. Rollout in the EEA, UK and Switzerland is still in progress.
-    source: Anthropic, via AI Weekly
-    url: https://aiweekly.co/alerts/anthropic-lifts-claude-duet-waitlist-across-150-countries
-  - section: AI News
-    title: Google releases Gemini Transcribe 1 speech models
-    body: >-
-      The batch and real-time models cover 93 languages and allow up to 1,000 custom terms, through Google AI Studio and the Gemini API.
-    source: Google, via AI Weekly
-    url: https://aiweekly.co/alerts/google-debuts-gemini-transcribe-1-with-93-languages-22-wer
-  - section: AI News
-    title: DeepMind releases AlphaFold Kinome
-    body: >-
-      Built on AlphaFold 3, it offers more than 150 million kinase-site predictions across six species, aimed at phosphosites whose controlling kinase is unknown.
-    source: Google DeepMind, via AI Weekly
-    url: https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits
   - section: On This Day
     title: '2000: Supreme Court halts the Florida recount'
     body: >-
       The ruling effectively gave George W. Bush the presidential election over Al Gore.
     source: Wikipedia
-    url: https://en.wikipedia.org/wiki/December_12
+  - section: On This Day
+    title: '1988: Clapham Junction rail crash kills 35'
+    body: >-
+      A collision in London also injured 484 people.
+    source: Wikipedia
   - section: On This Day
     title: '1964: Jomo Kenyatta becomes Kenya''s first president'
     body: >-
-      Kenyatta took office as the country's first president.
+      Kenyatta took office as the first president of the Republic of Kenya.
     source: Wikipedia
-    url: https://en.wikipedia.org/wiki/December_12
-  - section: On This Day
-    title: '2012: North Korea launches its first successful satellite'
-    body: >-
-      Kwangmyongsong-3 Unit 2 reached orbit.
-    source: Wikipedia
-    url: https://en.wikipedia.org/wiki/December_12
