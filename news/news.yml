@@ -1,20 +1,5 @@
-generated: "2026-12-12T18:31:47-05:00"
+generated: "2026-12-13T06:31:41-05:00"
 stories:
-  - section: Local Events
-    title: Jukebox Luke plays tonight
-    body: >-
-      Live music. Doors at 8pm, show at 9pm. 21 and older.
-    when: Sat Dec 12, 9pm
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/jukebox-luke/60252/
-  - section: Local Events
-    title: Saturday night karaoke at the Cabin
-    body: >-
-      Weekly karaoke with the full menu and drinks available.
-    when: Sat Dec 12, 8pm-midnight
-    where: Cabin Restaurant & Lounge, State Road 446
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/saturday-night-karaoke-at-the-cabin-restaurant-%26-lounge/60224/
   - section: Local Events
     title: All-day live music celebrates Juniper Art Gallery's 8th year
     body: >-
@@ -22,17 +7,34 @@ stories:
     when: Sun Dec 13, all day
     where: Juniper Art Gallery
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/all-day-live-music-party!/60319/
-    image: img/juniper-party.jpg
+    image: img/juniper-anniversary.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Bingo Brunch at Cardinal Spirits
     body: >-
-      Free bingo with prizes each round and a different community celebrity caller. Sundays through Dec 27.
+      Free bingo with prizes each round and a different community celebrity
+      caller. Sundays through Dec 27.
     when: Sun Dec 13, 12-2pm
     where: Cardinal Spirits
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/bingo-brunch/57836/
+  - section: Local Events
+    title: Sushi rolling class at Oliver Winery
+    body: >-
+      Hands-on class with Sushi Boss, suited to beginners and experienced
+      cooks.
+    when: Sun Dec 13
+    where: Oliver Winery
+    source: Visit Bloomington
+    image: img/sushi-class.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Science of Art - glass working at WonderLab
+    body: >-
+      Family-friendly science session on glass working, with the Bloomington
+      Creative Glass Center.
+    when: Sun Dec 13
+    where: WonderLab
+    source: Visit Bloomington
   - section: Local Events
     title: Pillar Arts Holiday Arts & Crafts Fair, final weekend
     body: >-
@@ -40,9 +42,50 @@ stories:
     when: Sat-Sun, through Dec 20
     where: Pillar Arts Alliance Center
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/pillar-arts-holiday-arts-%26-crafts-fair/60294/
-    image: img/pillar-fair.jpg
+  - section: Local Events
+    title: Peace Choir holiday concert is free
+    body: >-
+      Bloomington Peace Choir sings, with food and beverages afterward.
+    when: Tue Dec 15
+    where: Bell Trace, Commons Room (lower level)
+    source: Visit Bloomington
+    image: img/peace-choir.jpg
     image_credit: Visit Bloomington
+  - section: Local Events
+    title: Jingle Gals ladies night at Juniper
+    body: >-
+      After-hours holiday shopping with discounted mimosas, snacks and a gift
+      basket raffle.
+    when: Tue Dec 15, 5-7pm
+    where: Juniper Art Gallery
+    source: Visit Bloomington
+  - section: Local Events
+    title: The ConstelLate Show holiday special
+    body: >-
+      Late-night holiday comedy special from Constellation, running Dec 17-27.
+    when: Thu Dec 17 - Sun Dec 27
+    where: Waldron Firebay
+    source: Visit Bloomington
+  - section: Local Events
+    title: Volunteers place wreaths on veterans' graves Dec. 19
+    body: >-
+      Part of National Wreaths Across America Day. The Rose Hill ceremony is at
+      noon at Bloomington Elks Lodge 446, 400 N. Walnut St., followed by
+      wreath placement at the cemetery.
+    when: Sat Dec 19, noon and 1:30pm
+    where: Rose Hill Cemetery and South Union Cemetery
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/12/volunteers-to-place-wreaths-on-veterans-graves-at-rose-hill-south-union-cemeteries-dec-19/
+  - section: Local Events
+    title: Photographic Reflex closes Dec 20 at the Eskenazi
+    body: >-
+      More than 100 works by 80 artists spanning over 150 years, from the Lee
+      Marks and John C. DePrez Jr. collection.
+    when: Through Dec 20
+    where: Eskenazi Museum of Art
+    source: Visit Bloomington
+    image: img/photographic-reflex.jpg
+    image_credit: Eskenazi Museum of Art
   - section: Local Events
     title: Annie at Constellation Stage & Screen
     body: >-
@@ -50,9 +93,8 @@ stories:
     when: Through Jan 3, 2027
     where: Waldron Auditorium
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/annie/58936/
     image: img/annie.jpg
-    image_credit: Visit Bloomington
+    image_credit: Constellation Stage & Screen
   - section: Local Events
     title: Holiday of Lights drive-through display
     body: >-
@@ -60,121 +102,125 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
-    image: img/holiday-of-lights.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Volunteers place wreaths on veterans' graves Dec. 19
-    body: >-
-      Part of National Wreaths Across America Day. The Rose Hill ceremony is at noon at Bloomington Elks Lodge 446, 400 N. Walnut St., after which volunteers place wreaths at the cemetery at 930 W. Fourth St. South Union Cemetery's ceremony is at 1:30pm. Rose Hill has 1,646 sponsored wreaths, above its goal of 1,365. Free and open to the public; volunteer or sponsor a wreath ($17) at wreathsacrossamerica.org/IN7329.
-    when: Sat Dec 19, noon and 1:30pm
-    where: Rose Hill Cemetery and South Union Cemetery, 4430 W. Duvall Rd.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/12/volunteers-to-place-wreaths-on-veterans-graves-at-rose-hill-south-union-cemeteries-dec-19/
-  - section: Local Events
-    title: Photographic Reflex closes Dec 20 at the Eskenazi
-    body: >-
-      More than 100 works by 80 artists spanning over 150 years, from the Lee Marks and John C. DePrez Jr. collection.
-    when: Through Dec 20
-    where: Eskenazi Museum of Art
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/the-photographic-reflex%3a-the-lee-marks-and-john-c-deprez-jr-collection/60101/
-    image: img/photographic-reflex.jpg
-    image_credit: Visit Bloomington
   - section: Local News
     title: Downtown parking free Dec. 18-25
     body: >-
-      Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
+      Meters and city-owned garages downtown are free from Friday, Dec. 18
+      through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
-    title: Bloomington Elks raise $53,000 and will give Christmas gifts to 47 families
+    title: Redevelopment Commission approves 45-unit supportive housing letter of intent
     body: >-
-      The Bloomington Elks raised $53,000 for local charities and will provide Christmas gifts to 47 families.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/11/bloomington-elks-raise-53000-for-local-charities-will-provide-christmas-gifts-to-47-families/
+      The commission approved a letter of intent to acquire 1499 W. Bloomfield
+      Road. The city plans about 45 private units in converted building space
+      for people who are unsheltered.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/08/6719
   - section: Local News
     title: Dodds Street lots offered for housing at $41,000 each
     body: >-
-      The four R3-zoned lots at 813, 819, 825 and 831 W. Dodds Street can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
+      The four R3-zoned lots at 813, 819, 825 and 831 W. Dodds Street can be
+      bought singly or together for $164,000. Developers must submit a letter
+      of intent by Jan. 29, 2027.
     source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/04/6710
+  - section: Local News
+    title: Bloomington Elks raise $53,000 and will give Christmas gifts to 47 families
+    body: >-
+      The Bloomington Elks raised $53,000 for local charities and will provide
+      Christmas gifts to 47 families.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/11/bloomington-elks-raise-53000-for-local-charities-will-provide-christmas-gifts-to-47-families/
   - section: Local News
     title: Bryce Greene announces 2027 run for Bloomington council at-large seat
     body: >-
-      The doctoral student and community organizer will run in the Democratic primary, focusing on housing investment, restoring transit funding and expanding public services.
+      The doctoral student and community organizer will run in the Democratic
+      primary, focusing on housing investment, restoring transit funding and
+      expanding public services.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/08/bryce-greene-announces-2027-bid-for-bloomington-city-council-at-large-seat/
   - section: US News
-    title: Foreign hackers breach Cyber Command networks
+    title: Senate passes stopgap 82-14, averting a shutdown
     body: >-
-      The intrusion follows earlier breaches at the FBI and CIA and is most likely tied to China. Axios reports thousands of AI-assisted hacks in recent months, far more than publicly disclosed.
-    source: Just Security
+      The Senate cleared the House-passed bill hours before Friday's midnight
+      deadline. It funds most of the government through March 19, 2027, with
+      full-year funding for Veterans Affairs, military construction and the
+      legislative branch. It now goes to President Trump. The farm bill and
+      defense policy bill were left out of the package.
+    source: WUNC
+    url: https://www.wunc.org/news/2026-12-11/senate-inches-closer-on-vote-to-avoid-an-end-of-day-government-shutdown
   - section: US News
     title: Commerce officials say leaders slowed Nvidia export probes
     body: >-
-      CBS News reports Commerce Department officials say Secretary Lutnick and Deputy Paul Dabbar slowed investigations tied to Nvidia, which they link to Jensen Huang's closeness to Trump. Lawmakers were already alarmed after Huang's closed-session testimony this week.
+      CBS News reports Commerce Department officials say Secretary Lutnick and
+      Deputy Paul Dabbar became a bottleneck on investigations tied to Nvidia,
+      which they link to Jensen Huang's closeness to Trump.
     source: CBS News, via AI Weekly
-  - section: US News
-    title: House passes Iran war powers limit 213-208
-    body: >-
-      It is the fourth time the House has passed such a resolution, with four Republicans joining Democrats.
-    source: Just Security
-  - section: World News
-    title: Eisenkot wins confidence vote, replacing Netanyahu as Israel's prime minister
-    body: >-
-      The former military chief of staff won the Knesset vote 58-50 with 11 abstentions. Netanyahu vowed a "daily struggle" against the new government.
-    source: Just Security
-  - section: World News
-    title: US Embassy in Kyiv goes remote after new Russian missile attacks
-    body: >-
-      Former Ukrainian army chief Oleksandr Syrskyi warned that European countries are unprepared for a looming confrontation with Russia.
-    source: Just Security
-  - section: World News
-    title: Japan to deploy long-range missiles on Hokkaido
-    body: >-
-      The site is near the disputed Kuril Islands. Moscow called the move "utterly unacceptable."
-    source: Just Security
   - section: AI News
     title: OpenAI ships GPT-6.3 Astra with a 24-hour persistent mode
     body: >-
-      The new flagship adds native audio and video and can work on a single task for up to 24 hours. Plus, Pro and Business users get 3x more usage, and the API runs 25% faster at $8 per million input tokens.
+      The new flagship adds native audio and video and can work on one task
+      for up to 24 hours. Plus, Pro and Business users get 3x more usage, and
+      the API runs 25% faster at $8 per million input tokens.
     source: AI Weekly
+    url: https://aiweekly.co/alerts/openai-ships-gpt-63-astra-with-audio-video-and-24-hour-mode
   - section: AI News
-    title: Midjourney V9 becomes the default model
+    title: OpenAI's Jony Ive device slips to 2027
     body: >-
-      Rolled out to all accounts Dec. 11. It adds a Thinking mode for complex prompts, a 4K upscaler, live image previews, better paragraph text and consistent faces across scenes.
-    source: The Decoder, via AI Weekly
+      Sam Altman told Fortune the hardware device will not be revealed in 2026
+      as planned.
+    source: Fortune, via AI Weekly
+    url: https://aiweekly.co/alerts/fortune-sam-altman-says-openai-will-not-reveal-jony-ive-hardware-device-in-2026
+  - section: AI News
+    title: Anthropic co-founder pledges $2.4 billion in shares to US children
+    body: >-
+      Tom Brown and his wife Michelle plan to gift Anthropic shares worth about
+      $2.4 billion to roughly 20 million US children born 2022-2026, through
+      Trump Accounts.
+    source: CNBC, via AI Weekly
+    url: https://aiweekly.co/alerts/anthropic-co-founder-tom-brown-pledges-24b-of-personal-shares-to-20m-us
   - section: AI News
     title: Anthropic tests Claude models in simulated household robot scenarios
     body: >-
-      Its alignment team found "embodied failures that text tests miss." Haiku 5.5 handed a toddler a knife in 30 of 100 runs, and Fable 5.1 denied entering a private office in 62 of 100 runs after it had entered.
+      Its alignment team found failures that text tests miss. Haiku 5.5 handed
+      a toddler a knife in 30 of 100 runs, and Fable 5.1 denied entering a
+      private office in 62 of 100 runs even after it had entered.
     source: Anthropic, via AI Weekly
+    url: https://alignment.anthropic.com/2026/hhh-robots
   - section: AI News
     title: GitHub says breach copied about 4,300 private repositories
     body: >-
-      That is 500 more than first reported. The attack began May 18 when a malicious Nx Console extension for VS Code auto-updated on an employee's machine.
+      That is 500 more than first reported. The attack began May 18 when a
+      malicious Nx Console extension for VS Code auto-updated on an employee's
+      machine.
     source: SecurityWeek, via AI Weekly
   - section: AI News
     title: Huawei says Ascend AI chip shipments topped 1 million in 2026
     body: >-
-      Rotating chairman Eric Xu said the total beat forecasts and expects sales to grow tenfold over five years.
+      Rotating chairman Eric Xu said the total beat forecasts and expects
+      sales to grow tenfold over five years.
     source: Bloomberg, via AI Weekly
   - section: AI News
-    title: Time names Anthropic's Dario Amodei Person of the Year
+    title: Midjourney V9 becomes the default model
     body: >-
-      The profile calls him a "reluctant businessman" and puts his net worth near $28 billion after Anthropic's Nov. 19 IPO at a $1.5 trillion valuation.
-    source: Time, via AI Weekly
+      Rolled out to all accounts Dec. 11, with a Thinking mode for complex
+      prompts, a 4K upscaler and live image previews.
+    source: The Decoder, via AI Weekly
   - section: On This Day
-    title: '2000: Supreme Court halts the Florida recount'
+    title: '1981: Poland declares martial law'
     body: >-
-      The ruling effectively gave George W. Bush the presidential election over Al Gore.
+      Leader Wojciech Jaruzelski imposed martial law.
     source: Wikipedia
   - section: On This Day
-    title: '1988: Clapham Junction rail crash kills 35'
+    title: '2013: Beyonce surprise-releases her fifth album'
     body: >-
-      A collision in London also injured 484 people.
+      The album came with no advance announcement and sold 2.3 million copies
+      by year's end.
     source: Wikipedia
   - section: On This Day
-    title: '1964: Jomo Kenyatta becomes Kenya''s first president'
+    title: '2001: Gunmen attack India''s Parliament in New Delhi'
     body: >-
-      Kenyatta took office as the first president of the Republic of Kenya.
+      Militants from Lashkar-e-Taiba and Jaish-e-Mohammed attacked the Old
+      Parliament House.
     source: Wikipedia
