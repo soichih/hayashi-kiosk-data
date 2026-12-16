@@ -1,22 +1,24 @@
-generated: "2026-12-15T18:31:47-05:00"
+generated: "2026-12-16T06:32:11-05:00"
 stories:
-  - section: Local Events
-    title: The Boys & The Brit play Wednesday night
+  - section: Weather Alert
+    title: Special weather statement for Monroe County until 10am
     body: >-
-      Live music show for ages 21 and older. Doors at 9pm, show at 10pm.
-    when: Wed Dec 16, 10pm
+      NWS Indianapolis says up to 2 inches of overnight snow has left slick roads, and patchy black ice is possible where fog is isolated. Conditions should improve by 10am as temperatures rise to or above freezing.
+    when: Until 10am Wed Dec 16
+    source: National Weather Service
+
+  - section: Local Events
+    title: Wednesday pub quiz at Lennie's
+    body: >-
+      Free trivia, all ages. Seating at 8pm, trivia at 8:30pm, with gift-card prizes of $50, $25 and $15. Bottles of wine are $10 off.
+    when: Wed Dec 16, 8:30pm
+    where: Lennie's
     source: Visit Bloomington
   - section: Local Events
-    title: Moxy plays Thursday night
+    title: Free live holiday music at Cardinal Spirits Thursday
     body: >-
-      Live music show for ages 21 and older. Doors at 8pm, show at 9pm.
-    when: Thu Dec 17, 9pm
-    source: Visit Bloomington
-  - section: Local Events
-    title: Free live holiday music at Cardinal Spirits
-    body: >-
-      Thursday-night holiday music with cocktails, running through Dec 31.
-    when: Thu Dec 17 and Dec 24
+      Thursday-night holiday music with cocktails, repeating Dec 24.
+    when: Thu Dec 17
     where: Cardinal Spirits
     source: Visit Bloomington
   - section: Local Events
@@ -26,6 +28,8 @@ stories:
     when: Thu Dec 17 - Sun Dec 27
     where: Waldron Firebay
     source: Visit Bloomington
+    image: img/constellate-show.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Postmodern Jazz Quartet plays Morgenstern Books
     body: >-
@@ -33,20 +37,18 @@ stories:
     when: Fri Dec 18, 6:30-8:30pm
     where: Morgenstern Books
     source: Visit Bloomington
-    image: img/morgenstern.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: 'Preservation Hall Jazz Band: Creole Christmas'
     body: >-
-      New Orleans classics and holiday tunes with a Creole twist.
+      New Orleans-style jazz with holiday tunes and a Creole twist.
     when: Fri Dec 18
     source: Visit Bloomington
     image: img/preservation-hall.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Brian Bates makes his Comedy Attic debut
+    title: Nashville comic Brian Bates debuts at Comedy Attic
     body: >-
-      The Nashville comedian plays two nights.
+      Two nights of stand-up from the Nashville comedian.
     when: Fri Dec 18 - Sat Dec 19
     where: Comedy Attic
     source: Visit Bloomington
@@ -60,20 +62,13 @@ stories:
     where: Rose Hill Cemetery and South Union Cemetery
     source: The Bloomingtonian
   - section: Local Events
-    title: Photographic Reflex closes Dec 20 at the Eskenazi
+    title: Photographic Reflex closes Sunday at the Eskenazi
     body: >-
       More than 100 photographs by 80 artists spanning over 150 years, from the Lee Marks and John C. DePrez Jr. collection.
     when: Through Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-  - section: Local Events
-    title: Annie at Constellation Stage & Screen
-    body: >-
-      The Broadway musical runs through Jan 3, 2027.
-    when: Through Jan 3, 2027
-    where: Waldron Auditorium
-    source: Visit Bloomington
-    image: img/annie.jpg
+    image: img/photographic-reflex.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
@@ -82,30 +77,68 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
+  - section: Local Events
+    title: Annie at Constellation Stage & Screen
+    body: >-
+      The Broadway musical runs through Jan 3, 2027.
+    when: Through Jan 3, 2027
+    where: Waldron Auditorium
+    source: Visit Bloomington
+
+  - section: Local News
+    title: College Mall shooting suspect arrested in Indianapolis
+    body: >-
+      U.S. Marshals arrested Nikolas Ray Bridgewater, 19, without incident at about 7:20pm Tuesday after a stop on Interstate 65. He was held on a warrant for murder and criminal recklessness, and detectives were interviewing him.
+
+      Police identified the victim as Gregory Baker Jr., 19, of Bloomington, shot Sunday inside the Foot Locker at College Mall. They believe it followed an earlier disturbance. An autopsy was scheduled for Wednesday. Bridgewater is presumed innocent unless proven guilty.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/15/suspect-arrested-in-fatal-college-mall-shooting-in-bloomington/
+  - section: Local News
+    title: City seeks residents for boards and commissions
+    body: >-
+      Open seats include the Arts Commission, Environmental Commission, Historic Preservation Commission, Human Rights Commission and the Commission on Sustainability and Resilience. Most require city residency. Apply through the city's board vacancy page; several other terms expire Jan. 31, 2027.
+    source: City of Bloomington
   - section: Local News
     title: Anonymous donor will match Salvation Army kettle gifts up to $14,000
     body: >-
-      Red Kettle donations in Monroe County are doubled from Dec. 17 through Christmas Eve, until the match runs out, potentially raising $28,000. Kettles are at Walmart, Sam's Club, Kroger and Hobby Lobby. The Salvation Army also needs bell ringers for two-hour shifts; sign up at salarmy.us/BloomingtonBellRinger.
-    source: The Bloomingtonian
-  - section: Local News
-    title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
-    body: >-
-      Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Rural centers in Ellettsville, Westside, Southside and New Unionville take them Mon, Wed, Fri and Sat, 7am-6pm. Artificial trees go in the scrap metal bins. Trees are chipped into mulch.
-    source: The Bloomingtonian
-  - section: Local News
-    title: Murder warrant issued for suspect in College Mall shooting
-    body: >-
-      A 19-year-old man was shot and killed inside the Foot Locker at College Mall on Sunday. Bloomington police identified the suspect as Nikolas Ray Bridgewater, 19, and say he is armed and dangerous. In 2024, at age 16, he was charged with attempted murder in a separate shooting; that case was later moved to juvenile court.
+      Red Kettle donations in Monroe County are doubled from Dec. 17 through Christmas Eve, until the match runs out, potentially raising $28,000.
     source: The Bloomingtonian
   - section: Local News
     title: Downtown parking free Dec. 18-25
     body: >-
       Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
+  - section: Local News
+    title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
+    body: >-
+      Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
+    source: The Bloomingtonian
+  - section: Local News
+    title: Dodds Street lots offered for housing at $41,000 each
+    body: >-
+      The four R3-zoned lots at 813, 819, 825 and 831 W. Dodds Street can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
+    source: City of Bloomington
+
+  - section: US News
+    title: Lutnick to testify Thursday before Senate Banking Committee
+    body: >-
+      The Commerce Secretary says he won't disclose private conversations with Trump. Commerce officials have said his office slowed Nvidia export probes.
+    when: Thu Dec 17
+    source: Just Security
+  - section: US News
+    title: Republican senators plan to block Army chief of staff nominee
+    body: >-
+      Senators reportedly object to Gen. Christopher LaNeve over his close ties to Defense Secretary Pete Hegseth.
+    source: Just Security
+  - section: US News
+    title: Senators question whether TikTok settlement money went to Trump's arch
+    body: >-
+      Sens. Schiff and Padilla asked whether funds from a $300 million Justice Department children's-privacy settlement with TikTok were diverted to the triumphal arch project. Separately, the department asked an appeals court to lift an injunction blocking the arch near Arlington National Cemetery.
+    source: Just Security
   - section: US News
     title: Judge bars DHS from withholding emergency grants from Democratic-led states
     body: >-
-      The judge found DHS unlawfully tied FEMA counterterrorism and preparedness grants to the administration's policy preferences. DHS called the ruling an obstruction of Trump's agenda.
+      The judge found DHS unlawfully tied FEMA counterterrorism and preparedness grants to the administration's policy preferences.
     source: Just Security
   - section: US News
     title: Federal unions reach deal to end post-DOGE layoffs
@@ -113,24 +146,20 @@ stories:
       The agreement ends the reductions in force that followed the DOGE-driven cuts. It still needs judicial approval.
     source: Just Security
   - section: US News
-    title: Judge throws out charging document in Comey case
+    title: Massachusetts high court bars Kalshi from sports bets in the state
     body: >-
-      The case accused the former FBI director of leaking national defense information. His lawyer called it a "frivolous prosecution."
+      The ruling comes as 24 state attorneys general sue to block a new CFTC prediction-market rule.
     source: Just Security
-  - section: US News
-    title: Supreme Court declines Ten Commandments classroom challenges
-    body: >-
-      The court turned away challenges to Texas and Louisiana laws requiring classrooms to display the Ten Commandments. It gave no explanation.
-    source: Just Security
-  - section: US News
-    title: 24 state attorneys general sue over CFTC prediction-market rule
-    body: >-
-      The bipartisan coalition argues the CFTC violated the Administrative Procedure Act and lacks authority over sports gambling.
-    source: Just Security
+
   - section: World News
     title: Trump says Putin agreed to extend holiday ceasefire to Dec. 24-26
     body: >-
-      That would make nine days in total. Russia's Defense Ministry said it would cover front lines and long-range strikes, and envoy Jared Kushner confirmed the dates. Trump also said Zelenskyy has to work on a deal, adding it "takes two to tango."
+      That would make nine days in total. Russia's Defense Ministry said it would cover front lines and long-range strikes, and envoy Jared Kushner confirmed the dates. Putin skipped the G20 and said in a video message that Russia is ready to work with Ukraine, the US and Europe on peace.
+    source: Just Security
+  - section: World News
+    title: Saudi Arabia says it destroyed a Houthi missile aimed at Riyadh
+    body: >-
+      A Houthi-run health ministry said an airstrike in Taiz province killed three children and a man. Crown Prince Mohammed bin Salman urged the G20 to secure freedom of navigation in the Strait of Hormuz.
     source: Just Security
   - section: World News
     title: Colombia says at least 13 killed in attack on village of Yarumales
@@ -143,62 +172,49 @@ stories:
       The secretary-general has held the job since 2017.
     source: Just Security
   - section: World News
-    title: States agree to create Biological Weapons Convention working group
+    title: Norway gives $20 million to keep Ukraine's nuclear plants safe this winter
     body: >-
-      Talks in Geneva produced the most significant update to the treaty in decades, with a group to study compliance and verification. No timeframe was given, and a US official said enforcement still needs work.
+      The money goes to the IAEA to help keep the plants operating safely amid winter accident risks.
     source: Just Security
-  - section: World News
-    title: Trump announces preliminary trade deals with India and Vietnam
+
+  - section: AI News
+    title: Attackers exploit Vite flaw to steal AI coding-tool credentials
     body: >-
-      He said the India deal is worth $500 billion. Prime Minister Narendra Modi praised it.
-    source: Just Security
+      The patched dev-server bug, rated CVSS 9.1, lets attackers plant an implant that hunts for credentials for Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI, according to Lupovis.
+    source: The Hacker News, via AI Weekly
+  - section: AI News
+    title: GPT-6.3 Astra leads new finance-agent benchmark
+    body: >-
+      ATLAS-Finance-AA tests agents building Excel models across 100 tasks. Astra leads with a 29.3% pass rate.
+    source: Artificial Analysis, via AI Weekly
+  - section: AI News
+    title: Nvidia halts China shipments of four export-compliant AI chips
+    body: >-
+      Sen. Hawley introduced the No AI Chips to China Act, which would ban US AI exports, research and investment in China. DeepSeek meanwhile released V4.1-Flash-1214, co-trained on Nvidia and Huawei Ascend hardware.
+    source: AI Weekly
   - section: AI News
     title: Meta considered scanning up to 20 million books to train its AI
     body: >-
-      Unsealed court filings show the plan, called Project Vellum, involved cutting off book bindings to scan them for training Meta's Muse. One internal plan cited a Texas facility and an effort to digitize 3 million books.
+      Unsealed court filings show the plan, called Project Vellum, which included a Texas facility and a push to scan 3 million books quickly.
     source: 404 Media, via AI Weekly
-  - section: AI News
-    title: Florida subpoenas Meta over its Muse AI agent
-    body: >-
-      Attorney General James Uthmeier's probe concerns reports that Muse accessed users' text messages without clear permission. Other states are also investigating, and Meta says it has strengthened Muse.
-    source: Just Security
   - section: AI News
     title: Apple pulls Siri Recap and Live Rewind from watchOS 27.3
     body: >-
-      The features were dropped from the rollout on Dec. 14 after privacy complaints. They remain in betas, and New Hampshire's attorney general has opened a review.
+      The features were dropped from the rollout on Dec. 14 after a 404 Media investigation found they captured conversations of people not involved. They remain in betas, and New Hampshire's attorney general has opened a review.
     source: 404 Media, via AI Weekly
-  - section: AI News
-    title: Open-source Artex tool used against at least 80 US government sites
-    body: >-
-      Attackers exploited a newly disclosed Microsoft web-server flaw called NemesIIS. Researchers identified victims because the attackers left their Artex instances exposed.
-    source: TechCrunch, via AI Weekly
-  - section: AI News
-    title: Oracle resold a returned Microsoft GPU cluster at a 12% premium
-    body: >-
-      Co-CEO Clay Magouyrk said on the earnings call that the sale took 6.5 hours. Microsoft had declined to renew what was once its largest Oracle GPU contract.
-    source: TechCrunch, via AI Weekly
-  - section: AI News
-    title: Wikimedia's hardware costs triple, blamed on AI data centers
-    body: >-
-      Spending rose from $4-5 million a year to $13 million this fiscal year as memory, processor and storage prices climbed.
-    source: The Register, via AI Weekly
+
   - section: On This Day
-    title: '1864: Union troops defeat Confederates at the Battle of Nashville'
+    title: '1901: Beatrix Potter publishes The Tale of Peter Rabbit'
     body: >-
-      The Union victory broke the Confederate Army of Tennessee.
+      After several publishers rejected it, she privately printed 250 copies.
     source: Wikipedia
   - section: On This Day
-    title: '1945: Occupation forces order Japan to end state support for Shinto'
+    title: '1997: Pokemon episode triggers seizures in Japanese children'
     body: >-
-      US-led forces issued the directive to Japan's government.
+      The anime episode caused photosensitive seizures in children across Japan.
     source: Wikipedia
   - section: On This Day
-    title: '1970: Venera 7 lands on Venus'
+    title: '1930: Bank robber Herman Lamm dies during failed robbery in Clinton, Indiana'
     body: >-
-      The Soviet spacecraft made the first successful landing on another planet.
-    source: Wikipedia
-  - section: On This Day
-    title: '2013: South Sudanese Civil War begins'
-    body: >-
-      The fighting began after three opposition leaders boycotted a National Liberation Council meeting in Juba.
+      Lamm took his own life to avoid capture.
     source: Wikipedia
