@@ -1,26 +1,13 @@
-generated: "2026-12-16T06:32:11-05:00"
+generated: "2026-12-16T18:31:44-05:00"
 stories:
-  - section: Weather Alert
-    title: Special weather statement for Monroe County until 10am
-    body: >-
-      NWS Indianapolis says up to 2 inches of overnight snow has left slick roads, and patchy black ice is possible where fog is isolated. Conditions should improve by 10am as temperatures rise to or above freezing.
-    when: Until 10am Wed Dec 16
-    source: National Weather Service
-
-  - section: Local Events
-    title: Wednesday pub quiz at Lennie's
-    body: >-
-      Free trivia, all ages. Seating at 8pm, trivia at 8:30pm, with gift-card prizes of $50, $25 and $15. Bottles of wine are $10 off.
-    when: Wed Dec 16, 8:30pm
-    where: Lennie's
-    source: Visit Bloomington
   - section: Local Events
     title: Free live holiday music at Cardinal Spirits Thursday
     body: >-
-      Thursday-night holiday music with cocktails, repeating Dec 24.
+      Thursday-night holiday music at the distillery, free to attend. Repeats Dec 24.
     when: Thu Dec 17
     where: Cardinal Spirits
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/free-live-holiday-music-at-cardinal-spirits/60324/
   - section: Local Events
     title: The ConstelLate Show holiday special opens Thursday
     body: >-
@@ -28,21 +15,24 @@ stories:
     when: Thu Dec 17 - Sun Dec 27
     where: Waldron Firebay
     source: Visit Bloomington
-    image: img/constellate-show.jpg
+    url: https://www.visitbloomington.com/event/the-constellate-show%3a-holiday-special/59479/
+    image: img/constellate.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Postmodern Jazz Quartet plays Morgenstern Books
     body: >-
-      Free monthly jazz salon in the cafe area, held the third Friday of each month.
+      Free monthly jazz salon, open to all.
     when: Fri Dec 18, 6:30-8:30pm
     where: Morgenstern Books
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/friday-nights-at-morgenstern%3a-postmodern-jazz-quartet/60254/
   - section: Local Events
     title: 'Preservation Hall Jazz Band: Creole Christmas'
     body: >-
-      New Orleans-style jazz with holiday tunes and a Creole twist.
+      New Orleans classics and holiday music.
     when: Fri Dec 18
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/preservation-hall-jazz-band%3a-creole-christmas/60064/
     image: img/preservation-hall.jpg
     image_credit: Visit Bloomington
   - section: Local Events
@@ -52,6 +42,7 @@ stories:
     when: Fri Dec 18 - Sat Dec 19
     where: Comedy Attic
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/natelands-brian-bates-makes-his-comedy-attic-debut!/60352/
     image: img/comedy-attic.jpg
     image_credit: Visit Bloomington
   - section: Local Events
@@ -65,10 +56,21 @@ stories:
     title: Photographic Reflex closes Sunday at the Eskenazi
     body: >-
       More than 100 photographs by 80 artists spanning over 150 years, from the Lee Marks and John C. DePrez Jr. collection.
-    when: Through Dec 20
+    when: Through Sun Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/the-photographic-reflex%3a-the-lee-marks-and-john-c-deprez-jr-collection/60101/
     image: img/photographic-reflex.jpg
+    image_credit: Eskenazi Museum of Art
+  - section: Local Events
+    title: Annie at Constellation Stage & Screen
+    body: >-
+      The Broadway musical runs through Jan 3, 2027.
+    when: Through Jan 3, 2027
+    where: Waldron Auditorium
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/annie/58936/
+    image: img/annie.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
@@ -77,26 +79,19 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-  - section: Local Events
-    title: Annie at Constellation Stage & Screen
-    body: >-
-      The Broadway musical runs through Jan 3, 2027.
-    when: Through Jan 3, 2027
-    where: Waldron Auditorium
-    source: Visit Bloomington
-
+    url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
+    image: img/holiday-lights.jpg
+    image_credit: Visit Bloomington
   - section: Local News
-    title: College Mall shooting suspect arrested in Indianapolis
+    title: City waives December parking late fees during software outage
     body: >-
-      U.S. Marshals arrested Nikolas Ray Bridgewater, 19, without incident at about 7:20pm Tuesday after a stop on Interstate 65. He was held on a warrant for murder and criminal recklessness, and detectives were interviewing him.
-
-      Police identified the victim as Gregory Baker Jr., 19, of Bloomington, shot Sunday inside the Foot Locker at College Mall. They believe it followed an earlier disturbance. An autopsy was scheduled for Wednesday. Bridgewater is presumed innocent unless proven guilty.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/15/suspect-arrested-in-fatal-college-mall-shooting-in-bloomington/
+      An outage in the city's parking software has disrupted permits, citations and payments for several days, and the provider is restoring service in phases with no full timeline. The waiver covers late fees only, not the citations. It applies to citations issued on or after Nov. 24 and to people who tried to pay on or after Dec. 12 but couldn't. Call Parking Services at 812-349-3436.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/16/6730
   - section: Local News
-    title: City seeks residents for boards and commissions
+    title: Downtown parking free Dec. 18-25
     body: >-
-      Open seats include the Arts Commission, Environmental Commission, Historic Preservation Commission, Human Rights Commission and the Commission on Sustainability and Resilience. Most require city residency. Apply through the city's board vacancy page; several other terms expire Jan. 31, 2027.
+      Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
   - section: Local News
     title: Anonymous donor will match Salvation Army kettle gifts up to $14,000
@@ -104,114 +99,103 @@ stories:
       Red Kettle donations in Monroe County are doubled from Dec. 17 through Christmas Eve, until the match runs out, potentially raising $28,000.
     source: The Bloomingtonian
   - section: Local News
-    title: Downtown parking free Dec. 18-25
-    body: >-
-      Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
-    source: City of Bloomington
-  - section: Local News
     title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
     body: >-
       Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
     source: The Bloomingtonian
-  - section: Local News
-    title: Dodds Street lots offered for housing at $41,000 each
+  - section: US News
+    title: Grand jury declines to indict Comey on leak charges
     body: >-
-      The four R3-zoned lots at 813, 819, 825 and 831 W. Dodds Street can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
-    source: City of Bloomington
-
+      The Justice Department says its investigation continues. A judge set a Friday hearing on the delay in disclosing the outcome.
+    source: Just Security
+    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
+  - section: US News
+    title: Border Patrol agent charged with murder in Minnesota nurse's shooting
+    body: >-
+      Minnesota prosecutors charged agent Jesus Ochoa with second-degree murder in the shooting of nurse Alex Pretti. They say he fired eight times and hit Pretti at least twice in the back. The Justice Department is continuing its own investigation.
+    source: Just Security
+    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
+  - section: US News
+    title: Supreme Court rules 7-2 against student in transgender athlete case
+    body: >-
+      The court rejected a high-school junior's bid to avoid competing against transgender girls. Justices Thomas and Alito dissented.
+    source: Just Security
+    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: US News
     title: Lutnick to testify Thursday before Senate Banking Committee
     body: >-
-      The Commerce Secretary says he won't disclose private conversations with Trump. Commerce officials have said his office slowed Nvidia export probes.
+      The Commerce Secretary says he won't disclose private conversations with Trump. Commerce officials have said his office slowed Nvidia export probes, and he has accused predecessor Gina Raimondo of selling chips to China.
     when: Thu Dec 17
     source: Just Security
   - section: US News
-    title: Republican senators plan to block Army chief of staff nominee
+    title: Trump to be deposed Jan. 19-20 in BBC defamation suit
     body: >-
-      Senators reportedly object to Gen. Christopher LaNeve over his close ties to Defense Secretary Pete Hegseth.
+      A court order requires the president to sit for a deposition in his lawsuit against the BBC.
     source: Just Security
-  - section: US News
-    title: Senators question whether TikTok settlement money went to Trump's arch
-    body: >-
-      Sens. Schiff and Padilla asked whether funds from a $300 million Justice Department children's-privacy settlement with TikTok were diverted to the triumphal arch project. Separately, the department asked an appeals court to lift an injunction blocking the arch near Arlington National Cemetery.
-    source: Just Security
-  - section: US News
-    title: Judge bars DHS from withholding emergency grants from Democratic-led states
-    body: >-
-      The judge found DHS unlawfully tied FEMA counterterrorism and preparedness grants to the administration's policy preferences.
-    source: Just Security
-  - section: US News
-    title: Federal unions reach deal to end post-DOGE layoffs
-    body: >-
-      The agreement ends the reductions in force that followed the DOGE-driven cuts. It still needs judicial approval.
-    source: Just Security
-  - section: US News
-    title: Massachusetts high court bars Kalshi from sports bets in the state
-    body: >-
-      The ruling comes as 24 state attorneys general sue to block a new CFTC prediction-market rule.
-    source: Just Security
-
+    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: World News
-    title: Trump says Putin agreed to extend holiday ceasefire to Dec. 24-26
+    title: Russian missiles kill at least 7 in Kyiv as prisoner swap proceeds
     body: >-
-      That would make nine days in total. Russia's Defense Ministry said it would cover front lines and long-range strikes, and envoy Jared Kushner confirmed the dates. Putin skipped the G20 and said in a video message that Russia is ready to work with Ukraine, the US and Europe on peace.
+      The Kyiv strikes injured 20, and four other deaths were reported elsewhere in Ukraine. Separately, Ukraine and Russia exchanged 1,000 prisoners of war in Belarus, with more than 3,000 expected in total. US envoys Steve Witkoff and Jared Kushner arrived in Belarus.
     source: Just Security
+    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: World News
-    title: Saudi Arabia says it destroyed a Houthi missile aimed at Riyadh
+    title: Zelenskyy says he would step aside if it ended the war
     body: >-
-      A Houthi-run health ministry said an airstrike in Taiz province killed three children and a man. Crown Prince Mohammed bin Salman urged the G20 to secure freedom of navigation in the Strait of Hormuz.
+      He said he would not seek re-election in that case, and accused Putin of questioning his legitimacy to avoid peace talks. Martial law bars elections. At the G20 close, Trump said Zelenskyy did not want a deal.
     source: Just Security
+    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: World News
-    title: Colombia says at least 13 killed in attack on village of Yarumales
+    title: Iraq's prime minister orders three militia-linked brigades disbanded
     body: >-
-      President Abelardo de la Espriella also cut diplomatic ties with Cuba and Nicaragua over human-rights abuses.
+      PM Ali al-Zaidi ordered the Kataib Hezbollah-linked brigades to hand their weapons and buildings to the state. He also threatened to send security forces to take over oil fields run by Kurdish authorities.
     source: Just Security
+    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: World News
-    title: Guterres tells UN General Assembly he is leaving the post
+    title: Saudi Arabia says it intercepted a Houthi missile aimed at Riyadh
     body: >-
-      The secretary-general has held the job since 2017.
+      The Houthis reported overnight airstrikes on Yemen and blamed Saudi Arabia.
     source: Just Security
-  - section: World News
-    title: Norway gives $20 million to keep Ukraine's nuclear plants safe this winter
-    body: >-
-      The money goes to the IAEA to help keep the plants operating safely amid winter accident risks.
-    source: Just Security
-
   - section: AI News
-    title: Attackers exploit Vite flaw to steal AI coding-tool credentials
+    title: OpenAI launches Skydive, a voice agent that drives your Mac
     body: >-
-      The patched dev-server bug, rated CVSS 9.1, lets attackers plant an implant that hunts for credentials for Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI, according to Lupovis.
-    source: The Hacker News, via AI Weekly
+      Launched Monday for ChatGPT Plus and above, according to Platformer. The "Fastest" setting is limited to the $500 Pro tier.
+    source: Platformer, via AI Weekly
   - section: AI News
-    title: GPT-6.3 Astra leads new finance-agent benchmark
+    title: Anthropic bans Claude accounts tied to Russian military recruitment ploy
     body: >-
-      ATLAS-Finance-AA tests agents building Excel models across 100 tasks. Astra leads with a 29.3% pass rate.
-    source: Artificial Analysis, via AI Weekly
-  - section: AI News
-    title: Nvidia halts China shipments of four export-compliant AI chips
-    body: >-
-      Sen. Hawley introduced the No AI Chips to China Act, which would ban US AI exports, research and investment in China. DeepSeek meanwhile released V4.1-Flash-1214, co-trained on Nvidia and Huawei Ascend hardware.
+      At least 12 accounts linked to a Moscow-registered firm were banned for running a deceptive recruitment operation. OpenAI and Meta flagged the same campaign.
     source: AI Weekly
   - section: AI News
-    title: Meta considered scanning up to 20 million books to train its AI
+    title: Altman and Brockman pitch Congress on a federal AI agency
     body: >-
-      Unsealed court filings show the plan, called Project Vellum, which included a Texas facility and a push to scan 3 million books quickly.
-    source: 404 Media, via AI Weekly
+      The OpenAI leaders proposed a new US agency and a companion international body. Separately, attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire sued to halt development of the most advanced AI models.
+    source: Just Security
+    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: AI News
-    title: Apple pulls Siri Recap and Live Rewind from watchOS 27.3
+    title: Allstate says its Thanksgiving-era outage was likely an AI-driven attack
     body: >-
-      The features were dropped from the rollout on Dec. 14 after a 404 Media investigation found they captured conversations of people not involved. They remain in betas, and New Hampshire's attorney general has opened a review.
-    source: 404 Media, via AI Weekly
-
+      Its SEC filing dates suspicious activity to Nov. 18. The insurer is paying agents $500 to $15,000 to cover losses.
+    source: TechCrunch, via AI Weekly
+  - section: AI News
+    title: Anthropic estimates AI adds up to 1 point a year to US productivity
+    body: >-
+      The Anthropic Economic Index puts the gain at 0.3 to 1 percentage points per year since 2025, without reaching workers' pay.
+    source: Anthropic, via AI Weekly
+  - section: AI News
+    title: Google makes Gemini's computer-use agent free in four countries
+    body: >-
+      It moves from the paid AI subscription to the free tier in the US, India, Japan and South Korea.
+    source: 9to5Google, via AI Weekly
+  - section: AI News
+    title: Oracle revenue jumps 38% as Google and Meta sign $42 billion in contracts
+    body: >-
+      Q2 revenue reached $22.1 billion, with cloud up 80%.
+    source: AI Weekly
   - section: On This Day
     title: '1901: Beatrix Potter publishes The Tale of Peter Rabbit'
     body: >-
       After several publishers rejected it, she privately printed 250 copies.
-    source: Wikipedia
-  - section: On This Day
-    title: '1997: Pokemon episode triggers seizures in Japanese children'
-    body: >-
-      The anime episode caused photosensitive seizures in children across Japan.
     source: Wikipedia
   - section: On This Day
     title: '1930: Bank robber Herman Lamm dies during failed robbery in Clinton, Indiana'
