@@ -1,50 +1,55 @@
-generated: "2026-12-16T18:31:44-05:00"
+generated: "2026-12-17T06:31:55-05:00"
 stories:
   - section: Local Events
-    title: Free live holiday music at Cardinal Spirits Thursday
+    title: The ConstelLate Show holiday special opens tonight
+    body: >-
+      Constellation Stage & Screen's late-night holiday show runs through Dec 27.
+    when: Thu Dec 17 - Sun Dec 27
+    where: Waldron Firebay
+    source: Visit Bloomington
+    image: img/constellate-show.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Free live holiday music at Cardinal Spirits tonight
     body: >-
       Thursday-night holiday music at the distillery, free to attend. Repeats Dec 24.
     when: Thu Dec 17
     where: Cardinal Spirits
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/free-live-holiday-music-at-cardinal-spirits/60324/
   - section: Local Events
-    title: The ConstelLate Show holiday special opens Thursday
+    title: Moxy plays Thursday night
     body: >-
-      Constellation Stage & Screen's late-night holiday show runs Dec 17-27.
-    when: Thu Dec 17 - Sun Dec 27
-    where: Waldron Firebay
+      Live music for ages 21 and older. Doors at 8pm, show at 9pm.
+    when: Thu Dec 17, 9pm
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/the-constellate-show%3a-holiday-special/59479/
-    image: img/constellate.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Postmodern Jazz Quartet plays Morgenstern Books
     body: >-
-      Free monthly jazz salon, open to all.
+      Free monthly jazz salon in the cafe area, open to all.
     when: Fri Dec 18, 6:30-8:30pm
     where: Morgenstern Books
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/friday-nights-at-morgenstern%3a-postmodern-jazz-quartet/60254/
+    image: img/morgenstern-jazz.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: 'Preservation Hall Jazz Band: Creole Christmas'
     body: >-
-      New Orleans classics and holiday music.
+      The New Orleans band plays holiday music with a Creole twist, along with New Orleans classics.
     when: Fri Dec 18
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/preservation-hall-jazz-band%3a-creole-christmas/60064/
-    image: img/preservation-hall.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Nashville comic Brian Bates debuts at Comedy Attic
     body: >-
-      Two nights of stand-up from the Nashville comedian.
+      Bates left a nearly 20-year corporate career to do stand-up. Two nights.
     when: Fri Dec 18 - Sat Dec 19
     where: Comedy Attic
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/natelands-brian-bates-makes-his-comedy-attic-debut!/60352/
-    image: img/comedy-attic.jpg
-    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Hairbangers Ball plays Saturday night
+    body: >-
+      Live music for ages 21 and older. Doors at 8pm, show at 9pm.
+    when: Sat Dec 19, 9pm
+    source: Visit Bloomington
   - section: Local Events
     title: Volunteers place wreaths on veterans' graves Dec. 19
     body: >-
@@ -59,18 +64,7 @@ stories:
     when: Through Sun Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/the-photographic-reflex%3a-the-lee-marks-and-john-c-deprez-jr-collection/60101/
     image: img/photographic-reflex.jpg
-    image_credit: Eskenazi Museum of Art
-  - section: Local Events
-    title: Annie at Constellation Stage & Screen
-    body: >-
-      The Broadway musical runs through Jan 3, 2027.
-    when: Through Jan 3, 2027
-    where: Waldron Auditorium
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/annie/58936/
-    image: img/annie.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
@@ -79,13 +73,19 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
-    image: img/holiday-lights.jpg
+    image: img/holiday-of-lights.jpg
     image_credit: Visit Bloomington
+  - section: Local Events
+    title: Annie at Constellation Stage & Screen
+    body: >-
+      The Broadway musical runs through Jan 3, 2027.
+    when: Through Jan 3, 2027
+    where: Waldron Auditorium
+    source: Visit Bloomington
   - section: Local News
     title: City waives December parking late fees during software outage
     body: >-
-      An outage in the city's parking software has disrupted permits, citations and payments for several days, and the provider is restoring service in phases with no full timeline. The waiver covers late fees only, not the citations. It applies to citations issued on or after Nov. 24 and to people who tried to pay on or after Dec. 12 but couldn't. Call Parking Services at 812-349-3436.
+      An outage in the city's parking software has disrupted permits, citations and payments, and the provider is restoring service in phases with no full timeline. The waiver covers late fees only, for citations issued on or after Nov. 24 that people tried to pay on or after Dec. 12 but could not complete. The original citation amounts are still due.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/16/6730
   - section: Local News
@@ -94,67 +94,83 @@ stories:
       Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
   - section: Local News
-    title: Anonymous donor will match Salvation Army kettle gifts up to $14,000
+    title: Salvation Army kettle gifts doubled up to $14,000 starting today
     body: >-
-      Red Kettle donations in Monroe County are doubled from Dec. 17 through Christmas Eve, until the match runs out, potentially raising $28,000.
+      An anonymous donor will match Red Kettle donations in Monroe County from Dec. 17 through Christmas Eve, until the match runs out, potentially raising $28,000.
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/15/salvation-army-red-kettle-donations-to-be-doubled-up-to-14000-in-monroe-county/
   - section: Local News
     title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
     body: >-
       Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
     source: The Bloomingtonian
+  - section: Local News
+    title: City seeks residents for boards and commissions
+    body: >-
+      Open seats include the Arts Commission, Environmental Commission, Historic Preservation Commission, Human Rights Commission and the Commission on Sustainability and Resilience.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/15/6725
+  - section: Local News
+    title: Dodds Street lots offered for housing at $41,000 each
+    body: >-
+      The four R3-zoned lots at 813, 819, 825 and 831 W. Dodds Street can be bought singly or together for $164,000. Developers must submit a letter of intent by Jan. 29, 2027.
+    source: City of Bloomington
   - section: US News
     title: Grand jury declines to indict Comey on leak charges
     body: >-
-      The Justice Department says its investigation continues. A judge set a Friday hearing on the delay in disclosing the outcome.
+      The Justice Department says its investigation continues. A judge set a Friday hearing on why disclosure of the outcome was delayed.
+    when: Hearing Fri Dec 18
     source: Just Security
-    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
+  - section: US News
+    title: Lutnick testifies Thursday before Senate Banking Committee
+    body: >-
+      The Commerce Secretary says he won't disclose private conversations with Trump. Commerce officials have said his office slowed Nvidia export probes.
+    when: Thu Dec 17
+    source: Just Security
   - section: US News
     title: Border Patrol agent charged with murder in Minnesota nurse's shooting
     body: >-
       Minnesota prosecutors charged agent Jesus Ochoa with second-degree murder in the shooting of nurse Alex Pretti. They say he fired eight times and hit Pretti at least twice in the back. The Justice Department is continuing its own investigation.
     source: Just Security
-    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: US News
     title: Supreme Court rules 7-2 against student in transgender athlete case
     body: >-
-      The court rejected a high-school junior's bid to avoid competing against transgender girls. Justices Thomas and Alito dissented.
-    source: Just Security
-    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
-  - section: US News
-    title: Lutnick to testify Thursday before Senate Banking Committee
-    body: >-
-      The Commerce Secretary says he won't disclose private conversations with Trump. Commerce officials have said his office slowed Nvidia export probes, and he has accused predecessor Gina Raimondo of selling chips to China.
-    when: Thu Dec 17
+      The court declined to give a high-school junior an order to avoid competing against transgender girls. Justices Thomas and Alito dissented.
     source: Just Security
   - section: US News
-    title: Trump to be deposed Jan. 19-20 in BBC defamation suit
+    title: Police recover more than $200 million in stolen Nvidia chips
     body: >-
-      A court order requires the president to sit for a deposition in his lawsuit against the BBC.
+      The chips were found in two trucks in Southern California. Separately, Jensen Huang admitted to more foreign contacts than he had previously disclosed, and Congress is reviewing his testimony.
     source: Just Security
-    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: World News
     title: Russian missiles kill at least 7 in Kyiv as prisoner swap proceeds
     body: >-
-      The Kyiv strikes injured 20, and four other deaths were reported elsewhere in Ukraine. Separately, Ukraine and Russia exchanged 1,000 prisoners of war in Belarus, with more than 3,000 expected in total. US envoys Steve Witkoff and Jared Kushner arrived in Belarus.
+      The Kyiv strikes injured 20, and four other deaths were reported elsewhere in Ukraine. Ukraine and Russia exchanged 1,000 prisoners of war in Belarus, with more than 3,000 expected in total. US envoys Steve Witkoff and Jared Kushner arrived in Belarus.
     source: Just Security
-    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: World News
     title: Zelenskyy says he would step aside if it ended the war
     body: >-
-      He said he would not seek re-election in that case, and accused Putin of questioning his legitimacy to avoid peace talks. Martial law bars elections. At the G20 close, Trump said Zelenskyy did not want a deal.
+      He told Reuters Russia has had no successful offensives this year and that Donetsk remains Moscow's main goal. At the G20 close, Trump said Zelenskyy did not want a deal.
     source: Just Security
-    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
+  - section: World News
+    title: Trump says Putin agreed to extend holiday ceasefire to Dec. 24-26
+    body: >-
+      Russia's Defense Ministry said the pause would cover front lines and long-range strikes, and envoy Jared Kushner confirmed the dates.
+    source: Just Security
+  - section: World News
+    title: UN inquiry finds Russia forced Ukrainian children into its schools
+    body: >-
+      A UN Commission of Inquiry said Russia violated international law by forcing hundreds of thousands of Ukrainian children in occupied areas into its education system, and described it as a war crime.
+    source: Just Security
   - section: World News
     title: Iraq's prime minister orders three militia-linked brigades disbanded
     body: >-
-      PM Ali al-Zaidi ordered the Kataib Hezbollah-linked brigades to hand their weapons and buildings to the state. He also threatened to send security forces to take over oil fields run by Kurdish authorities.
+      PM Ali al-Zaidi ordered the Kataib Hezbollah-linked brigades to hand their weapons to the state. He also threatened to send security forces to take over oil fields run by Kurdish authorities.
     source: Just Security
-    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
   - section: World News
     title: Saudi Arabia says it intercepted a Houthi missile aimed at Riyadh
     body: >-
-      The Houthis reported overnight airstrikes on Yemen and blamed Saudi Arabia.
+      The Houthis reported overnight airstrikes in Yemen and blamed Saudi Arabia.
     source: Just Security
   - section: AI News
     title: OpenAI launches Skydive, a voice agent that drives your Mac
@@ -162,43 +178,42 @@ stories:
       Launched Monday for ChatGPT Plus and above, according to Platformer. The "Fastest" setting is limited to the $500 Pro tier.
     source: Platformer, via AI Weekly
   - section: AI News
-    title: Anthropic bans Claude accounts tied to Russian military recruitment ploy
+    title: Anthropic bans Claude accounts tied to Russian military recruitment
     body: >-
-      At least 12 accounts linked to a Moscow-registered firm were banned for running a deceptive recruitment operation. OpenAI and Meta flagged the same campaign.
-    source: AI Weekly
+      At least 12 accounts linked to a Moscow-registered firm were banned for recruiting foreign nationals for Russian military service. OpenAI and Meta reported the same campaign.
+    source: Anthropic, via AI Weekly
   - section: AI News
-    title: Altman and Brockman pitch Congress on a federal AI agency
+    title: Allstate links its Thanksgiving-era outage to AI-driven attacks
     body: >-
-      The OpenAI leaders proposed a new US agency and a companion international body. Separately, attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire sued to halt development of the most advanced AI models.
-    source: Just Security
-    url: https://www.justsecurity.org/179053/early-edition-december-16-2026/
-  - section: AI News
-    title: Allstate says its Thanksgiving-era outage was likely an AI-driven attack
-    body: >-
-      Its SEC filing dates suspicious activity to Nov. 18. The insurer is paying agents $500 to $15,000 to cover losses.
+      A Dec. 15 SEC filing dates suspicious activity to Nov. 18. The insurer is paying affected agents $500 to $15,000.
     source: TechCrunch, via AI Weekly
   - section: AI News
-    title: Anthropic estimates AI adds up to 1 point a year to US productivity
+    title: China's military sought Nvidia chips across 300-plus projects
     body: >-
-      The Anthropic Economic Index puts the gain at 0.3 to 1 percentage points per year since 2025, without reaching workers' pay.
-    source: Anthropic, via AI Weekly
+      Records shared by risk-intelligence firm Strider with CBS News show procurement requests from June 2023 to September 2026, including restricted chips.
+    source: CBS News, via AI Weekly
+  - section: AI News
+    title: Google DeepMind releases Lyria 4 music model
+    body: >-
+      The model drafts a timestamped song outline, then renders tracks up to five minutes at 48 kHz, with section- and stem-level editing.
+    source: Google DeepMind, via AI Weekly
   - section: AI News
     title: Google makes Gemini's computer-use agent free in four countries
     body: >-
       It moves from the paid AI subscription to the free tier in the US, India, Japan and South Korea.
     source: 9to5Google, via AI Weekly
-  - section: AI News
-    title: Oracle revenue jumps 38% as Google and Meta sign $42 billion in contracts
-    body: >-
-      Q2 revenue reached $22.1 billion, with cloud up 80%.
-    source: AI Weekly
   - section: On This Day
-    title: '1901: Beatrix Potter publishes The Tale of Peter Rabbit'
+    title: '1903: Wright brothers make the first powered flights'
     body: >-
-      After several publishers rejected it, she privately printed 250 copies.
+      Orville and Wilbur Wright flew their powered airplane at Kitty Hawk, North Carolina.
     source: Wikipedia
   - section: On This Day
-    title: '1930: Bank robber Herman Lamm dies during failed robbery in Clinton, Indiana'
+    title: '1967: Australian Prime Minister Harold Holt disappears while swimming'
     body: >-
-      Lamm took his own life to avoid capture.
+      Holt vanished near Portsea, Victoria. His body was never recovered.
+    source: Wikipedia
+  - section: On This Day
+    title: '2010: Mohamed Bouazizi sets himself on fire in Tunisia'
+    body: >-
+      The street vendor's protest against police harassment in Sidi Bouzid triggered the Tunisian revolution.
     source: Wikipedia
