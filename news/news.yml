@@ -1,21 +1,5 @@
-generated: "2026-12-17T18:31:42-05:00"
+generated: "2026-12-18T06:32:01-05:00"
 stories:
-  - section: Local Events
-    title: The ConstelLate Show holiday special runs through Dec 27
-    body: >-
-      Constellation Stage & Screen's late-night holiday show opened tonight.
-    when: Thu Dec 17 - Sun Dec 27
-    where: Waldron Firebay
-    source: Visit Bloomington
-    image: img/constellate.jpg
-    image_credit: Constellation Stage & Screen
-  - section: Local Events
-    title: Free live holiday music at Cardinal Spirits tonight
-    body: >-
-      Thursday-night holiday music at the distillery, free to attend. Repeats Dec 24.
-    when: Thu Dec 17
-    where: Cardinal Spirits
-    source: Visit Bloomington
   - section: Local Events
     title: Postmodern Jazz Quartet plays Morgenstern Books
     body: >-
@@ -23,7 +7,8 @@ stories:
     when: Fri Dec 18, 6:30-8:30pm
     where: Morgenstern Books
     source: Visit Bloomington
-    image: img/morgenstern.jpg
+    url: https://www.visitbloomington.com/event/rss/
+    image: img/morgenstern-jazz.jpg
     image_credit: Morgenstern Books
   - section: Local Events
     title: 'Preservation Hall Jazz Band: Creole Christmas'
@@ -31,6 +16,7 @@ stories:
       The New Orleans band plays holiday music with a Creole twist, along with New Orleans classics.
     when: Fri Dec 18
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
     image: img/preservation-hall.jpg
     image_credit: Visit Bloomington
   - section: Local Events
@@ -40,15 +26,15 @@ stories:
     when: Fri Dec 18 - Sat Dec 19
     where: Comedy Attic
     source: Visit Bloomington
-    image: img/comedy-attic.jpg
-    image_credit: Comedy Attic
+    url: https://www.visitbloomington.com/event/rss/
   - section: Local Events
     title: Bingo night at Pottery House Studio
     body: >-
-      The $30 registration includes your first cards and a $25 bisque credit.
+      The $30 registration includes your first cards and a $25 bisque credit. Extra cards are sold on site.
     when: Fri Dec 18
     where: Pottery House Studio
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
   - section: Local Events
     title: Volunteers place wreaths on veterans' graves Dec. 19
     body: >-
@@ -56,12 +42,24 @@ stories:
     when: Sat Dec 19, noon and 1:30pm
     where: Rose Hill Cemetery and South Union Cemetery
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/
+  - section: Local Events
+    title: Pillar Arts Holiday Arts & Crafts Fair ends this weekend
+    body: >-
+      The sixth annual fair has its last Saturday and Sunday before closing Dec 20.
+    when: Sat Dec 19 - Sun Dec 20
+    where: Pillar Arts Alliance Center
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
+    image: img/pillar-arts-fair.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Hairbangers Ball plays Saturday night
     body: >-
       Live music for ages 21 and older. Doors at 8pm, show at 9pm.
     when: Sat Dec 19, 9pm
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
   - section: Local Events
     title: Photographic Reflex closes Sunday at the Eskenazi
     body: >-
@@ -69,6 +67,19 @@ stories:
     when: Through Sun Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
+    image: img/photographic-reflex.jpg
+    image_credit: Eskenazi Museum of Art
+  - section: Local Events
+    title: The ConstelLate Show holiday special runs through Dec 27
+    body: >-
+      Constellation Stage & Screen's late-night holiday variety show.
+    when: Through Sun Dec 27
+    where: Waldron Firebay
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
+    image: img/constellate-show.jpg
+    image_credit: Constellation Stage & Screen
   - section: Local Events
     title: Annie at Constellation Stage & Screen
     body: >-
@@ -76,6 +87,7 @@ stories:
     when: Through Jan 3, 2027
     where: Waldron Auditorium
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
     image: img/annie.jpg
     image_credit: Constellation Stage & Screen
   - section: Local Events
@@ -85,114 +97,182 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/rss/
+    image: img/holiday-of-lights.jpg
+    image_credit: Visit Bloomington
   - section: Local News
-    title: Affidavit says second suspect was with College Mall shooting suspect
-    body: >-
-      Police recovered 13 rifle-caliber shell casings after the Dec. 13 shooting that killed Gregory Baker Jr., 19, at the Foot Locker. The affidavit says Nikolas Ray Bridgewater, 19, was accompanied by another suspect who has not been named, and that Baker was seen arguing with two men beforehand.
-
-
-      Police say surveillance footage identified Bridgewater and that Baker had a handgun but did not display or fire it. The affidavit gives no motive. Bridgewater faces murder and criminal recklessness charges.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/17/police-recovered-13-rifle-caliber-shell-casings-in-fatal-college-mall-shooting-bridgewater-accompanied-by-another-suspect-affidavit-reveals/
-  - section: Local News
-    title: Salvation Army kettle gifts doubled up to $14,000 starting today
-    body: >-
-      An anonymous donor will match Red Kettle donations in Monroe County from Dec. 17 through Christmas Eve, until the match runs out, potentially raising $28,000.
-    source: The Bloomingtonian
-  - section: Local News
-    title: Downtown parking free Dec. 18-25
+    title: Downtown parking is free starting today through Dec. 25
     body: >-
       Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
+    url: https://bloomington.in.gov/news
+  - section: Local News
+    title: Malcolm Abrams to receive 2027 MLK Legacy Award
+    body: >-
+      The magazine editor and publisher of Bloom, who moved to Bloomington in 2005, was chosen by the Dr. Martin Luther King Jr. Birthday Celebration Commission. The award will be presented at the celebration on Monday, Jan. 18, at the Buskirk-Chumley Theater.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/17/6731
+  - section: Local News
+    title: Affidavit says second suspect was with College Mall shooting suspect
+    body: >-
+      Police recovered 13 rifle-caliber shell casings after the Dec. 13 shooting that killed Gregory Baker Jr., 19, at the Foot Locker. The affidavit says Nikolas Ray Bridgewater, 19, who was arrested Tuesday, was accompanied by another suspect.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/17/police-recovered-13-rifle-caliber-shell-casings-in-fatal-college-mall-shooting-bridgewater-accompanied-by-another-suspect-affidavit-reveals/
+  - section: Local News
+    title: Salvation Army kettle gifts matched up to $14,000
+    body: >-
+      An anonymous donor is matching Red Kettle donations in Monroe County through Christmas Eve, until the match runs out, potentially raising $28,000.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/
   - section: Local News
     title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
     body: >-
       Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/
+  - section: Local News
+    title: City waives December parking late fees during software outage
+    body: >-
+      An outage in the city's parking software has disrupted permits, citations and payments. The provider is restoring service in phases, with no full timeline. The waiver covers December late fees.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/16/6730
   - section: US News
     title: Trump vetoes Epstein files bill minutes before it became law
     body: >-
-      Trump vetoed the Epstein Files Transparency Act II less than an hour before it would have become law without his signature. Congress plans override votes, which need a two-thirds majority in both chambers.
+      Trump vetoed the Epstein Files Transparency Act II shortly before it would have become law without his signature. Congress plans override votes, which need a two-thirds majority in both chambers.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: US News
-    title: Lutnick testifies before Senate Banking Committee
+    title: Google settles with FTC over children's use of AI tools
     body: >-
-      The Commerce Secretary says he won't disclose private conversations with Trump. Commerce officials have said his office slowed Nvidia export probes. A classified June cable reportedly warned Commerce that at least $1.2 billion in Nvidia chips had been routed to China.
-    when: Thu Dec 17
+      The settlement reportedly involves about $1 billion. Parents and schools will be able to opt out of certain AI tools, and Google will add child-safety limits to its Gemini apps.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: US News
-    title: Grand jury declines to indict Comey on leak charges
+    title: HealthCare.gov enrollment for January coverage extended to Dec. 22
     body: >-
-      The Justice Department says its investigation continues. A judge set a Friday hearing on why disclosure of the outcome was delayed.
-    when: Hearing Fri Dec 18
+      CMS pushed back the deadline for coverage starting January 2027.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
+  - section: US News
+    title: Supreme Court vacates ruling that Alabama map diluted Black votes
+    body: >-
+      The court set aside a lower-court finding that Alabama's congressional map intentionally diluted Black voting power. Justice Jackson dissented.
+    source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
+  - section: US News
+    title: Newsom to move ahead with commuting 166 death sentences
+    body: >-
+      The governor said he will proceed despite the California Supreme Court's hesitation.
+    source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: US News
     title: Homeland Security to end protected status for Sudanese nationals
     body: >-
       The change in February 2027 affects more than 2,000 people.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
-    title: Tankers hit mines and a ship is struck in the Strait of Hormuz
+    title: Tankers hit mines and a ship is struck near the Strait of Hormuz
     body: >-
-      Iran's Revolutionary Guard navy said two oil tankers exploded after hitting mines in the east of the strait. Separately, the Hong Kong-flagged Mulberry, carrying two million barrels of Iraqi crude, was hit by projectiles, causing an engine-room fire and leaving three crew missing, according to Kpler.
+      Iran's Revolutionary Guard navy said two oil tankers exploded after striking naval mines. Separately, the Hong Kong-flagged tanker Mulberry was hit by projectiles, starting an engine-room fire and leaving three crew missing.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
     title: Israeli artillery kills four Nepalese UN peacekeepers on the Golan
     body: >-
       Twelve more were wounded. Israel expressed deep regret and called the strike inadvertent.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
-    title: Philippine Senate bars Vice President Sara Duterte from office for life
+    title: Canada's spy chief sees "Iranian tradecraft" in Toronto shootings
     body: >-
-      An impeachment court convicted her of amassing unexplained wealth, with 15 of 20 senator-judges voting to convict. She calls the case political persecution.
+      CSIS Director Dan Rogers said drive-by shootings at synagogues, Jewish businesses and the US Consulate bore hallmarks of Iranian tradecraft, though no conclusion has been reached.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
     title: Russia and Ukraine finish a 1,000-prisoner swap; strikes continue
     body: >-
-      The exchange ran over two days. Russian attacks in Zaporizhzhia and Kharkiv regions killed at least eight people and wounded more than 70 in 24 hours. Zelenskyy called Trump's claim that he doesn't want to end the war nonsense.
+      Russian attacks in Zaporizhzhia and Kharkiv regions killed at least eight people and wounded more than 70 in 24 hours. Zelenskyy called Trump's suggestion that he doesn't want to end the war "nonsense," and Macron called it incorrect and inappropriate.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
+  - section: World News
+    title: Philippine Senate bars Vice President Sara Duterte from office for life
+    body: >-
+      An impeachment court convicted her of amassing unexplained wealth. She calls the case political persecution.
+    source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
     title: Italy bans social media for children under 13
     body: >-
-      Users must be 15 to hold independent accounts, though 13- and 14-year-olds may use accounts linked to a parent's.
+      Thirteen- and 14-year-olds may use it only through parent-linked accounts.
     source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
+  - section: World News
+    title: ICC unseals arrest warrants for two senior Venezuelan security officials
+    body: >-
+      The charges are crimes against humanity.
+    source: Just Security
+    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: AI News
     title: OpenAI's $20 billion raise stalls at $11 billion
     body: >-
-      The round opened in early November. The target valuation was cut from at least $1.4 trillion to $1.25 trillion, with investors citing weak Q4 revenue, high cash burn and easier access to public Anthropic shares, according to Fortune.
+      The round opened in early November. The target valuation was cut from at least $1.4 trillion to $1.25 trillion, with investors citing weak Q4 revenue, high cash burn and easier access to public Anthropic shares.
     source: Fortune, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
   - section: AI News
-    title: Former AI lab staff say safety was loosened before launches
+    title: Four states sue five AI developers, calling their products ultrahazardous
     body: >-
-      Sworn statements filed in a four-state attorney general suit allege that Anthropic and OpenAI loosened safety before shipping. One account says Anthropic loosened its security requirements eight days before Claude Opus 4 launched in May 2025.
+      The suit names OpenAI, Anthropic, Google, Meta and SpaceX. Sworn statements from former Anthropic and OpenAI staff, filed in the case, allege safety requirements were loosened before launches.
     source: TechCrunch, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
+  - section: AI News
+    title: Cable reportedly warned $1.2 billion of Nvidia chips reached China
+    body: >-
+      A June 2026 State Department cable told Commerce the chips moved through Taiwan networks over 18 months. State forwarded 12 suspected smugglers for Entity List action, and Commerce reportedly acted on none.
+    source: CBS News, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
+  - section: AI News
+    title: EU court upholds Nvidia's Run:ai deal and limits Brussels' review tool
+    body: >-
+      The General Court annulled the Commission's review of Nvidia's $700 million acquisition, ruling Italy's referral invalid. The deal stands, but the Commission loses a route to review small AI mergers below filing thresholds.
+    source: TheNextWeb, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
   - section: AI News
     title: Google launches Gemini Live Duplex 1 voice model
     body: >-
-      Google calls it its first full-duplex voice model, able to see, listen and speak at once instead of waiting for pauses. It also shipped Gemini Live 1 for production use.
+      Google calls it its first full-duplex voice model, able to see, listen and speak at once instead of waiting for pauses. It also shipped Gemini Live 1 for production.
     source: Google, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
   - section: AI News
     title: Google will require MCP for AI tools using Gmail and Drive
     body: >-
       From Feb. 1, third-party AI tools must use Google's Model Context Protocol servers or the Workspace CLI. They cannot keep account-derived embeddings or memory beyond 30 days.
     source: Android Authority, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
   - section: AI News
     title: Anthropic ships a Rust SDK for the Claude API
     body: >-
       In public beta, with streaming, structured outputs, retries and OpenTelemetry tracing. It also targets Amazon Bedrock, Google Cloud and Microsoft Foundry.
     source: Anthropic, via AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
   - section: On This Day
-    title: '1983: IRA car bomb explodes outside Harrods in London'
+    title: '1958: US launches SCORE, the first communications satellite'
     body: >-
-      The Provisional IRA bombing killed six people.
+      The United States launched the world's first communications satellite.
     source: Wikipedia
   - section: On This Day
-    title: '1944: Waffen-SS troops kill 84 US prisoners near Malmedy'
+    title: '1969: On Her Majesty''s Secret Service premieres in London'
     body: >-
-      Troops under Joachim Peiper executed the prisoners of war in Belgium during the Battle of the Bulge.
+      The sixth James Bond film opened.
     source: Wikipedia
   - section: On This Day
-    title: '1970: Polish soldiers fire on workers in Gdynia'
+    title: '1966: Saturn''s moon Epimetheus is discovered'
     body: >-
-      The shooting began a crackdown on mass anti-communist protests.
+      It was first mistaken for Janus. Twelve years passed before scientists confirmed the two are distinct moons sharing an orbit.
+    source: Wikipedia
+  - section: On This Day
+    title: '1792: Thomas Paine convicted of seditious libel'
+    body: >-
+      The conviction followed publication of the second part of Rights of Man.
     source: Wikipedia
