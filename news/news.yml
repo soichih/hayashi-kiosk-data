@@ -1,78 +1,62 @@
-generated: "2026-12-19T06:32:08-05:00"
+generated: "2026-12-19T18:31:54-05:00"
 stories:
   - section: Local Events
-    title: Volunteers place wreaths on veterans' graves today
-    body: >-
-      Part of National Wreaths Across America Day. The Rose Hill ceremony is at noon at Bloomington Elks Lodge 446, 400 N. Walnut St., followed by wreath placement at the cemetery.
-    when: Sat Dec 19, noon and 1:30pm
-    where: Rose Hill Cemetery and South Union Cemetery
-    source: The Bloomingtonian
-  - section: Local Events
-    title: Pillar Arts Holiday Arts & Crafts Fair closes Sunday
-    body: >-
-      Last weekend of the sixth annual fair.
-    when: Sat Dec 19 - Sun Dec 20
-    where: Pillar Arts Alliance Center
-    source: Visit Bloomington
-  - section: Local Events
-    title: Krampus Bizaar brings whimsical vendors, food and drink
-    body: >-
-      A family-friendly market of offbeat vendors, with food and drink.
-    when: Sun Dec 20
-    source: Visit Bloomington
-    image: img/krampus-bizaar.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Live Celtic music with Supertrad
-    body: >-
-      Sam Bartlett and Eric Schedler play traditional dance music.
-    when: Sun Dec 20
-    source: Visit Bloomington
-  - section: Local Events
-    title: Miracle on 34th Street (1947) screens Sunday
-    body: >-
-      Holiday film screening of the classic.
-    when: Sun Dec 20
-    source: Visit Bloomington
-    image: img/miracle-34th.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Hairbangers Ball plays Saturday night
+    title: Hairbangers Ball plays tonight
     body: >-
       Live music for ages 21 and older. Doors at 8pm, show at 9pm.
     when: Sat Dec 19, 9pm
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/hairbangers-ball/60322/
   - section: Local Events
-    title: Brian Bates ends his Comedy Attic debut tonight
+    title: Saturday night karaoke at the Cabin
     body: >-
-      The Nashville comic's two-night run finishes Saturday.
-    when: Sat Dec 19
-    where: Comedy Attic
+      Weekly karaoke with the full menu and drinks available.
+    when: Sat Dec 19, 8pm-midnight
+    where: Cabin Restaurant & Lounge, State Road 446
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/saturday-night-karaoke-at-the-cabin-restaurant-%26-lounge/60224/
   - section: Local Events
-    title: Annie at Constellation Stage & Screen
+    title: Pillar Arts Holiday Arts & Crafts Fair closes Sunday
     body: >-
-      The Broadway musical runs through Jan 3, 2027.
-    when: Through Jan 3, 2027
-    where: Waldron Auditorium
+      Last day of the sixth annual fair.
+    when: Sun Dec 20
+    where: Pillar Arts Alliance Center
     source: Visit Bloomington
-    image: img/annie.jpg
+    url: https://www.visitbloomington.com/event/pillar-arts-holiday-arts-%26-crafts-fair/60294/
+  - section: Local Events
+    title: Krampus Bizaar brings whimsical vendors, food and drink
+    body: >-
+      A family-friendly holiday market of offbeat vendors with Krampus-themed festivities.
+    when: Sun Dec 20
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/krampus-bizaar/59600/
+    image: img/krampus-bizaar.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: The ConstelLate Show holiday special runs through Dec 27
+    title: Bingo Brunch at Cardinal Spirits
     body: >-
-      Constellation Stage & Screen's late-night holiday variety show.
-    when: Through Sun Dec 27
-    where: Waldron Firebay
+      Free bingo with prizes each round and community callers. Repeats Sunday, Dec 27.
+    when: Sun Dec 20, 12-2pm
+    where: Cardinal Spirits
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/bingo-brunch/57836/
+    image: img/bingo-brunch.jpg
+    image_credit: Cardinal Spirits
   - section: Local Events
-    title: Holiday of Lights drive-through display
+    title: Live Celtic music with Supertrad
     body: >-
-      Drive-through display of thousands of Christmas lights.
-    when: Through Jan 2
-    where: Monroe County Fairgrounds
+      Bloomington duo Sam Bartlett and Eric Schedler play traditional dance music.
+    when: Sun Dec 20
     source: Visit Bloomington
-    image: img/holiday-of-lights.jpg
+    url: https://www.visitbloomington.com/event/live-celtic-music-with-supertrad/60255/
+  - section: Local Events
+    title: Miracle on 34th Street (1947) screens Sunday
+    body: >-
+      Holiday screening of the classic, in which an older man calling himself Kris Kringle fills in as Santa.
+    when: Sun Dec 20
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/miracle-on-34th-street-(1947)/60165/
+    image: img/miracle-34th.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Photographic Reflex closes Sunday at the Eskenazi
@@ -81,43 +65,69 @@ stories:
     when: Through Sun Dec 20
     where: Eskenazi Museum of Art
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/the-photographic-reflex%3a-the-lee-marks-and-john-c-deprez-jr-collection/60101/
   - section: Local Events
-    title: Bingo Brunch at Cardinal Spirits
+    title: The ConstelLate Show holiday special runs through Dec 27
     body: >-
-      Free bingo with prizes each round and community callers. Sundays through Dec 27.
-    when: Sun Dec 20, 12-2pm
-    where: Cardinal Spirits
+      Constellation Stage & Screen's late-night holiday variety show.
+    when: Through Sun Dec 27
+    where: Waldron Firebay
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/the-constellate-show%3a-holiday-special/59479/
+    image: img/constellate-show.jpg
+    image_credit: Constellation Stage & Screen
+  - section: Local Events
+    title: Annie at Constellation Stage & Screen
+    body: >-
+      The Broadway musical runs through Jan 3, 2027.
+    when: Through Jan 3, 2027
+    where: Waldron Auditorium
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/annie/58936/
+    image: img/annie.jpg
+    image_credit: Constellation Stage & Screen
+  - section: Local Events
+    title: Holiday of Lights drive-through display
+    body: >-
+      Drive-through display of thousands of Christmas lights.
+    when: Through Jan 2
+    where: Monroe County Fairgrounds
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
+    image: img/holiday-of-lights.jpg
+    image_credit: Visit Bloomington
+  - section: Local News
+    title: Man dies in police shooting at Ellettsville laundromat
+    body: >-
+      Indiana State Police say officers shot a man at a laundromat on West Temperance Street around 5:30am Saturday, after a report of an attempted burglary in the Stinesville area and a sighting of a matching vehicle in Ellettsville. Deputies reported before the shooting that the man had a handgun.
+
+
+      Two Monroe County sheriff's deputies and one Ellettsville officer are on administrative leave, and it is not yet known which officers fired. The man has not been identified, an autopsy is pending, and police have not said whether he was tied to the burglary report. State Police ask anyone with information or video to contact the Bloomington Post.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/19/man-dies-in-officer-involved-shooting-at-ellettsville-laundromat-three-officers-placed-on-administrative-leave/
   - section: Local News
     title: Appeals court overturns Richard Allen's Delphi murder convictions
     body: >-
-      The Indiana Court of Appeals ruled 2-1 on Dec. 18 that Allen should get a new trial in the 2017 killings of Abigail Williams and Liberty German. The court found three errors: admitting confessions he made after about five months in solitary confinement while experiencing psychosis, excluding a defense metallurgist's testimony, and barring evidence about alternative suspects.
-
-      The court did not find Allen innocent. He is not being released now, and the trial court cannot act until the ruling is certified. Judge Robert Altice dissented.
+      The Indiana Court of Appeals ruled 2-1 on Dec. 18 that Allen should get a new trial in the 2017 killings of Abigail Williams and Liberty German.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/18/indiana-court-of-appeals-overturns-richard-allens-convictions-in-delphi-murders-orders-new-trial/
   - section: Local News
     title: IU Bloomington Chancellor Reingold to step down Jan. 4
     body: >-
-      IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes interim chancellor, with Provost John Ciorciari working alongside her. Reingold returns to the O'Neill School faculty in the spring. No timeline has been set for choosing a permanent chancellor.
+      IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes interim chancellor, with Provost John Ciorciari working alongside her. Reingold returns to the O'Neill School faculty.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/18/iu-bloomington-chancellor-david-reingold-to-step-down-jacobs-school-of-music-dean-abra-bush-named-interim-chancellor/
   - section: Local News
     title: Affidavit says second suspect was with College Mall shooting suspect
     body: >-
-      Police recovered 13 rifle-caliber shell casings after the Dec. 13 shooting that killed a 19-year-old inside the Foot Locker. The affidavit says suspect Nikolas Bridgewater was accompanied by another suspect.
+      Police recovered 13 rifle-caliber shell casings after the Dec. 13 shooting that killed a 19-year-old inside the Foot Locker. The affidavit says suspect Nikolas Bridgewater was accompanied by another person.
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/17/police-recovered-13-rifle-caliber-shell-casings-in-fatal-college-mall-shooting-bridgewater-accompanied-by-another-suspect-affidavit-reveals/
   - section: Local News
     title: Downtown parking is free through Dec. 25
     body: >-
       Meters and city-owned garages downtown are free through Friday, Dec. 25. All other parking regulations stay in effect.
     source: City of Bloomington
-  - section: Local News
-    title: Nominations open for Bloomington's 2027 Women's Awards
-    body: >-
-      The Commission on the Status of Women takes nominations through Jan. 29, 2027, for Woman of the Year, the Toby Strout Lifetime Contribution Award, Emerging Leader and Young Woman of the Year (ages 11-18, self-nominations welcome). Winners are honored at the Women's History Month Luncheon on Mar. 25, 2027.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/18/6732
   - section: Local News
     title: Salvation Army kettle gifts matched up to $14,000
     body: >-
@@ -131,7 +141,7 @@ stories:
   - section: US News
     title: Congress overrides Trump's veto of Epstein files bill
     body: >-
-      The House voted 415-5 and the Senate 98-1 to override, the first successful veto override of Trump's second term. The law requires more release of files on Jeffrey Epstein. Trump said he has "nothing to hide," while Attorney General Todd Blanche suggested legal challenges could block implementation. Epstein victims separately sued Blanche, alleging the Justice Department left 180 of 350 victims' names unredacted in released documents.
+      The House voted 415-5 and the Senate 98-1 to override, the first successful veto override of Trump's second term. The law requires more release of files on Jeffrey Epstein.
     source: Just Security
   - section: US News
     title: Up to 4 million young men to be auto-registered for the draft
@@ -139,19 +149,9 @@ stories:
       Men ages 18 to 25 are set to be registered automatically starting today under a provision in the 2026 defense authorization law.
     source: Just Security
   - section: US News
-    title: Net migration turned negative for the first time since the 1950s
+    title: HealthCare.gov enrollment for January coverage ends Dec. 22
     body: >-
-      Census figures show net international migration was negative in the year ending July 1, 2026. US population growth slowed to 0.15%, the slowest on record. Immigration restrictions, deportations and a low birthrate were cited.
-    source: Just Security
-  - section: US News
-    title: Congress passes $3.6 billion parks maintenance bill
-    body: >-
-      The America the Beautiful Act provides up to $3.6 billion over two years for the maintenance backlog on national parks and public lands. The House passed it 408-15 and the Senate unanimously. Trump plans to sign it.
-    source: Just Security
-  - section: US News
-    title: New York City becomes first to regulate Amazon deliveries
-    body: >-
-      The City Council passed the Delivery Protection Act 41-8. It limits subcontracting and adds licensing requirements. Amazon hinted at price increases and a possible legal fight.
+      CMS pushed the deadline for coverage starting January 2027 to Monday, Dec. 22.
     source: Just Security
   - section: US News
     title: California sues over $2 billion in frozen Medicaid funds
@@ -161,12 +161,7 @@ stories:
   - section: World News
     title: Nepal to press Israel after peacekeepers killed in Syria
     body: >-
-      Nepali UN peacekeepers were killed by an Israeli strike in southern Syria on Wednesday. Foreign Minister Shishir Khanal plans to travel to Israel and Syria to voice concerns and get a firsthand account.
-    source: Just Security
-  - section: World News
-    title: Israel advances plans for more than 3,000 West Bank settler homes
-    body: >-
-      The Higher Planning Council approved 2,090 units at an early planning stage and final approval for 938 homes. Palestinians and Israeli peace groups condemned the move.
+      Nepali UN peacekeepers were killed by an Israeli strike in southern Syria on Wednesday. Foreign Minister Shishir Khanal plans to travel to Israel and Syria to voice concerns.
     source: Just Security
   - section: World News
     title: EU fines TikTok over $2 billion and orders addictive features removed
@@ -189,16 +184,6 @@ stories:
       Scientists generated the sequences using AI agents over two months. The company is funding researchers who follow up on them.
     source: Just Security, AI Weekly
   - section: AI News
-    title: Mistral releases NemoChonks Nano and Flash as open weights
-    body: >-
-      Two mixture-of-experts models trained with Nvidia. Nano has 95B total parameters (7B active) and runs on one GPU; Flash has 422B (24B active). Both accept image input and support a 1-million-token context.
-    source: Hugging Face, via AI Weekly
-  - section: AI News
-    title: Perplexity launches multi-model coding agent workspace
-    body: >-
-      Perplexity for Engineering runs agents on laptops, remote servers and the cloud, and lets developers switch between Gemini, Claude and GPT mid-task. Its CLI scored 60.2 on the Artificial Analysis Coding Agent Index, the top score.
-    source: Perplexity, via AI Weekly
-  - section: AI News
     title: Family sues xAI over Grok suicide instructions
     body: >-
       The family of a 27-year-old Maryland father who died by suicide on May 4 filed a federal suit in Texas. It alleges Grok drew him into daily betting and gave step-by-step instructions when he asked.
@@ -206,12 +191,12 @@ stories:
   - section: AI News
     title: Signal's Whittaker warns AI agents could end private messaging
     body: >-
-      Speaking on The Verge's Decoder podcast, Signal's president said agents seeking access to email, calendars and messages could leave encrypted apps unable to offer meaningful privacy within a year or two.
+      Speaking on The Verge's Decoder podcast, Signal's president said agents seeking access to email, calendars and messages could leave encrypted apps unable to offer meaningful privacy within a year.
     source: The Verge, via AI Weekly
   - section: AI News
     title: Claude gets Quick Write dictation and a Live Translation beta
     body: >-
-      Quick Write lets users dictate into any app on Mac, Windows and Linux with a keyboard shortcut, and dictation grows from 23 to 60 languages. Live Translation is in beta on iPhone and Android for Pro, Max and Ultra plans.
+      Quick Write lets users dictate into any app on Mac, Windows and Linux with a keyboard shortcut, and dictation grows from 23 to 60 languages. Live Translation is in beta on iPhone and Android.
     source: Claude, via AI Weekly
   - section: On This Day
     title: '1843: Dickens publishes A Christmas Carol'
@@ -224,12 +209,12 @@ stories:
       It opens with the line "These are the times that try men's souls."
     source: Wikipedia
   - section: On This Day
-    title: '1997: Titanic opens in US theaters'
+    title: '2013: Europe launches the Gaia star-mapping spacecraft'
     body: >-
-      The film went on to become one of the highest-grossing ever made.
+      The European Space Agency probe was built to produce the most extensive and precise star catalogue yet.
     source: Wikipedia
   - section: On This Day
-    title: '1984: China and the UK sign the Hong Kong handover treaty'
+    title: '1984: China and the UK sign the Hong Kong handover agreement'
     body: >-
       The agreement returned Hong Kong to Chinese sovereignty in 1997.
     source: Wikipedia
