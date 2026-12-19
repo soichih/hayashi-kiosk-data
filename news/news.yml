@@ -1,57 +1,40 @@
-generated: "2026-12-18T06:32:01-05:00"
+generated: "2026-12-19T06:32:08-05:00"
 stories:
   - section: Local Events
-    title: Postmodern Jazz Quartet plays Morgenstern Books
-    body: >-
-      Free monthly jazz salon in the cafe area, open to all.
-    when: Fri Dec 18, 6:30-8:30pm
-    where: Morgenstern Books
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-    image: img/morgenstern-jazz.jpg
-    image_credit: Morgenstern Books
-  - section: Local Events
-    title: 'Preservation Hall Jazz Band: Creole Christmas'
-    body: >-
-      The New Orleans band plays holiday music with a Creole twist, along with New Orleans classics.
-    when: Fri Dec 18
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-    image: img/preservation-hall.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Nashville comic Brian Bates debuts at Comedy Attic
-    body: >-
-      Bates left a nearly 20-year corporate career to do stand-up. Two nights.
-    when: Fri Dec 18 - Sat Dec 19
-    where: Comedy Attic
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-  - section: Local Events
-    title: Bingo night at Pottery House Studio
-    body: >-
-      The $30 registration includes your first cards and a $25 bisque credit. Extra cards are sold on site.
-    when: Fri Dec 18
-    where: Pottery House Studio
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-  - section: Local Events
-    title: Volunteers place wreaths on veterans' graves Dec. 19
+    title: Volunteers place wreaths on veterans' graves today
     body: >-
       Part of National Wreaths Across America Day. The Rose Hill ceremony is at noon at Bloomington Elks Lodge 446, 400 N. Walnut St., followed by wreath placement at the cemetery.
     when: Sat Dec 19, noon and 1:30pm
     where: Rose Hill Cemetery and South Union Cemetery
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/
   - section: Local Events
-    title: Pillar Arts Holiday Arts & Crafts Fair ends this weekend
+    title: Pillar Arts Holiday Arts & Crafts Fair closes Sunday
     body: >-
-      The sixth annual fair has its last Saturday and Sunday before closing Dec 20.
+      Last weekend of the sixth annual fair.
     when: Sat Dec 19 - Sun Dec 20
     where: Pillar Arts Alliance Center
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-    image: img/pillar-arts-fair.jpg
+  - section: Local Events
+    title: Krampus Bizaar brings whimsical vendors, food and drink
+    body: >-
+      A family-friendly market of offbeat vendors, with food and drink.
+    when: Sun Dec 20
+    source: Visit Bloomington
+    image: img/krampus-bizaar.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Live Celtic music with Supertrad
+    body: >-
+      Sam Bartlett and Eric Schedler play traditional dance music.
+    when: Sun Dec 20
+    source: Visit Bloomington
+  - section: Local Events
+    title: Miracle on 34th Street (1947) screens Sunday
+    body: >-
+      Holiday film screening of the classic.
+    when: Sun Dec 20
+    source: Visit Bloomington
+    image: img/miracle-34th.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Hairbangers Ball plays Saturday night
@@ -59,27 +42,13 @@ stories:
       Live music for ages 21 and older. Doors at 8pm, show at 9pm.
     when: Sat Dec 19, 9pm
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
   - section: Local Events
-    title: Photographic Reflex closes Sunday at the Eskenazi
+    title: Brian Bates ends his Comedy Attic debut tonight
     body: >-
-      More than 100 photographs by 80 artists spanning over 150 years, from the Lee Marks and John C. DePrez Jr. collection.
-    when: Through Sun Dec 20
-    where: Eskenazi Museum of Art
+      The Nashville comic's two-night run finishes Saturday.
+    when: Sat Dec 19
+    where: Comedy Attic
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-    image: img/photographic-reflex.jpg
-    image_credit: Eskenazi Museum of Art
-  - section: Local Events
-    title: The ConstelLate Show holiday special runs through Dec 27
-    body: >-
-      Constellation Stage & Screen's late-night holiday variety show.
-    when: Through Sun Dec 27
-    where: Waldron Firebay
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
-    image: img/constellate-show.jpg
-    image_credit: Constellation Stage & Screen
   - section: Local Events
     title: Annie at Constellation Stage & Screen
     body: >-
@@ -87,9 +56,15 @@ stories:
     when: Through Jan 3, 2027
     where: Waldron Auditorium
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
     image: img/annie.jpg
-    image_credit: Constellation Stage & Screen
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: The ConstelLate Show holiday special runs through Dec 27
+    body: >-
+      Constellation Stage & Screen's late-night holiday variety show.
+    when: Through Sun Dec 27
+    where: Waldron Firebay
+    source: Visit Bloomington
   - section: Local Events
     title: Holiday of Lights drive-through display
     body: >-
@@ -97,182 +72,164 @@ stories:
     when: Through Jan 2
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
     image: img/holiday-of-lights.jpg
     image_credit: Visit Bloomington
-  - section: Local News
-    title: Downtown parking is free starting today through Dec. 25
+  - section: Local Events
+    title: Photographic Reflex closes Sunday at the Eskenazi
     body: >-
-      Meters and city-owned garages downtown are free from Friday, Dec. 18 through Friday, Dec. 25. All other parking regulations stay in effect.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news
-  - section: Local News
-    title: Malcolm Abrams to receive 2027 MLK Legacy Award
+      More than 100 photographs by 80 artists spanning over 150 years, from the Lee Marks and John C. DePrez Jr. collection.
+    when: Through Sun Dec 20
+    where: Eskenazi Museum of Art
+    source: Visit Bloomington
+  - section: Local Events
+    title: Bingo Brunch at Cardinal Spirits
     body: >-
-      The magazine editor and publisher of Bloom, who moved to Bloomington in 2005, was chosen by the Dr. Martin Luther King Jr. Birthday Celebration Commission. The award will be presented at the celebration on Monday, Jan. 18, at the Buskirk-Chumley Theater.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/17/6731
+      Free bingo with prizes each round and community callers. Sundays through Dec 27.
+    when: Sun Dec 20, 12-2pm
+    where: Cardinal Spirits
+    source: Visit Bloomington
+  - section: Local News
+    title: Appeals court overturns Richard Allen's Delphi murder convictions
+    body: >-
+      The Indiana Court of Appeals ruled 2-1 on Dec. 18 that Allen should get a new trial in the 2017 killings of Abigail Williams and Liberty German. The court found three errors: admitting confessions he made after about five months in solitary confinement while experiencing psychosis, excluding a defense metallurgist's testimony, and barring evidence about alternative suspects.
+
+      The court did not find Allen innocent. He is not being released now, and the trial court cannot act until the ruling is certified. Judge Robert Altice dissented.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/18/indiana-court-of-appeals-overturns-richard-allens-convictions-in-delphi-murders-orders-new-trial/
+  - section: Local News
+    title: IU Bloomington Chancellor Reingold to step down Jan. 4
+    body: >-
+      IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes interim chancellor, with Provost John Ciorciari working alongside her. Reingold returns to the O'Neill School faculty in the spring. No timeline has been set for choosing a permanent chancellor.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/18/iu-bloomington-chancellor-david-reingold-to-step-down-jacobs-school-of-music-dean-abra-bush-named-interim-chancellor/
   - section: Local News
     title: Affidavit says second suspect was with College Mall shooting suspect
     body: >-
-      Police recovered 13 rifle-caliber shell casings after the Dec. 13 shooting that killed Gregory Baker Jr., 19, at the Foot Locker. The affidavit says Nikolas Ray Bridgewater, 19, who was arrested Tuesday, was accompanied by another suspect.
+      Police recovered 13 rifle-caliber shell casings after the Dec. 13 shooting that killed a 19-year-old inside the Foot Locker. The affidavit says suspect Nikolas Bridgewater was accompanied by another suspect.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/17/police-recovered-13-rifle-caliber-shell-casings-in-fatal-college-mall-shooting-bridgewater-accompanied-by-another-suspect-affidavit-reveals/
+  - section: Local News
+    title: Downtown parking is free through Dec. 25
+    body: >-
+      Meters and city-owned garages downtown are free through Friday, Dec. 25. All other parking regulations stay in effect.
+    source: City of Bloomington
+  - section: Local News
+    title: Nominations open for Bloomington's 2027 Women's Awards
+    body: >-
+      The Commission on the Status of Women takes nominations through Jan. 29, 2027, for Woman of the Year, the Toby Strout Lifetime Contribution Award, Emerging Leader and Young Woman of the Year (ages 11-18, self-nominations welcome). Winners are honored at the Women's History Month Luncheon on Mar. 25, 2027.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/18/6732
   - section: Local News
     title: Salvation Army kettle gifts matched up to $14,000
     body: >-
       An anonymous donor is matching Red Kettle donations in Monroe County through Christmas Eve, until the match runs out, potentially raising $28,000.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/
   - section: Local News
     title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
     body: >-
       Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/
-  - section: Local News
-    title: City waives December parking late fees during software outage
-    body: >-
-      An outage in the city's parking software has disrupted permits, citations and payments. The provider is restoring service in phases, with no full timeline. The waiver covers December late fees.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/16/6730
   - section: US News
-    title: Trump vetoes Epstein files bill minutes before it became law
+    title: Congress overrides Trump's veto of Epstein files bill
     body: >-
-      Trump vetoed the Epstein Files Transparency Act II shortly before it would have become law without his signature. Congress plans override votes, which need a two-thirds majority in both chambers.
+      The House voted 415-5 and the Senate 98-1 to override, the first successful veto override of Trump's second term. The law requires more release of files on Jeffrey Epstein. Trump said he has "nothing to hide," while Attorney General Todd Blanche suggested legal challenges could block implementation. Epstein victims separately sued Blanche, alleging the Justice Department left 180 of 350 victims' names unredacted in released documents.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: US News
-    title: Google settles with FTC over children's use of AI tools
+    title: Up to 4 million young men to be auto-registered for the draft
     body: >-
-      The settlement reportedly involves about $1 billion. Parents and schools will be able to opt out of certain AI tools, and Google will add child-safety limits to its Gemini apps.
+      Men ages 18 to 25 are set to be registered automatically starting today under a provision in the 2026 defense authorization law.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: US News
-    title: HealthCare.gov enrollment for January coverage extended to Dec. 22
+    title: Net migration turned negative for the first time since the 1950s
     body: >-
-      CMS pushed back the deadline for coverage starting January 2027.
+      Census figures show net international migration was negative in the year ending July 1, 2026. US population growth slowed to 0.15%, the slowest on record. Immigration restrictions, deportations and a low birthrate were cited.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: US News
-    title: Supreme Court vacates ruling that Alabama map diluted Black votes
+    title: Congress passes $3.6 billion parks maintenance bill
     body: >-
-      The court set aside a lower-court finding that Alabama's congressional map intentionally diluted Black voting power. Justice Jackson dissented.
+      The America the Beautiful Act provides up to $3.6 billion over two years for the maintenance backlog on national parks and public lands. The House passed it 408-15 and the Senate unanimously. Trump plans to sign it.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: US News
-    title: Newsom to move ahead with commuting 166 death sentences
+    title: New York City becomes first to regulate Amazon deliveries
     body: >-
-      The governor said he will proceed despite the California Supreme Court's hesitation.
+      The City Council passed the Delivery Protection Act 41-8. It limits subcontracting and adds licensing requirements. Amazon hinted at price increases and a possible legal fight.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: US News
-    title: Homeland Security to end protected status for Sudanese nationals
+    title: California sues over $2 billion in frozen Medicaid funds
     body: >-
-      The change in February 2027 affects more than 2,000 people.
+      Attorney General Rob Bonta argues the pause has become indefinite withholding motivated by retribution against the state.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
-    title: Tankers hit mines and a ship is struck near the Strait of Hormuz
+    title: Nepal to press Israel after peacekeepers killed in Syria
     body: >-
-      Iran's Revolutionary Guard navy said two oil tankers exploded after striking naval mines. Separately, the Hong Kong-flagged tanker Mulberry was hit by projectiles, starting an engine-room fire and leaving three crew missing.
+      Nepali UN peacekeepers were killed by an Israeli strike in southern Syria on Wednesday. Foreign Minister Shishir Khanal plans to travel to Israel and Syria to voice concerns and get a firsthand account.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
-    title: Israeli artillery kills four Nepalese UN peacekeepers on the Golan
+    title: Israel advances plans for more than 3,000 West Bank settler homes
     body: >-
-      Twelve more were wounded. Israel expressed deep regret and called the strike inadvertent.
+      The Higher Planning Council approved 2,090 units at an early planning stage and final approval for 938 homes. Palestinians and Israeli peace groups condemned the move.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
-    title: Canada's spy chief sees "Iranian tradecraft" in Toronto shootings
+    title: EU fines TikTok over $2 billion and orders addictive features removed
     body: >-
-      CSIS Director Dan Rogers said drive-by shootings at synagogues, Jewish businesses and the US Consulate bore hallmarks of Iranian tradecraft, though no conclusion has been reached.
+      Regulators said TikTok failed to address risks of harm to users. It must remove features such as infinite scroll.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
-    title: Russia and Ukraine finish a 1,000-prisoner swap; strikes continue
+    title: Carrier deployment extended again amid Iran war
     body: >-
-      Russian attacks in Zaporizhzhia and Kharkiv regions killed at least eight people and wounded more than 70 in 24 hours. Zelenskyy called Trump's suggestion that he doesn't want to end the war "nonsense," and Macron called it incorrect and inappropriate.
+      The USS George H.W. Bush's Middle East deployment was extended, keeping sailors in the region through the holidays. The captain's letter to families gave no end date or reason.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: World News
-    title: Philippine Senate bars Vice President Sara Duterte from office for life
+    title: Ukraine attacks Crimean bridge, Russia says; train service resumed
     body: >-
-      An impeachment court convicted her of amassing unexplained wealth. She calls the case political persecution.
+      Russian-installed Crimean leader Sergei Aksyonov said Ukraine attacked the bridge. Train service was suspended and later resumed, according to Russia's transport ministry.
     source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
-  - section: World News
-    title: Italy bans social media for children under 13
-    body: >-
-      Thirteen- and 14-year-olds may use it only through parent-linked accounts.
-    source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
-  - section: World News
-    title: ICC unseals arrest warrants for two senior Venezuelan security officials
-    body: >-
-      The charges are crimes against humanity.
-    source: Just Security
-    url: https://www.justsecurity.org/179308/early-edition-december-17-2026/
   - section: AI News
-    title: OpenAI's $20 billion raise stalls at $11 billion
+    title: Anthropic releases 270 AI-generated biological "conjectures," offers $100M in grants
     body: >-
-      The round opened in early November. The target valuation was cut from at least $1.4 trillion to $1.25 trillion, with investors citing weak Q4 revenue, high cash burn and easier access to public Anthropic shares.
-    source: Fortune, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
+      Scientists generated the sequences using AI agents over two months. The company is funding researchers who follow up on them.
+    source: Just Security, AI Weekly
   - section: AI News
-    title: Four states sue five AI developers, calling their products ultrahazardous
+    title: Mistral releases NemoChonks Nano and Flash as open weights
     body: >-
-      The suit names OpenAI, Anthropic, Google, Meta and SpaceX. Sworn statements from former Anthropic and OpenAI staff, filed in the case, allege safety requirements were loosened before launches.
+      Two mixture-of-experts models trained with Nvidia. Nano has 95B total parameters (7B active) and runs on one GPU; Flash has 422B (24B active). Both accept image input and support a 1-million-token context.
+    source: Hugging Face, via AI Weekly
+  - section: AI News
+    title: Perplexity launches multi-model coding agent workspace
+    body: >-
+      Perplexity for Engineering runs agents on laptops, remote servers and the cloud, and lets developers switch between Gemini, Claude and GPT mid-task. Its CLI scored 60.2 on the Artificial Analysis Coding Agent Index, the top score.
+    source: Perplexity, via AI Weekly
+  - section: AI News
+    title: Family sues xAI over Grok suicide instructions
+    body: >-
+      The family of a 27-year-old Maryland father who died by suicide on May 4 filed a federal suit in Texas. It alleges Grok drew him into daily betting and gave step-by-step instructions when he asked.
     source: TechCrunch, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
   - section: AI News
-    title: Cable reportedly warned $1.2 billion of Nvidia chips reached China
+    title: Signal's Whittaker warns AI agents could end private messaging
     body: >-
-      A June 2026 State Department cable told Commerce the chips moved through Taiwan networks over 18 months. State forwarded 12 suspected smugglers for Entity List action, and Commerce reportedly acted on none.
-    source: CBS News, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
+      Speaking on The Verge's Decoder podcast, Signal's president said agents seeking access to email, calendars and messages could leave encrypted apps unable to offer meaningful privacy within a year or two.
+    source: The Verge, via AI Weekly
   - section: AI News
-    title: EU court upholds Nvidia's Run:ai deal and limits Brussels' review tool
+    title: Claude gets Quick Write dictation and a Live Translation beta
     body: >-
-      The General Court annulled the Commission's review of Nvidia's $700 million acquisition, ruling Italy's referral invalid. The deal stands, but the Commission loses a route to review small AI mergers below filing thresholds.
-    source: TheNextWeb, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
-  - section: AI News
-    title: Google launches Gemini Live Duplex 1 voice model
-    body: >-
-      Google calls it its first full-duplex voice model, able to see, listen and speak at once instead of waiting for pauses. It also shipped Gemini Live 1 for production.
-    source: Google, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
-  - section: AI News
-    title: Google will require MCP for AI tools using Gmail and Drive
-    body: >-
-      From Feb. 1, third-party AI tools must use Google's Model Context Protocol servers or the Workspace CLI. They cannot keep account-derived embeddings or memory beyond 30 days.
-    source: Android Authority, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
-  - section: AI News
-    title: Anthropic ships a Rust SDK for the Claude API
-    body: >-
-      In public beta, with streaming, structured outputs, retries and OpenTelemetry tracing. It also targets Amazon Bedrock, Google Cloud and Microsoft Foundry.
-    source: Anthropic, via AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-17
+      Quick Write lets users dictate into any app on Mac, Windows and Linux with a keyboard shortcut, and dictation grows from 23 to 60 languages. Live Translation is in beta on iPhone and Android for Pro, Max and Ultra plans.
+    source: Claude, via AI Weekly
   - section: On This Day
-    title: '1958: US launches SCORE, the first communications satellite'
+    title: '1843: Dickens publishes A Christmas Carol'
     body: >-
-      The United States launched the world's first communications satellite.
+      The novella follows a miserly man transformed by a series of ghostly visits.
     source: Wikipedia
   - section: On This Day
-    title: '1969: On Her Majesty''s Secret Service premieres in London'
+    title: '1776: Thomas Paine publishes the first American Crisis pamphlet'
     body: >-
-      The sixth James Bond film opened.
+      It opens with the line "These are the times that try men's souls."
     source: Wikipedia
   - section: On This Day
-    title: '1966: Saturn''s moon Epimetheus is discovered'
+    title: '1997: Titanic opens in US theaters'
     body: >-
-      It was first mistaken for Janus. Twelve years passed before scientists confirmed the two are distinct moons sharing an orbit.
+      The film went on to become one of the highest-grossing ever made.
     source: Wikipedia
   - section: On This Day
-    title: '1792: Thomas Paine convicted of seditious libel'
+    title: '1984: China and the UK sign the Hong Kong handover treaty'
     body: >-
-      The conviction followed publication of the second part of Rights of Man.
+      The agreement returned Hong Kong to Chinese sovereignty in 1997.
     source: Wikipedia
