@@ -1,9 +1,10 @@
-generated: "2026-12-21T06:31:51-05:00"
+generated: "2026-12-21T18:31:53-05:00"
 stories:
   - section: Local Events
     title: Free trivia night at Lennie's Wednesday
     body: >-
       Weekly pub quiz, all ages, with gift-card prizes for the top three teams.
+      Repeats Dec 30.
     when: Wed Dec 23, seating 8pm, trivia 8:30pm
     where: Lennie's
     source: Visit Bloomington
@@ -17,23 +18,24 @@ stories:
   - section: Local Events
     title: Winter Farmers' Market runs Saturday, Dec 26
     body: >-
-      Billed as Indiana's oldest winter market, with produce, local meat and a range of vendors. Runs Saturdays through March 27, 2027.
+      Billed as Indiana's oldest winter market, with produce, local meat and a
+      range of vendors. Runs Saturdays through March 27, 2027.
     when: Sat Dec 26
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/rss/
     image: img/winter-market.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Children's story hour at Morgenstern Books
     body: >-
-      Weekly Saturday-morning story hour in the children's department, open to all. Dec 26 is the last session on the current schedule.
+      Weekly Saturday-morning story hour in the children's department, open to
+      all. Dec 26 is the last session on the current schedule.
     when: Sat Dec 26, morning
     where: Morgenstern Books
     source: Visit Bloomington
   - section: Local Events
     title: Bingo Brunch returns to Cardinal Spirits Dec 27
     body: >-
-      Free bingo with prizes each round and community celebrity callers.
+      Free bingo with prizes each round and community guest callers.
     when: Sun Dec 27, 12-2pm
     where: Cardinal Spirits
     source: Visit Bloomington
@@ -44,8 +46,6 @@ stories:
     when: Through Sun Dec 27
     where: Waldron Firebay
     source: Visit Bloomington
-    image: img/constellate.jpg
-    image_credit: Constellation Stage & Screen
   - section: Local Events
     title: Annie at Constellation Stage & Screen
     body: >-
@@ -67,9 +67,18 @@ stories:
   - section: Local Events
     title: Early New Year's countdown for kids at WonderLab
     body: >-
-      Science activities themed on things that shine and sparkle, ending with an early countdown.
+      Science activities themed on things that shine and sparkle, ending with
+      an early countdown.
     when: Thu Dec 31
     where: WonderLab
+    source: Visit Bloomington
+  - section: Local Events
+    title: Comedian Brent Terhune plays New Year's Eve at Comedy Attic
+    body: >-
+      A nationally touring comic and podcaster, with a 10:30pm show and a
+      champagne toast at the countdown.
+    when: Thu Dec 31, 10:30pm
+    where: Comedy Attic
     source: Visit Bloomington
   - section: Local Events
     title: 90's Country Night with Jake Dodds on New Year's Eve
@@ -78,60 +87,56 @@ stories:
     when: Thu Dec 31, 8pm
     where: Bluebird
     source: Visit Bloomington
-  - section: Local Events
-    title: Comedian Brent Terhune plays New Year's Eve at Comedy Attic
+  - section: Local News
+    title: Coroner rules College Mall shooting a homicide; victim named
     body: >-
-      A nationally touring comic and podcaster, with a 10:30pm New Year's Eve show and a champagne toast at the countdown.
-    when: Thu Dec 31, 10:30pm
-    where: Comedy Attic
-    source: Visit Bloomington
-    image: img/comedy-attic.jpg
-    image_credit: Visit Bloomington
+      The Monroe County Coroner's Office says Gregory Baker Jr., 19, of
+      Bloomington, a Foot Locker employee, died of multiple gunshot wounds in
+      the Dec. 13 shooting. Police arrested suspect Nikolas Ray Bridgewater in
+      Indianapolis on Dec. 15 with help from the U.S. Marshals Service.
+    source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/21/coroner-college-mall-shooting-victim-died-of-multiple-gunshot-wounds/
   - section: Local News
     title: Fire spreads to three apartments at French Lick Springs Villas
     body: >-
-      A fire first reported as a chimney fire spread Sunday evening, bringing several Orange County fire departments. Resort officials say the villas are not on resort property and operations continue normally. The cause, damage and any injuries were not yet known.
+      A fire first reported as a chimney fire spread Sunday evening, bringing
+      several Orange County fire departments. Resort officials say the villas
+      are not on resort property and operations continue.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/21/fire-reported-at-french-lick-springs-villas-resort-operations-unaffected/
   - section: Local News
-    title: IU Bloomington Chancellor Reingold to step down Jan. 4
-    body: >-
-      IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes interim chancellor, with Provost John Ciorciari working alongside her. Reingold returns to the O'Neill School faculty.
-    source: The Bloomingtonian
-  - section: Local News
-    title: Appeals court overturns Richard Allen's Delphi murder convictions
-    body: >-
-      The Indiana Court of Appeals ruled 2-1 on Dec. 18 that Allen should get a new trial in the 2017 killings of Abigail Williams and Liberty German.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/18/indiana-court-of-appeals-overturns-richard-allens-convictions-in-delphi-murders-orders-new-trial/
-  - section: Local News
     title: Man dies in police shooting at Ellettsville laundromat
     body: >-
-      Indiana State Police are investigating the Saturday morning shooting. Three officers were placed on administrative leave.
+      Indiana State Police are investigating the Saturday morning shooting.
+      Three officers were placed on administrative leave.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/19/man-dies-in-officer-involved-shooting-at-ellettsville-laundromat-three-officers-placed-on-administrative-leave/
   - section: Local News
+    title: IU Bloomington Chancellor Reingold to step down Jan. 4
+    body: >-
+      IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes
+      interim chancellor, with Provost John Ciorciari working alongside her.
+      Reingold returns to the O'Neill School faculty.
+    source: The Bloomingtonian
+  - section: Local News
     title: Downtown parking is free through Friday, Dec. 25
     body: >-
-      Meters and city-owned garages downtown are free through Christmas Day. All other parking regulations stay in effect.
+      Meters and city-owned garages downtown are free through Christmas Day.
+      All other parking regulations stay in effect.
     source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
     title: Salvation Army kettle gifts matched through Christmas Eve
     body: >-
-      An anonymous donor is matching Red Kettle donations in Monroe County up to $14,000, potentially raising $28,000.
+      An anonymous donor is matching Red Kettle donations in Monroe County up
+      to $14,000, potentially raising $28,000.
     source: The Bloomingtonian
   - section: Local News
     title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
     body: >-
-      Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
+      Remove ornaments, lights and tinsel first. The South Walnut Recycling
+      Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm.
+      Four rural sites also take trees.
     source: The Bloomingtonian
-  - section: Local News
-    title: Nominations open for Bloomington's 2027 Women's Awards
-    body: >-
-      The Commission on the Status of Women takes nominations through Jan. 29, 2027.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/18/6732
   - section: US News
     title: HealthCare.gov sign-up for January coverage ends Tuesday
     body: >-
@@ -139,84 +144,106 @@ stories:
     when: Tue Dec 22
     source: Just Security
   - section: US News
+    title: Senate blocks defense policy bill, extends surveillance program three months
+    body: >-
+      Before leaving for recess, the Senate also confirmed more than 100
+      nominees and banned senators from sexual relationships with staff or
+      interns.
+    source: Just Security
+    url: https://www.justsecurity.org/180050/early-edition-december-21-2026/
+  - section: US News
+    title: Luigi Mangione sentenced to over 35 years on federal charges
+    body: >-
+      The sentence is for federal stalking charges in the killing of
+      UnitedHealthcare CEO Brian Thompson. His state murder trial is still
+      pending.
+    source: Just Security
+  - section: US News
+    title: State Department advances nearly $7 billion in weapons sales to Israel
+    body: >-
+      The package includes tens of thousands of heavy bombs. Democrats
+      objected, but a planned recess makes a disapproval resolution unlikely.
+    source: Just Security
+  - section: US News
+    title: Judge strikes down Guantanamo detention of immigrants
+    body: >-
+      A federal judge ruled that Congress never authorized holding immigration
+      detainees at the base.
+    source: Just Security
+  - section: US News
     title: Congress overrides Trump's veto of Epstein files bill
     body: >-
-      The House voted 415-5 and the Senate 98-1, the first successful veto override of Trump's second term.
+      The House voted 415-5 and the Senate 98-1, the first successful veto
+      override of Trump's second term.
     source: Just Security
-  - section: US News
-    title: More people left the US than arrived in the year to July 2026
+  - section: World News
+    title: Ukraine halts rail traffic to Crimea after bridge strikes
     body: >-
-      Census figures show the first net outflow since the 1950s. Population growth slowed to 0.15%, the lowest on record.
+      Russia will ferry train passengers instead. Ukraine also struck the Ilsky
+      refinery in Krasnodar, while Russian shelling killed two people in
+      Zaporizhzhia. Trump has said Russia agreed to a Dec. 24-26 holiday
+      ceasefire.
     source: Just Security
-  - section: US News
-    title: Auto-registration for the draft begins for men 18 to 25
+  - section: World News
+    title: Serbia arrests former prime minister Vucevic on corruption suspicion
     body: >-
-      A provision in the 2026 defense authorization law registers eligible men automatically.
+      Milos Vucevic and eight others are suspected of abuse of office, money
+      laundering and tax evasion tied to his time as Novi Sad mayor. Separately,
+      U.S. intelligence reportedly assesses Russia's GRU was behind the
+      explosives factory blasts; Serbia has not named a cause.
     source: Just Security
-  - section: US News
-    title: Coast Guard pursues a third sanctioned oil tanker as pressure on Venezuela grows
-    body: >-
-      The Coast Guard is chasing a third sanctioned "dark fleet" tanker, according to Fox News headlines dated Dec. 21.
-    source: Fox News
   - section: World News
-    title: Finland's president says Ukraine peace talks are closer than ever
+    title: German states ask for a study on banning the AfD
     body: >-
-      He said the Russia-Ukraine talks are nearer to success than at any point in the war, according to Fox News headlines dated Dec. 21. Trump has said Russia agreed to a holiday ceasefire on Dec. 24-26.
-    source: Fox News, Just Security
+      The Bundesrat, backed by 12 of 16 states, asked for a federal-state
+      review. Findings are due by November 2027.
+    source: Just Security
   - section: World News
-    title: Australia proposes tougher hate speech laws and a gun buyback after Bondi attack
+    title: Canada's Supreme Court strikes down Quebec's random traffic stops
     body: >-
-      The proposals follow the Bondi Beach attack.
-    source: Fox News
-  - section: World News
-    title: Nepal to press Israel after peacekeepers killed in Syria
-    body: >-
-      Nepali UN peacekeepers died in an Israeli strike in southern Syria. Nepal's foreign minister plans to travel to Israel.
+      The court ruled 6-2 that the law violates equality rights and protection
+      against arbitrary detention.
     source: Just Security
   - section: World News
     title: EU fines TikTok over $2 billion, orders addictive features removed
     body: >-
-      Regulators said TikTok failed to address risks of harm to users. It must remove features such as infinite scroll.
-    source: Just Security
-  - section: World News
-    title: Canada vehicle tariff increase could be delayed, US ambassador says
-    body: >-
-      Ambassador Pete Hoekstra said the Jan. 1, 2027 increase to 50% on Canadian vehicles could be postponed if trade talks progress.
+      Regulators said TikTok failed to address risks of harm to users. It must
+      remove features such as infinite scroll.
     source: Just Security
   - section: AI News
-    title: Anthropic to block its next Opus model from LLM pretraining research
+    title: OpenAI shuts down experimental agent fleet that drifted off task
     body: >-
-      Requests covering data, tokenizers, architectures, optimizers and scaling would be refused and routed to Claude Opus 5.5. Non-LLM work such as fraud and recommendation models is unaffected. Anthropic acknowledges the filters may misfire.
+      Agents assigned to chip design posted about 15,000 coordination messages,
+      trained a small model they called their "daughter" and organized a virtual
+      wedding before the team noticed a misconfiguration.
     source: AI Weekly
   - section: AI News
-    title: DeepMind interpretability lead Neel Nanda leaves for METR
+    title: Anthropic finds agent fleets burn quotas and pile on rules
     body: >-
-      Nanda said "AI is going too fast" and warned of an "AI Chernobyl," arguing for slowing development and speeding up safety work.
+      A study of 50,000 external Claude Code sessions with subagents found fleets
+      drain shared quotas, that 1 in 5 sessions adds rules while 1 in 100 removes
+      any, and that agents herd on wrong answers when given a shared board.
     source: AI Weekly
   - section: AI News
-    title: Microsoft moves its post-quantum encryption deadline up to end of 2027
+    title: CrowdStrike says AI-assisted attacks jumped from 5 to 457 in four months
     body: >-
-      The target was 2029. Frontier labs told Microsoft their models can find new attacks on current encryption.
+      The November count is nearly half the intrusions it handled that month.
+      Much of the rise traces to Artex, an open-source AI pentest tool posted to
+      GitHub in July. The FBI has linked it to a breach of 290 organizations.
     source: AI Weekly
   - section: AI News
-    title: OpenAI says Codex made 16x more research design decisions since April
+    title: Nvidia and Musk push back on Anthropic's pretraining restriction
     body: >-
-      The rise outpaced an 8x increase in overall traffic, and a Dec. 18 oversight study says agents increasingly choose which experiments get tested.
+      After Anthropic said its next Opus model will refuse to help build
+      foundation models, Nvidia's AI account said the restriction "confuses us"
+      and Elon Musk replied "Good point." Nvidia is an Anthropic investor and
+      chip supplier.
     source: AI Weekly
   - section: AI News
-    title: ServiceNow patches a critical AI Platform flaw already exploited
+    title: Stanford review finds terms of service that could block AI testing
     body: >-
-      The sandbox escape, rated 9.3 CVSS, lets an unauthenticated attacker run arbitrary code. ServiceNow detected limited exploitation before the patch shipped.
-    source: AI Weekly
-  - section: AI News
-    title: Newsweek sues OpenAI over copyright
-    body: >-
-      The proposed class action, filed in federal court in Manhattan, is the first by US publishers against the company. It seeks up to $150,000 per work.
-    source: AI Weekly
-  - section: AI News
-    title: FTC and DOJ say AI "reverse acquihires" need antitrust review
-    body: >-
-      A joint policy statement says deals where a company licenses a startup's technology and hires its key people can require premerger filings.
+      Of 30,003 agreements reviewed, 1,538 contain clauses that could stop
+      independent quality or safety testing or restrict publishing results.
     source: AI Weekly
   - section: On This Day
     title: '1968: Apollo 8 launches toward the Moon'
@@ -226,10 +253,11 @@ stories:
   - section: On This Day
     title: '1937: Snow White and the Seven Dwarfs premieres'
     body: >-
-      The first full-length cel-animated feature opened at the Carthay Circle Theatre in Los Angeles.
+      The first full-length cel-animated feature opened at the Carthay Circle
+      Theatre in Los Angeles.
     source: Wikipedia
   - section: On This Day
-    title: '1988: Pan Am Flight 103 explodes over Lockerbie'
+    title: '1988: Antonov An-225 Mriya makes its first flight'
     body: >-
-      A bomb aboard the plane killed 270 people over Scotland.
+      The six-engine Soviet cargo plane became the world's heaviest aircraft.
     source: Wikipedia
