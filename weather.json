@@ -2,313 +2,281 @@
   "timezone": "America/Indiana/Indianapolis",
   "timezone_offset": -18000,
   "current": {
-    "dt": 1798060502,
+    "dt": 1798064101,
     "sunrise": 1798030974,
     "sunset": 1798064856,
-    "temp": 285.71,
-    "feels_like": 285.58,
+    "temp": 285.66,
+    "feels_like": 285.5,
     "pressure": 996,
-    "humidity": 98,
-    "dew_point": 285.4,
-    "uvi": 0.06,
+    "humidity": 97,
+    "dew_point": 285.2,
+    "uvi": 0,
     "clouds": 100,
-    "visibility": 2816,
-    "wind_speed": 1.54,
-    "wind_deg": 210,
+    "visibility": 10000,
+    "wind_speed": 2.57,
+    "wind_deg": 270,
     "weather": [
       {
         "id": 502,
         "main": "Rain",
         "description": "heavy intensity rain",
         "icon": "10d"
-      },
-      {
-        "id": 701,
-        "main": "Mist",
-        "description": "mist",
-        "icon": "50d"
       }
     ],
     "rain": {
-      "1h": 5.62
+      "1h": 4.21
     }
   },
   "minutely": [
     {
-      "dt": 1798060560,
-      "precipitation": 5.7888
+      "dt": 1798064160,
+      "precipitation": 4.3412
     },
     {
-      "dt": 1798060620,
-      "precipitation": 5.9626
+      "dt": 1798064220,
+      "precipitation": 4.4714
     },
     {
-      "dt": 1798060680,
-      "precipitation": 6.1364
+      "dt": 1798064280,
+      "precipitation": 4.6016
     },
     {
-      "dt": 1798060740,
-      "precipitation": 6.3102
+      "dt": 1798064340,
+      "precipitation": 4.7318
     },
     {
-      "dt": 1798060800,
+      "dt": 1798064400,
+      "precipitation": 4.862
+    },
+    {
+      "dt": 1798064460,
+      "precipitation": 5.1864
+    },
+    {
+      "dt": 1798064520,
+      "precipitation": 5.5108
+    },
+    {
+      "dt": 1798064580,
+      "precipitation": 5.8352
+    },
+    {
+      "dt": 1798064640,
+      "precipitation": 6.1596
+    },
+    {
+      "dt": 1798064700,
       "precipitation": 6.484
     },
     {
-      "dt": 1798060860,
-      "precipitation": 6.484
+      "dt": 1798064760,
+      "precipitation": 6.1596
     },
     {
-      "dt": 1798060920,
-      "precipitation": 6.484
+      "dt": 1798064820,
+      "precipitation": 5.8352
     },
     {
-      "dt": 1798060980,
-      "precipitation": 6.484
+      "dt": 1798064880,
+      "precipitation": 5.5108
     },
     {
-      "dt": 1798061040,
-      "precipitation": 6.484
+      "dt": 1798064940,
+      "precipitation": 5.1864
     },
     {
-      "dt": 1798061100,
-      "precipitation": 6.484
+      "dt": 1798065000,
+      "precipitation": 4.862
     },
     {
-      "dt": 1798061160,
-      "precipitation": 6.6848
+      "dt": 1798065060,
+      "precipitation": 5.0126
     },
     {
-      "dt": 1798061220,
-      "precipitation": 6.8856
+      "dt": 1798065120,
+      "precipitation": 5.1632
     },
     {
-      "dt": 1798061280,
-      "precipitation": 7.0864
+      "dt": 1798065180,
+      "precipitation": 5.3138
     },
     {
-      "dt": 1798061340,
-      "precipitation": 7.2872
+      "dt": 1798065240,
+      "precipitation": 5.4644
     },
     {
-      "dt": 1798061400,
-      "precipitation": 7.488
-    },
-    {
-      "dt": 1798061460,
-      "precipitation": 7.488
-    },
-    {
-      "dt": 1798061520,
-      "precipitation": 7.488
-    },
-    {
-      "dt": 1798061580,
-      "precipitation": 7.488
-    },
-    {
-      "dt": 1798061640,
-      "precipitation": 7.488
-    },
-    {
-      "dt": 1798061700,
-      "precipitation": 7.488
-    },
-    {
-      "dt": 1798061760,
-      "precipitation": 7.1134
-    },
-    {
-      "dt": 1798061820,
-      "precipitation": 6.7388
-    },
-    {
-      "dt": 1798061880,
-      "precipitation": 6.3642
-    },
-    {
-      "dt": 1798061940,
-      "precipitation": 5.9896
-    },
-    {
-      "dt": 1798062000,
+      "dt": 1798065300,
       "precipitation": 5.615
     },
     {
-      "dt": 1798062060,
-      "precipitation": 4.902
+      "dt": 1798065360,
+      "precipitation": 5.4644
     },
     {
-      "dt": 1798062120,
-      "precipitation": 4.189
+      "dt": 1798065420,
+      "precipitation": 5.3138
     },
     {
-      "dt": 1798062180,
-      "precipitation": 3.476
+      "dt": 1798065480,
+      "precipitation": 5.1632
     },
     {
-      "dt": 1798062240,
-      "precipitation": 2.763
+      "dt": 1798065540,
+      "precipitation": 5.0126
     },
     {
-      "dt": 1798062300,
-      "precipitation": 2.05
+      "dt": 1798065600,
+      "precipitation": 4.862
     },
     {
-      "dt": 1798062360,
-      "precipitation": 2.9368
+      "dt": 1798065660,
+      "precipitation": 4.002
     },
     {
-      "dt": 1798062420,
-      "precipitation": 3.8236
+      "dt": 1798065720,
+      "precipitation": 3.142
     },
     {
-      "dt": 1798062480,
-      "precipitation": 4.7104
+      "dt": 1798065780,
+      "precipitation": 2.282
     },
     {
-      "dt": 1798062540,
-      "precipitation": 5.5972
+      "dt": 1798065840,
+      "precipitation": 1.422
     },
     {
-      "dt": 1798062600,
-      "precipitation": 6.484
+      "dt": 1798065900,
+      "precipitation": 0.562
     },
     {
-      "dt": 1798062660,
-      "precipitation": 5.387
+      "dt": 1798065960,
+      "precipitation": 0.4608
     },
     {
-      "dt": 1798062720,
-      "precipitation": 4.29
+      "dt": 1798066020,
+      "precipitation": 0.3596
     },
     {
-      "dt": 1798062780,
-      "precipitation": 3.193
+      "dt": 1798066080,
+      "precipitation": 0.2584
     },
     {
-      "dt": 1798062840,
-      "precipitation": 2.096
+      "dt": 1798066140,
+      "precipitation": 0.1572
     },
     {
-      "dt": 1798062900,
-      "precipitation": 0.999
+      "dt": 1798066200,
+      "precipitation": 0
     },
     {
-      "dt": 1798062960,
-      "precipitation": 0.9722
+      "dt": 1798066260,
+      "precipitation": 0
     },
     {
-      "dt": 1798063020,
-      "precipitation": 0.9454
+      "dt": 1798066320,
+      "precipitation": 0
     },
     {
-      "dt": 1798063080,
-      "precipitation": 0.9186
+      "dt": 1798066380,
+      "precipitation": 0
     },
     {
-      "dt": 1798063140,
-      "precipitation": 0.8918
+      "dt": 1798066440,
+      "precipitation": 0
     },
     {
-      "dt": 1798063200,
-      "precipitation": 0.865
+      "dt": 1798066500,
+      "precipitation": 0
     },
     {
-      "dt": 1798063260,
-      "precipitation": 1.0472
+      "dt": 1798066560,
+      "precipitation": 0
     },
     {
-      "dt": 1798063320,
-      "precipitation": 1.2294
+      "dt": 1798066620,
+      "precipitation": 0
     },
     {
-      "dt": 1798063380,
-      "precipitation": 1.4116
+      "dt": 1798066680,
+      "precipitation": 0
     },
     {
-      "dt": 1798063440,
-      "precipitation": 1.5938
+      "dt": 1798066740,
+      "precipitation": 0
     },
     {
-      "dt": 1798063500,
-      "precipitation": 1.776
+      "dt": 1798066800,
+      "precipitation": 0
     },
     {
-      "dt": 1798063560,
-      "precipitation": 2.0524
+      "dt": 1798066860,
+      "precipitation": 0
     },
     {
-      "dt": 1798063620,
-      "precipitation": 2.3288
+      "dt": 1798066920,
+      "precipitation": 0
     },
     {
-      "dt": 1798063680,
-      "precipitation": 2.6052
+      "dt": 1798066980,
+      "precipitation": 0
     },
     {
-      "dt": 1798063740,
-      "precipitation": 2.8816
+      "dt": 1798067040,
+      "precipitation": 0
     },
     {
-      "dt": 1798063800,
-      "precipitation": 3.158
+      "dt": 1798067100,
+      "precipitation": 0
     },
     {
-      "dt": 1798063860,
-      "precipitation": 3.2556
+      "dt": 1798067160,
+      "precipitation": 0
     },
     {
-      "dt": 1798063920,
-      "precipitation": 3.3532
+      "dt": 1798067220,
+      "precipitation": 0
     },
     {
-      "dt": 1798063980,
-      "precipitation": 3.4508
+      "dt": 1798067280,
+      "precipitation": 0
     },
     {
-      "dt": 1798064040,
-      "precipitation": 3.5484
+      "dt": 1798067340,
+      "precipitation": 0
     },
     {
-      "dt": 1798064100,
-      "precipitation": 3.646
+      "dt": 1798067400,
+      "precipitation": 0
+    },
+    {
+      "dt": 1798067460,
+      "precipitation": 0
+    },
+    {
+      "dt": 1798067520,
+      "precipitation": 0
+    },
+    {
+      "dt": 1798067580,
+      "precipitation": 0
+    },
+    {
+      "dt": 1798067640,
+      "precipitation": 0
+    },
+    {
+      "dt": 1798067700,
+      "precipitation": 0
     }
   ],
   "hourly": [
     {
-      "dt": 1798059600,
-      "temp": 285.71,
-      "feels_like": 285.58,
-      "pressure": 996,
-      "humidity": 98,
-      "dew_point": 285.4,
-      "uvi": 0.06,
-      "clouds": 100,
-      "visibility": 1771,
-      "wind_speed": 4.03,
-      "wind_deg": 170,
-      "wind_gust": 7.93,
-      "weather": [
-        {
-          "id": 501,
-          "main": "Rain",
-          "description": "moderate rain",
-          "icon": "10d"
-        }
-      ],
-      "pop": 1,
-      "rain": {
-        "1h": 3.96
-      }
-    },
-    {
       "dt": 1798063200,
-      "temp": 285.84,
-      "feels_like": 285.7,
+      "temp": 285.66,
+      "feels_like": 285.5,
       "pressure": 996,
       "humidity": 97,
-      "dew_point": 285.38,
+      "dew_point": 285.2,
       "uvi": 0,
       "clouds": 100,
       "visibility": 1281,
@@ -317,24 +285,24 @@
       "wind_gust": 7.2,
       "weather": [
         {
-          "id": 500,
+          "id": 502,
           "main": "Rain",
-          "description": "light rain",
+          "description": "heavy intensity rain",
           "icon": "10d"
         }
       ],
       "pop": 1,
       "rain": {
-        "1h": 0.87
+        "1h": 8.35
       }
     },
     {
       "dt": 1798066800,
-      "temp": 286.15,
-      "feels_like": 286.06,
-      "pressure": 995,
+      "temp": 285.77,
+      "feels_like": 285.65,
+      "pressure": 996,
       "humidity": 98,
-      "dew_point": 285.84,
+      "dew_point": 285.46,
       "uvi": 0,
       "clouds": 100,
       "visibility": 10000,
@@ -343,24 +311,21 @@
       "wind_gust": 5.83,
       "weather": [
         {
-          "id": 502,
-          "main": "Rain",
-          "description": "heavy intensity rain",
-          "icon": "10n"
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04n"
         }
       ],
-      "pop": 0.44,
-      "rain": {
-        "1h": 4.86
-      }
+      "pop": 0.44
     },
     {
       "dt": 1798070400,
-      "temp": 286.86,
-      "feels_like": 286.85,
+      "temp": 286.26,
+      "feels_like": 286.19,
       "pressure": 995,
       "humidity": 98,
-      "dew_point": 286.55,
+      "dew_point": 285.95,
       "uvi": 0,
       "clouds": 100,
       "visibility": 5186,
@@ -379,11 +344,11 @@
     },
     {
       "dt": 1798074000,
-      "temp": 286.6,
-      "feels_like": 286.48,
-      "pressure": 994,
+      "temp": 286.25,
+      "feels_like": 286.1,
+      "pressure": 995,
       "humidity": 95,
-      "dew_point": 285.82,
+      "dew_point": 285.47,
       "uvi": 0,
       "clouds": 100,
       "visibility": 10000,
@@ -405,13 +370,13 @@
     },
     {
       "dt": 1798077600,
-      "temp": 283.89,
-      "feels_like": 283.53,
+      "temp": 284.3,
+      "feels_like": 283.98,
       "pressure": 997,
       "humidity": 96,
-      "dew_point": 280.36,
+      "dew_point": 283.69,
       "uvi": 0,
-      "clouds": 93,
+      "clouds": 94,
       "visibility": 10000,
       "wind_speed": 8.13,
       "wind_deg": 264,
@@ -431,10 +396,10 @@
     },
     {
       "dt": 1798081200,
-      "temp": 282.3,
-      "feels_like": 279.18,
+      "temp": 282.8,
+      "feels_like": 279.82,
       "pressure": 998,
-      "humidity": 82,
+      "humidity": 85,
       "dew_point": 276.1,
       "uvi": 0,
       "clouds": 100,
@@ -1394,6 +1359,29 @@
         }
       ],
       "pop": 0
+    },
+    {
+      "dt": 1798232400,
+      "temp": 275.94,
+      "feels_like": 271.58,
+      "pressure": 1023,
+      "humidity": 68,
+      "dew_point": 263.21,
+      "uvi": 0.4,
+      "clouds": 6,
+      "visibility": 10000,
+      "wind_speed": 5.29,
+      "wind_deg": 230,
+      "wind_gust": 10.39,
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01d"
+        }
+      ],
+      "pop": 0
     }
   ],
   "daily": [
@@ -1408,20 +1396,20 @@
       "temp": {
         "day": 285.72,
         "min": 279.9,
-        "max": 286.86,
+        "max": 286.31,
         "night": 279.9,
-        "eve": 286.15,
+        "eve": 285.77,
         "morn": 283.6
       },
       "feels_like": {
         "day": 285.51,
         "night": 276.01,
-        "eve": 286.06,
+        "eve": 285.65,
         "morn": 283.16
       },
-      "pressure": 998,
+      "pressure": 999,
       "humidity": 95,
-      "dew_point": 284.94,
+      "dew_point": 285.76,
       "wind_speed": 8.13,
       "wind_deg": 264,
       "wind_gust": 15.53,
@@ -1435,7 +1423,7 @@
       ],
       "clouds": 100,
       "pop": 1,
-      "rain": 32.65,
+      "rain": 35.27,
       "uvi": 0.86
     },
     {
@@ -1719,6 +1707,18 @@
       "clouds": 10,
       "pop": 0,
       "uvi": 2
+    }
+  ],
+  "alerts": [
+    {
+      "sender_name": "NWS Indianapolis IN",
+      "event": "Special Weather Statement",
+      "start": 1798059840,
+      "end": 1798167600,
+      "description": "Scattered snow showers are expected Thursday across much of the\nstate of Indiana, which may produce light accumulations of up to\nan inch, with isolated higher amounts possible.\n\nSnow squalls will be also be possible, which can cause significant\nand dangerous impacts to transportation, which may be further\ncomplicated by ongoing holiday travel. The highest risk for snow\nsqualls will be during the midday to early evening hours.\n\nSnow squalls are brief but intense bursts of snowfall that lead\nto a drastic reduction in visibility over short distances, rapid\naccumulations, slick roadways, and are frequently accompanied by\nstrong wind gusts. At their most intense, they can be similar to\nblizzard conditions, but are much more localized and shorter in\nduration. Chain reaction traffic accidents are the primary threat\nduring snow squall conditions.\n\nIf traveling across the area Thursday, check conditions along your\nroute before leaving, and be prepared for rapidly varying travel\nconditions. If encountering worsening road conditions, reduce\nspeed, use low beam headlights, or consider pulling off the road\nfor a time to allow the squall to pass.",
+      "tags": [
+        "Other dangers"
+      ]
     }
   ]
 }
