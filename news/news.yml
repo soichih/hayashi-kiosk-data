@@ -1,12 +1,11 @@
-generated: "2026-12-23T06:31:49-05:00"
+generated: "2026-12-23T18:31:37-05:00"
 stories:
-  - section: Local Events
-    title: Free Wednesday trivia at Cardinal Spirits
+  - section: Weather Alert
+    title: Snow squalls possible Thursday across Monroe County
     body: >-
-      Trivia hosted by Josh Johnson, with prizes.
-    when: Wed Dec 23
-    where: Cardinal Spirits
-    source: Visit Bloomington
+      The National Weather Service issued a special weather statement for Monroe County and much of central and southern Indiana, in effect until 10pm Thursday. Scattered snow showers should bring about an inch, with isolated higher amounts. The squall risk is highest from midday to early evening. Squalls can cut visibility fast, make roads slick and bring strong gusts, and chain-reaction crashes are the main danger. Check your route before leaving on Christmas Eve, and slow down or pull off the road if conditions worsen.
+    when: Thu Dec 24, midday to early evening
+    source: National Weather Service
   - section: Local Events
     title: Free trivia night at Lennie's Wednesday
     body: >-
@@ -102,12 +101,6 @@ stories:
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/22/man-killed-by-police-in-ellettsville-knew-suspect-in-stinesville-residential-entry-case-court-records-show-allegedly-pointed-gun-at-police/
   - section: Local News
-    title: North Vernon man gets 38 years for attacking an Indiana State Police sergeant
-    body: >-
-      A Ripley County judge sentenced Larry Webster II on Dec. 21 for attempted murder of an Indiana State Police trooper.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/22/north-vernon-man-sentenced-to-38-years-for-attempted-murder-of-indiana-state-police-trooper/
-  - section: Local News
     title: Downtown parking is free through Friday, Dec. 25
     body: >-
       Meters and city-owned garages downtown are free through Christmas Day. All other parking regulations stay in effect.
@@ -133,9 +126,9 @@ stories:
       The Commission on the Status of Women takes nominations through Jan. 29, 2027.
     source: City of Bloomington
   - section: US News
-    title: House sends AI chip export restrictions to the president
+    title: China weighs rare-earth curbs if Trump signs AI chip export bill
     body: >-
-      The House voted 331-0 on Dec. 21 to pass the AI Overwatch, MATCH and Chip Security Acts, which the Senate had advanced unanimously the day before. The package restricts advanced AI chip exports to China, Iran, Cuba and North Korea.
+      Reuters reports Beijing is considering export limits on rare earths, up to a full ban, if the president signs the chip bill. The House passed the AI Overwatch, MATCH and Chip Security Acts 331-0 on Dec. 21 after unanimous Senate action. The package restricts advanced AI chip exports to China, Iran, Cuba and North Korea, and China's Commerce Ministry has promised countermeasures.
     source: AI Weekly
   - section: US News
     title: Senate blocks defense policy bill, extends surveillance program three months
@@ -168,6 +161,16 @@ stories:
       The Bundesrat voted to explore a ban, with a joint study committee due to report by November 2027.
     source: Just Security
   - section: AI News
+    title: Claude's open-source scanner has sent 85,000 vulnerability reports
+    body: >-
+      Since Oct. 8 the tool has reported flaws to 594 projects. As of Dec. 15, maintainers had patched 21,337 of them, about 25% overall and 36% for high- and critical-severity findings.
+    source: AI Weekly
+  - section: AI News
+    title: Filings allege Meta seeded 82 TiB of pirated books from AWS servers
+    body: >-
+      Court documents in California claim Meta ran torrent clients on about 2,000 AWS instances for 21 months. They allege roughly 333 TiB of books came from shadow libraries.
+    source: AI Weekly
+  - section: AI News
     title: Meta sued over claim its Muse assistant read encrypted Signal messages
     body: >-
       A California man alleges Muse accessed his Signal messages through Android push notifications, bypassing Meta's Connector tool. The federal suit in the Northern District of California also cites access to his health and financial accounts.
@@ -178,24 +181,19 @@ stories:
       The California Nurses Association began a 48-hour walkout on Dec. 22 at nearly two dozen Kaiser Permanente facilities. The union, which represents 25,000 nurses and nurse practitioners, wants limits on AI in clinical work and guarantees on patient data.
     source: AI Weekly
   - section: AI News
+    title: Epoch says open models now trail the frontier by about 16 months
+    body: >-
+      Epoch AI estimates the gap grew from 6.3 months in January 2024 to 16.2 months in December 2026. For open-weight models under 40 billion parameters, it puts the lag at about 11.2 months.
+    source: AI Weekly
+  - section: AI News
     title: Researchers say agent teams built an SMT solver that beat competition winners
     body: >-
       Huazhong University researchers report a team of language-model agents built the solver in about three hours, growing from one agent to 147. It outscored the SMT-COMP 2026 winners on all five tracks.
     source: AI Weekly
   - section: AI News
-    title: Reflection AI keeps Beam 2.0 Base weights behind a trusted-access program
-    body: >-
-      The 839-billion-parameter mixture-of-experts model activates 39 billion parameters per token. Unlike Beam 1.0, it is not Apache 2.0. The post-trained Beam 2.0 is slated for open release in early 2027.
-    source: AI Weekly
-  - section: AI News
     title: JFrog finds over 8,000 malicious coding-agent skills
     body: >-
       The skills drop a Windows infostealer. Attackers gamed the skills.sh directory to push their skills up its Hot list, and the site removed the entries on Dec. 22.
-    source: AI Weekly
-  - section: AI News
-    title: Google releases Antigravity mobile app
-    body: >-
-      Developers can start, pause and review remote AI coding agents from Android and iOS. It is not available in the EEA, UK or Switzerland.
     source: AI Weekly
   - section: On This Day
     title: '1954: First successful kidney transplant'
