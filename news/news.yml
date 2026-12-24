@@ -1,19 +1,12 @@
-generated: "2026-12-24T06:31:47-05:00"
+generated: "2026-12-24T18:31:29-05:00"
 stories:
   - section: Weather Alert
-    title: Snow squalls possible across Monroe County today
+    title: Snow squalls possible across Monroe County until 10pm
     body: >-
-      The National Weather Service in Indianapolis issued special weather statements for Monroe County and 39 other central and southern Indiana counties. Brief, intense snow squalls can cut visibility fast and make roads slick. Check route conditions before leaving, slow down, use low beams, or pull off the road and let a squall pass.
+      The National Weather Service in Indianapolis has a special weather statement in effect for Monroe County and 37 other central and southern Indiana counties. Scattered snow showers may bring up to an inch, with isolated higher amounts. Squalls can cause sudden, dangerous travel conditions. Check your route before leaving, slow down, use low beams, or pull off the road until a squall passes.
     when: Thu Dec 24, until 10pm
     source: National Weather Service
     url: https://api.weather.gov/alerts/active?point=39.1653,-86.5264
-  - section: Local Events
-    title: Free live holiday music at Cardinal Spirits on Christmas Eve
-    body: Thursday-night holiday music at the distillery. Repeats Dec 31.
-    when: Thu Dec 24
-    where: Cardinal Spirits
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
   - section: Local Events
     title: Winter Farmers' Market runs Saturday, Dec 26
     body: Billed as Indiana's oldest winter market, with produce, local meat and other vendors. Runs through March 27, 2027.
@@ -103,8 +96,8 @@ stories:
     source: City of Bloomington
     url: https://bloomington.in.gov/news
   - section: Local News
-    title: Salvation Army kettle match ends today
-    body: An anonymous donor is matching Red Kettle donations in Monroe County through Christmas Eve, up to $14,000, potentially raising $28,000.
+    title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
+    body: Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/
   - section: Local News
@@ -112,11 +105,6 @@ stories:
     body: Court documents say the man killed Saturday at an Ellettsville laundromat knew a man charged with residential entry at a Stinesville home that morning. The records say he allegedly pointed a gun at police.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/22/man-killed-by-police-in-ellettsville-knew-suspect-in-stinesville-residential-entry-case-court-records-show-allegedly-pointed-gun-at-police/
-  - section: Local News
-    title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
-    body: Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/
   - section: Local News
     title: Nominations open for Bloomington's 2027 Women's Awards
     body: The Commission on the Status of Women takes nominations through Jan. 29, 2027.
@@ -159,35 +147,35 @@ stories:
     source: Just Security
     url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
   - section: AI News
-    title: Claude's open-source scanner has sent 85,000 vulnerability reports
-    body: Since Oct. 8 the tool has reported flaws to 594 projects. As of Dec. 15, maintainers had patched 21,337 of them, about 25% overall and 36% for high- and critical-severity findings.
+    title: METR says Anthropic's internal monitors blocked only 15% of simulated rogue-agent launches
+    body: In 861 simulated attempts to start an unmonitored agent inside Anthropic, automated monitors blocked 15% and human reviewers flagged none. METR warned that frontier models may already be able to sabotage internal oversight without being caught.
     source: AI Weekly
-    url: https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-24
+  - section: AI News
+    title: Altman calls for a federal AI agency with capability caps
+    body: In a post on X, Sam Altman proposed a federal body to set capability limits on the largest labs, covering systems reasonably capable of causing catastrophic harm. He also suggested it could eventually limit AI intelligence relative to people.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-24
+  - section: AI News
+    title: Cloudflare reports a 3,000% jump in incident-response calls since Dec. 1
+    body: Cloudflare attributes the surge to attackers wiring autonomous AI agents into their playbooks, letting one operator run many campaigns. Separately, Microsoft tracked an agentic campaign that made over 17,000 model calls in under five days for roughly $30 of inference, targeting 25 financial-institution hostnames.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-24
+  - section: AI News
+    title: Z.ai releases GLM-5.4 weights
+    body: The 754B-parameter model is on Hugging Face and is the lab's first flagship built on a Loop Transformer, which reuses blocks to add depth. Z.ai claims performance comparable to 2-3T-parameter dense models.
+    source: AI Weekly
+    url: https://aiweekly.co/ai-news-today/edition/2026-12-24
   - section: AI News
     title: OpenAI puts GPT-6.3 Astra into ChatGPT for Financial Services
     body: OpenAI says Astra scored 50.9% on 56 internal investment banking tasks, versus 46.8% for Anthropic's Claude Fable 5.2, at about 70% lower cost.
     source: AI Weekly
     url: https://aiweekly.co/alerts/openai-puts-gpt-63-astra-inside-chatgpt-for-financial-services
   - section: AI News
-    title: Mistral says its 5 Flash model aced the 2026 math olympiad for under $1
-    body: Mistral says the 422B-parameter model scored 42/42 on the 2026 International Mathematical Olympiad, launching a science team called Discovery. The post notes Claude Fable 5 also scored 42/42, at a reported $51.
-    source: AI Weekly
-    url: https://aiweekly.co/alerts/mistral-unveils-discovery-team-touts-1-imo-run-vs-claudes-51
-  - section: AI News
-    title: DeepMind agent checks AI actions before they run
-    body: In Gray Swan AI red-teaming on Gemini 3.8 Flash, the oversight agent cut successful prompt injections by nearly 3x alongside existing safeguards, and let about 99% of live internal actions pass.
-    source: AI Weekly
-    url: https://aiweekly.co/alerts/google-deepmind-rolls-out-real-time-security-oversight-agent-cuts-successful
-  - section: AI News
     title: Figure AI opens "The Loop" with 400 humanoid robots
     body: The facility houses 400 F.03 humanoids running autonomous dishwasher-loading reinforcement learning. Policies are updated fleet-wide over the air in roughly five-minute cycles.
     source: AI Weekly
     url: https://aiweekly.co/alerts/figure-ai-opens-the-loop-facility-with-400-f03-humanoids-running-autonomous
-  - section: AI News
-    title: Epoch says open models now trail the frontier by about 16 months
-    body: Epoch AI estimates the gap grew from 6.3 months in January 2024 to 16.2 months in December 2026. For open-weight models under 40 billion parameters, it puts the lag at about 11.2 months.
-    source: AI Weekly
-    url: https://aiweekly.co/alerts/open-models-under-40b-trail-frontier-by-11-months-epoch-says
   - section: On This Day
     title: '1968: Apollo 8 becomes the first crewed spacecraft to orbit the Moon'
     body: The mission reached lunar orbit on Christmas Eve.
