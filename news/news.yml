@@ -1,193 +1,193 @@
-generated: "2026-12-24T18:31:29-05:00"
+generated: "2026-12-25T06:31:32-05:00"
 stories:
-  - section: Weather Alert
-    title: Snow squalls possible across Monroe County until 10pm
+  - section: Local Events
+    title: Holiday of Lights drive-through display through Jan 2
     body: >-
-      The National Weather Service in Indianapolis has a special weather statement in effect for Monroe County and 37 other central and southern Indiana counties. Scattered snow showers may bring up to an inch, with isolated higher amounts. Squalls can cause sudden, dangerous travel conditions. Check your route before leaving, slow down, use low beams, or pull off the road until a squall passes.
-    when: Thu Dec 24, until 10pm
-    source: National Weather Service
-    url: https://api.weather.gov/alerts/active?point=39.1653,-86.5264
+      Thousands of Christmas lights to drive through.
+    when: Through Sat Jan 2, 2027
+    where: Monroe County Fairgrounds
+    source: Visit Bloomington
+    image: img/holiday-of-lights.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Winter Farmers' Market runs Saturday, Dec 26
-    body: Billed as Indiana's oldest winter market, with produce, local meat and other vendors. Runs through March 27, 2027.
+    body: >-
+      Billed as Indiana's oldest winter market, with produce, local meat and
+      other vendors. Runs through March 27, 2027.
     when: Sat Dec 26
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
     image: img/winter-farmers-market.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Children's story hour at Morgenstern Books
-    body: Weekly Saturday-morning story hour in the children's department, open to all. Dec 26 is the last session on the current schedule.
+    body: >-
+      Weekly Saturday-morning story hour in the children's department, open to
+      all. Dec 26 is the last session on the current schedule.
     when: Sat Dec 26, morning
     where: Morgenstern Books
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
   - section: Local Events
     title: Bingo Brunch returns to Cardinal Spirits Dec 27
-    body: Free bingo with prizes each round and a different community guest caller each time.
+    body: >-
+      Free bingo with prizes each round and a different community guest caller
+      each time. Last one of the year.
     when: Sun Dec 27, 12-2pm
     where: Cardinal Spirits
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
+    image: img/bingo-brunch.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: The ConstelLate Show holiday special ends Dec 27
-    body: Constellation Stage & Screen's late-night holiday variety show.
+    body: >-
+      Constellation Stage & Screen's late-night holiday variety show.
     when: Through Sun Dec 27
     where: Waldron Firebay
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-  - section: Local Events
-    title: Holiday of Lights drive-through display
-    body: Thousands of Christmas lights to drive through. Family friendly.
-    when: Through Jan 2
-    where: Monroe County Fairgrounds
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-    image: img/holiday-of-lights.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Annie at Constellation Stage & Screen
-    body: The Broadway musical runs through Jan 3, 2027.
+    body: >-
+      The Broadway musical runs through Jan 3, 2027.
     when: Through Jan 3, 2027
     where: Waldron Auditorium
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
     image: img/annie.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Comedian Brent Terhune plays New Year's Eve
-    body: A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown.
-    when: Thu Dec 31, 10:30pm
-    where: Comedy Attic
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-    image: img/comedy-attic.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: 90's Country Night with Jake Dodds on New Year's Eve
-    body: Ages 21 and older. Doors at 7pm, show at 8pm.
-    when: Thu Dec 31, 8pm
-    where: Bluebird
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
-  - section: Local Events
     title: Early New Year's countdown for kids at WonderLab
-    body: Science activities themed on things that shine and sparkle, ending with an early countdown.
+    body: >-
+      Science activities themed on things that shine and sparkle, ending with
+      an early countdown.
     when: Thu Dec 31
     where: WonderLab
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
+  - section: Local Events
+    title: 90's Country Night with Jake Dodds on New Year's Eve
+    body: >-
+      Ages 21 and older. Doors at 7pm, show at 8pm.
+    when: Thu Dec 31, 8pm
+    where: Bluebird
+    source: Visit Bloomington
+  - section: Local Events
+    title: Comedian Brent Terhune plays New Year's Eve
+    body: >-
+      A nationally touring comic and podcaster, with a 10:30pm show and a
+      champagne toast at the countdown.
+    when: Thu Dec 31, 10:30pm
+    where: Comedy Attic
+    source: Visit Bloomington
   - section: Local Events
     title: Samuel Levi Jones exhibit runs through Feb 14
-    body: Abstract assemblages made from found printed and bound materials, in An Archaeology of Knowledge.
+    body: >-
+      Abstract assemblages made from deconstructed encyclopedias, law books and
+      other printed and bound materials, in An Archaeology of Knowledge.
     when: Through Sun Feb 14, 2027
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/events/
     image: img/samuel-levi-jones.jpg
     image_credit: Visit Bloomington
   - section: Local News
-    title: IU Bloomington Chancellor Reingold to step down Jan. 4
-    body: IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes interim chancellor, with Provost John Ciorciari working alongside her. Reingold returns to the O'Neill School faculty.
-    source: The Bloomingtonian
-    url: https://bloomingtonian.com/
-  - section: Local News
-    title: Downtown parking is free through Friday, Dec. 25
-    body: Meters and city-owned garages downtown are free through Christmas Day. All other parking regulations stay in effect.
+    title: Downtown parking is free through today, Dec. 25
+    body: >-
+      Meters and city-owned garages downtown are free through Christmas Day.
+      All other parking regulations stay in effect.
     source: City of Bloomington
-    url: https://bloomington.in.gov/news
+    url: https://bloomington.in.gov/news/2026/12/07/6718
   - section: Local News
     title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
-    body: Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
+    body: >-
+      Remove ornaments, lights and tinsel first. The South Walnut Recycling
+      Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm.
+      Four rural sites also take trees.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/
+  - section: Local News
+    title: IU Bloomington Chancellor Reingold to step down Jan. 4
+    body: >-
+      IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes
+      interim chancellor, with Provost John Ciorciari working alongside her.
+      Reingold returns to the O'Neill School faculty.
+    source: The Bloomingtonian
   - section: Local News
     title: Court records link Ellettsville police-shooting victim to Stinesville entry suspect
-    body: Court documents say the man killed Saturday at an Ellettsville laundromat knew a man charged with residential entry at a Stinesville home that morning. The records say he allegedly pointed a gun at police.
+    body: >-
+      Court documents say the man killed Saturday at an Ellettsville laundromat
+      knew a man charged with residential entry at a Stinesville home that
+      morning. The records say he allegedly pointed a gun at police.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/22/man-killed-by-police-in-ellettsville-knew-suspect-in-stinesville-residential-entry-case-court-records-show-allegedly-pointed-gun-at-police/
   - section: Local News
     title: Nominations open for Bloomington's 2027 Women's Awards
-    body: The Commission on the Status of Women takes nominations through Jan. 29, 2027.
+    body: >-
+      The Commission on the Status of Women takes nominations through Jan. 29,
+      2027.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/18/6732
-  - section: US News
-    title: China weighs rare-earth curbs if Trump signs AI chip export bill
+  - section: World News
+    title: Russia-Ukraine Christmas truce is meant to run through Dec. 26
     body: >-
-      Congress passed the combined export-controls bill 331-0 in the House on Dec. 21, a day after unanimous Senate approval. It requires licenses for certain advanced chips, bars sales of the most powerful ones to specified Chinese entities, and adds chip-tracking rules. Reuters reports Beijing is considering rare-earth export limits, up to a full ban, and China's Commerce Ministry has promised countermeasures. As of the latest coverage, Trump had not signed it.
-    source: AI Weekly, OPB
-    url: https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/
-  - section: US News
-    title: Rubio order opens deportations of thousands of Somali refugees
-    body: The order covers Somali refugees who lack permanent residency, citing "serious adverse foreign policy consequences."
-    source: Just Security
-    url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
-  - section: US News
-    title: Judge orders Energy Department to restore part of $7 billion in canceled grants
-    body: The grants were canceled because the projects were in states that did not vote for Trump in 2024.
-    source: Just Security
-    url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
-  - section: US News
-    title: Senate blocks defense policy bill, extends surveillance program three months
-    body: Before leaving for recess, the Senate also confirmed more than 100 nominees and banned senators from sexual relationships with staff or interns.
-    source: Just Security
-    url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
-  - section: World News
-    title: Holiday ceasefire in Ukraine is due to start Dec. 24
-    body: Trump has said Russia agreed to a pause on Dec. 24-26, and Russia's Defense Ministry has announced holiday pauses, though earlier truces were repeatedly violated. Ukraine halted rail traffic to Crimea after another bridge strike, and Russia is ferrying train passengers by boat.
-    source: Just Security, Kyiv Independent
-    url: https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/
-  - section: World News
-    title: Serbia arrests former prime minister Vucevic on corruption suspicion
-    body: Milos Vucevic and eight others are suspected of abuse of office, money laundering and tax evasion tied to his time as Novi Sad mayor.
-    source: Just Security
-    url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
-  - section: World News
-    title: German states ask for a study on banning the AfD
-    body: The Bundesrat voted to explore a ban, with a joint study committee due to report by November 2027.
-    source: Just Security
-    url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
+      Russia's Defense Ministry confirmed pauses for Christmas, New Year and
+      Orthodox Christmas after a request from Trump, with the first window
+      starting late Dec. 24. Earlier truces were repeatedly violated, and a
+      heavy Russian strike came hours before this one began. Zelenskyy says
+      Ukraine will respond in kind to any violations. How well it is holding
+      today is not confirmed.
+    source: Kyiv Independent, Al Jazeera
   - section: AI News
     title: METR says Anthropic's internal monitors blocked only 15% of simulated rogue-agent launches
-    body: In 861 simulated attempts to start an unmonitored agent inside Anthropic, automated monitors blocked 15% and human reviewers flagged none. METR warned that frontier models may already be able to sabotage internal oversight without being caught.
+    body: >-
+      In 861 simulated attempts to start an unmonitored agent inside Anthropic,
+      automated monitors blocked 15% and human reviewers flagged none.
     source: AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-24
+    url: https://aiweekly.co/alerts/metr-anthropic-cant-reliably-stop-rogue-internal-ai-agents
+  - section: AI News
+    title: Microsoft finds an AI-agent attack campaign that cost about $30 to run
+    body: >-
+      Microsoft Security found exposed attacker servers running agent
+      frameworks. One run made over 17,000 model calls in under five days and
+      targeted 25 financial-institution hostnames.
+    source: AI Weekly
+    url: https://aiweekly.co/alerts/microsoft-30-agentic-campaign-hit-25-financial-hostnames
+  - section: AI News
+    title: Anthropic and David Jordan publish a Lean "golden library" of math
+    body: >-
+      It holds 421 pinnacle theorems, 1,819 supporting theorems, 58 conjectures
+      and 24,957 definitions across about 77 million lines of code.
+    source: AI Weekly
+    url: https://aiweekly.co/alerts/anthropic-david-jordan-ship-421-pinnacle-lean-golden-library
+  - section: AI News
+    title: Meta and CMU release Memor, a 6B spatial model
+    body: >-
+      Memor encodes up to 1,024 views as one scene memory. Small decoders on a
+      frozen backbone handle 3D reconstruction, 4D tracking and robot
+      navigation.
+    source: AI Weekly
+    url: https://aiweekly.co/alerts/meta-and-cmu-open-memor-a-6b-spatial-intelligence-model
+  - section: AI News
+    title: Xerox shares more than double on bets that AI attacks revive paper backups
+    body: >-
+      Xerox rose over 110% in five sessions, to $1.16 on Dec. 23. Kodak is up
+      about 20% after announcing on Dec. 8 that it will revive microfilm
+      manufacturing.
+    source: AI Weekly
+    url: https://aiweekly.co/alerts/xerox-stock-rallies-136-in-five-days-as-executives-buy-paper-backups-against-ai
   - section: AI News
     title: Altman calls for a federal AI agency with capability caps
-    body: In a post on X, Sam Altman proposed a federal body to set capability limits on the largest labs, covering systems reasonably capable of causing catastrophic harm. He also suggested it could eventually limit AI intelligence relative to people.
+    body: >-
+      In a post on X, Sam Altman proposed a federal body to set capability
+      limits on the largest labs, applying only to systems reasonably capable
+      of causing catastrophic harm.
     source: AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-24
-  - section: AI News
-    title: Cloudflare reports a 3,000% jump in incident-response calls since Dec. 1
-    body: Cloudflare attributes the surge to attackers wiring autonomous AI agents into their playbooks, letting one operator run many campaigns. Separately, Microsoft tracked an agentic campaign that made over 17,000 model calls in under five days for roughly $30 of inference, targeting 25 financial-institution hostnames.
-    source: AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-24
-  - section: AI News
-    title: Z.ai releases GLM-5.4 weights
-    body: The 754B-parameter model is on Hugging Face and is the lab's first flagship built on a Loop Transformer, which reuses blocks to add depth. Z.ai claims performance comparable to 2-3T-parameter dense models.
-    source: AI Weekly
-    url: https://aiweekly.co/ai-news-today/edition/2026-12-24
-  - section: AI News
-    title: OpenAI puts GPT-6.3 Astra into ChatGPT for Financial Services
-    body: OpenAI says Astra scored 50.9% on 56 internal investment banking tasks, versus 46.8% for Anthropic's Claude Fable 5.2, at about 70% lower cost.
-    source: AI Weekly
-    url: https://aiweekly.co/alerts/openai-puts-gpt-63-astra-inside-chatgpt-for-financial-services
-  - section: AI News
-    title: Figure AI opens "The Loop" with 400 humanoid robots
-    body: The facility houses 400 F.03 humanoids running autonomous dishwasher-loading reinforcement learning. Policies are updated fleet-wide over the air in roughly five-minute cycles.
-    source: AI Weekly
-    url: https://aiweekly.co/alerts/figure-ai-opens-the-loop-facility-with-400-f03-humanoids-running-autonomous
+    url: https://aiweekly.co/alerts/altman-proposes-federal-agency-to-cap-advanced-ai-systems
   - section: On This Day
-    title: '1968: Apollo 8 becomes the first crewed spacecraft to orbit the Moon'
-    body: The mission reached lunar orbit on Christmas Eve.
+    title: "1990: Tim Berners-Lee introduces WorldWideWeb, the first web browser"
+    body: >-
+      It also worked as the first WYSIWYG HTML editor.
     source: Wikipedia
-    url: https://en.wikipedia.org/wiki/December_24
   - section: On This Day
-    title: '1955: NORAD Tracks Santa begins'
-    body: By legend, it started when children called a defense command center about Santa's whereabouts because of a misprinted phone number.
+    title: "1991: Gorbachev resigns as Soviet president"
+    body: >-
+      He announced it in a televised speech.
     source: Wikipedia
-    url: https://en.wikipedia.org/wiki/December_24
   - section: On This Day
-    title: '1925: Winnie-the-Pooh first appears by name'
-    body: The bear appeared in a children's story commissioned by London's Evening News.
+    title: "2007: A tiger escapes at the San Francisco Zoo"
+    body: >-
+      The tiger attacked three people before it was shot dead.
     source: Wikipedia
-    url: https://en.wikipedia.org/wiki/December_24
