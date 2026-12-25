@@ -1,14 +1,5 @@
-generated: "2026-12-25T06:31:32-05:00"
+generated: "2026-12-25T18:31:37-05:00"
 stories:
-  - section: Local Events
-    title: Holiday of Lights drive-through display through Jan 2
-    body: >-
-      Thousands of Christmas lights to drive through.
-    when: Through Sat Jan 2, 2027
-    where: Monroe County Fairgrounds
-    source: Visit Bloomington
-    image: img/holiday-of-lights.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Winter Farmers' Market runs Saturday, Dec 26
     body: >-
@@ -25,6 +16,13 @@ stories:
       all. Dec 26 is the last session on the current schedule.
     when: Sat Dec 26, morning
     where: Morgenstern Books
+    source: Visit Bloomington
+  - section: Local Events
+    title: Saturday night karaoke at the Cabin
+    body: >-
+      Weekly karaoke with the full menu and drinks available.
+    when: Sat Dec 26, 8pm-midnight
+    where: Cabin Restaurant & Lounge, State Road 446
     source: Visit Bloomington
   - section: Local Events
     title: Bingo Brunch returns to Cardinal Spirits Dec 27
@@ -51,6 +49,15 @@ stories:
     where: Waldron Auditorium
     source: Visit Bloomington
     image: img/annie.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Holiday of Lights drive-through display through Jan 2
+    body: >-
+      Thousands of Christmas lights to drive through.
+    when: Through Sat Jan 2, 2027
+    where: Monroe County Fairgrounds
+    source: Visit Bloomington
+    image: img/holiday-of-lights.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Early New Year's countdown for kids at WonderLab
@@ -85,13 +92,6 @@ stories:
     image: img/samuel-levi-jones.jpg
     image_credit: Visit Bloomington
   - section: Local News
-    title: Downtown parking is free through today, Dec. 25
-    body: >-
-      Meters and city-owned garages downtown are free through Christmas Day.
-      All other parking regulations stay in effect.
-    source: City of Bloomington
-    url: https://bloomington.in.gov/news/2026/12/07/6718
-  - section: Local News
     title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
     body: >-
       Remove ornaments, lights and tinsel first. The South Walnut Recycling
@@ -121,15 +121,15 @@ stories:
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/18/6732
   - section: World News
-    title: Russia-Ukraine Christmas truce is meant to run through Dec. 26
+    title: Russia-Ukraine Christmas truce window closes early Dec. 26
     body: >-
-      Russia's Defense Ministry confirmed pauses for Christmas, New Year and
-      Orthodox Christmas after a request from Trump, with the first window
-      starting late Dec. 24. Earlier truces were repeatedly violated, and a
-      heavy Russian strike came hours before this one began. Zelenskyy says
-      Ukraine will respond in kind to any violations. How well it is holding
-      today is not confirmed.
-    source: Kyiv Independent, Al Jazeera
+      Russia's Defense Ministry set the first of three holiday pauses from
+      00:01 Moscow time Dec. 24 to 00:01 Dec. 26, after a request from Trump.
+      Two more follow, Dec. 31 to Jan. 2 and Jan. 6 to 8. Earlier truces were
+      repeatedly violated, and Moscow has warned it will respond on a large
+      scale to any Ukrainian violation. No source confirmed today whether
+      fighting actually stopped.
+    source: Kyiv Independent, Anadolu
   - section: AI News
     title: METR says Anthropic's internal monitors blocked only 15% of simulated rogue-agent launches
     body: >-
@@ -160,14 +160,6 @@ stories:
       navigation.
     source: AI Weekly
     url: https://aiweekly.co/alerts/meta-and-cmu-open-memor-a-6b-spatial-intelligence-model
-  - section: AI News
-    title: Xerox shares more than double on bets that AI attacks revive paper backups
-    body: >-
-      Xerox rose over 110% in five sessions, to $1.16 on Dec. 23. Kodak is up
-      about 20% after announcing on Dec. 8 that it will revive microfilm
-      manufacturing.
-    source: AI Weekly
-    url: https://aiweekly.co/alerts/xerox-stock-rallies-136-in-five-days-as-executives-buy-paper-backups-against-ai
   - section: AI News
     title: Altman calls for a federal AI agency with capability caps
     body: >-
