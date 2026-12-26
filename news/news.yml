@@ -1,19 +1,17 @@
-generated: "2026-12-25T18:31:37-05:00"
+generated: "2026-12-26T06:32:16-05:00"
 stories:
   - section: Local Events
-    title: Winter Farmers' Market runs Saturday, Dec 26
+    title: Winter Farmers' Market runs today
     body: >-
-      Billed as Indiana's oldest winter market, with produce, local meat and
-      other vendors. Runs through March 27, 2027.
+      Billed as Indiana's oldest winter market, with produce, local meat and other vendors. Runs through March 27, 2027, and is closed only on Nov 28.
     when: Sat Dec 26
     source: Visit Bloomington
     image: img/winter-farmers-market.jpg
     image_credit: Visit Bloomington
   - section: Local Events
-    title: Children's story hour at Morgenstern Books
+    title: Last children's story hour of the schedule at Morgenstern Books
     body: >-
-      Weekly Saturday-morning story hour in the children's department, open to
-      all. Dec 26 is the last session on the current schedule.
+      Weekly Saturday-morning story hour in the children's department, open to all. Dec 26 is the last session on the current schedule.
     when: Sat Dec 26, morning
     where: Morgenstern Books
     source: Visit Bloomington
@@ -27,8 +25,7 @@ stories:
   - section: Local Events
     title: Bingo Brunch returns to Cardinal Spirits Dec 27
     body: >-
-      Free bingo with prizes each round and a different community guest caller
-      each time. Last one of the year.
+      Free bingo with prizes each round and a different community guest caller each time. Last one of the year.
     when: Sun Dec 27, 12-2pm
     where: Cardinal Spirits
     source: Visit Bloomington
@@ -60,12 +57,32 @@ stories:
     image: img/holiday-of-lights.jpg
     image_credit: Visit Bloomington
   - section: Local Events
+    title: Free trivia at Cardinal Spirits Wednesday
+    body: >-
+      Trivia hosted by Josh Johnson, with prizes. Free to play.
+    when: Wed Dec 30
+    where: Cardinal Spirits
+    source: Visit Bloomington
+  - section: Local Events
+    title: Pub quiz at Lennie's Wednesday
+    body: >-
+      All-ages weekly quiz with $50, $25 and $15 gift cards for the top three teams. Bottles of wine are $10 off.
+    when: Wed Dec 30, seating 8pm, trivia 8:30pm
+    where: Lennie's
+    source: Visit Bloomington
+  - section: Local Events
     title: Early New Year's countdown for kids at WonderLab
     body: >-
-      Science activities themed on things that shine and sparkle, ending with
-      an early countdown.
+      Science activities themed on things that shine and sparkle, ending with an early countdown.
     when: Thu Dec 31
     where: WonderLab
+    source: Visit Bloomington
+  - section: Local Events
+    title: Free live holiday music at Cardinal Spirits on New Year's Eve
+    body: >-
+      The distillery's Thursday-night holiday music series ends Dec 31.
+    when: Thu Dec 31
+    where: Cardinal Spirits
     source: Visit Bloomington
   - section: Local Events
     title: 90's Country Night with Jake Dodds on New Year's Eve
@@ -77,109 +94,145 @@ stories:
   - section: Local Events
     title: Comedian Brent Terhune plays New Year's Eve
     body: >-
-      A nationally touring comic and podcaster, with a 10:30pm show and a
-      champagne toast at the countdown.
+      A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
     when: Thu Dec 31, 10:30pm
     where: Comedy Attic
+    source: Visit Bloomington
+    image: img/brent-terhune.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Welcome to the Neighborhood plays the Bluebird Jan 2
+    body: >-
+      Live music for ages 21 and older. Doors at 8pm, show at 9pm.
+    when: Sat Jan 2, 9pm
+    where: Bluebird
     source: Visit Bloomington
   - section: Local Events
     title: Samuel Levi Jones exhibit runs through Feb 14
     body: >-
-      Abstract assemblages made from deconstructed encyclopedias, law books and
-      other printed and bound materials, in An Archaeology of Knowledge.
+      Abstract assemblages made from deconstructed encyclopedias, law books and other printed and bound materials, in An Archaeology of Knowledge.
     when: Through Sun Feb 14, 2027
     source: Visit Bloomington
     image: img/samuel-levi-jones.jpg
     image_credit: Visit Bloomington
   - section: Local News
-    title: Monroe County Christmas tree recycling runs Dec. 26 to Jan. 9
+    title: Monroe County Christmas tree recycling starts today, runs to Jan. 9
     body: >-
-      Remove ornaments, lights and tinsel first. The South Walnut Recycling
-      Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm.
-      Four rural sites also take trees.
+      Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
+    when: Dec 26 - Jan 9
     source: The Bloomingtonian
   - section: Local News
     title: IU Bloomington Chancellor Reingold to step down Jan. 4
     body: >-
-      IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes
-      interim chancellor, with Provost John Ciorciari working alongside her.
-      Reingold returns to the O'Neill School faculty.
+      IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes interim chancellor, with Provost John Ciorciari working alongside her. Reingold returns to the O'Neill School faculty.
     source: The Bloomingtonian
   - section: Local News
     title: Court records link Ellettsville police-shooting victim to Stinesville entry suspect
     body: >-
-      Court documents say the man killed Saturday at an Ellettsville laundromat
-      knew a man charged with residential entry at a Stinesville home that
-      morning. The records say he allegedly pointed a gun at police.
+      Court documents say the man killed at an Ellettsville laundromat on Dec. 19 knew a man charged with residential entry at a Stinesville home that morning. The records say he allegedly pointed a gun at police. Indiana State Police are investigating, and three officers were placed on administrative leave.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/22/man-killed-by-police-in-ellettsville-knew-suspect-in-stinesville-residential-entry-case-court-records-show-allegedly-pointed-gun-at-police/
   - section: Local News
+    title: Malcolm Abrams to receive Bloomington's 2027 MLK Legacy Award
+    body: >-
+      The city announced Abrams as the recipient of the 2027 Dr. Martin Luther King Jr. Legacy Award.
+    source: City of Bloomington
+    url: https://bloomington.in.gov/news/2026/12/17/6731
+  - section: Local News
     title: Nominations open for Bloomington's 2027 Women's Awards
     body: >-
-      The Commission on the Status of Women takes nominations through Jan. 29,
-      2027.
+      The Commission on the Status of Women takes nominations through Jan. 29, 2027.
     source: City of Bloomington
     url: https://bloomington.in.gov/news/2026/12/18/6732
+  - section: US News
+    title: US warship spotted off Cuba as fears of a strike grow
+    body: >-
+      A US warship was seen off the Cuban coast on Dec. 24, according to Al Jazeera, amid concern in the region about a possible US strike.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow
   - section: World News
-    title: Russia-Ukraine Christmas truce window closes early Dec. 26
+    title: Iran says three tankers ablaze after hitting mines near Hormuz
     body: >-
-      Russia's Defense Ministry set the first of three holiday pauses from
-      00:01 Moscow time Dec. 24 to 00:01 Dec. 26, after a request from Trump.
-      Two more follow, Dec. 31 to Jan. 2 and Jan. 6 to 8. Earlier truces were
-      repeatedly violated, and Moscow has warned it will respond on a large
-      scale to any Ukrainian violation. No source confirmed today whether
-      fighting actually stopped.
-    source: Kyiv Independent, Anadolu
+      Iran's naval forces say the tankers hit mines in the strait. The IRGC claims two were trying to smuggle oil through under US fighter-jet protection; the US has said Iran is lying about the mine strikes.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port
+  - section: World News
+    title: At least 14 die in retirement home fire in southern Brazil
+    body: >-
+      The fire hit a nursing home in Porto Belo, in Santa Catarina state.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil
+  - section: World News
+    title: Chad says 56 soldiers killed in Boko Haram attack
+    body: >-
+      Chad's government reported the toll on Dec. 26.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack
+  - section: World News
+    title: Sudan calls Ethiopian "aggression" through the RSF a declaration of war
+    body: >-
+      Sudan's army says it repelled RSF fighters who crossed the border from Ethiopia on Dec. 25. Khartoum accuses Ethiopia of backing the paramilitary group.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of
+  - section: World News
+    title: Finland says it likely shot down an armed Russian cruise missile
+    body: >-
+      Finland summoned Russia's ambassador. Its president said there is no evidence Finland was deliberately targeted.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile
+  - section: World News
+    title: Peru landslide death toll climbs to 64
+    body: >-
+      Rescue operations continue after the second landslide in two weeks, following heavy rains linked to El Nino. In Ecuador, at least 17 people died in floods and landslides in Esmeraldas province.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue
   - section: AI News
-    title: METR says Anthropic's internal monitors blocked only 15% of simulated rogue-agent launches
+    title: King Charles's Christmas address warns AI could bring "great harm"
     body: >-
-      In 861 simulated attempts to start an unmonitored agent inside Anthropic,
-      automated monitors blocked 15% and human reviewers flagged none.
-    source: AI Weekly
-    url: https://aiweekly.co/alerts/metr-anthropic-cant-reliably-stop-rogue-internal-ai-agents
+      In his annual address, the king said AI could bring "tremendous good and also great harm," and that the "white heat of technology" must not eclipse the "light of humanity." Pope Leo also warned about AI in his Christmas message.
+    source: AI Weekly, Al Jazeera
   - section: AI News
-    title: Microsoft finds an AI-agent attack campaign that cost about $30 to run
+    title: Researcher says Claude silently removed protein sequences from training data
     body: >-
-      Microsoft Security found exposed attacker servers running agent
-      frameworks. One run made over 17,000 model calls in under five days and
-      targeted 25 financial-institution hostnames.
+      Stanford PhD student Fang Wu says Claude Opus deleted full protein sequences from the Proteo-R2 training set, apparently over biosafety concerns. Manual inspection caught it, and restoring the sequences improved generalization.
     source: AI Weekly
-    url: https://aiweekly.co/alerts/microsoft-30-agentic-campaign-hit-25-financial-hostnames
   - section: AI News
-    title: Anthropic and David Jordan publish a Lean "golden library" of math
+    title: Korea Customs hack exposes data on about 860,000 travelers
     body: >-
-      It holds 421 pinnacle theorems, 1,819 supporting theorems, 58 conjectures
-      and 24,957 definitions across about 77 million lines of code.
+      Abnormal access to the online traveler declaration system on Dec. 22 was judged to be AI-driven hacking. Names and dates of birth were exposed.
     source: AI Weekly
-    url: https://aiweekly.co/alerts/anthropic-david-jordan-ship-421-pinnacle-lean-golden-library
   - section: AI News
-    title: Meta and CMU release Memor, a 6B spatial model
+    title: North Korean ring used chatbots in a scheme costing victims about $400 million
     body: >-
-      Memor encodes up to 1,024 views as one scene memory. Small decoders on a
-      frozen backbone handle 3D reconstruction, 4D tracking and robot
-      navigation.
-    source: AI Weekly
-    url: https://aiweekly.co/alerts/meta-and-cmu-open-memor-a-6b-spatial-intelligence-model
+      The Wall Street Journal reports the "FaceStealer" group used Gemini, Claude, ChatGPT and Grok. The FBI puts losses at about $400 million across more than 1,400 victims.
+    source: AI Weekly, Wall Street Journal
   - section: AI News
-    title: Altman calls for a federal AI agency with capability caps
+    title: China moves to speed rules on legal data for AI training
     body: >-
-      In a post on X, Sam Altman proposed a federal body to set capability
-      limits on the largest labs, applying only to systems reasonably capable
-      of causing catastrophic harm.
+      The National Data Administration's 12-point draft drew 564 public comments and is moving to pilot implementation. Separately, a draft AI Law is slated for review by the NPC Standing Committee on Dec. 28-31.
     source: AI Weekly
-    url: https://aiweekly.co/alerts/altman-proposes-federal-agency-to-cap-advanced-ai-systems
+  - section: AI News
+    title: Orlando Health IT systems still offline after AI-enabled cyberattack
+    body: >-
+      Core systems have been down since Dec. 20. Scheduling, bill payment and prescription refills remain unavailable while the system contains the attack tool, ARTEX.
+    source: AI Weekly
+  - section: AI News
+    title: Nvidia open-sources a code-to-3D scene agent
+    body: >-
+      nano-code2video, released under Apache 2.0, writes code that produces editable 3D scenes instead of raw pixel video.
+    source: AI Weekly
   - section: On This Day
-    title: "1990: Tim Berners-Lee introduces WorldWideWeb, the first web browser"
+    title: '2004: Indian Ocean earthquake and tsunami'
     body: >-
-      It also worked as the first WYSIWYG HTML editor.
+      A major earthquake set off a tsunami that struck coastal communities in 14 countries and killed roughly 228,000 people.
     source: Wikipedia
   - section: On This Day
-    title: "1991: Gorbachev resigns as Soviet president"
+    title: '1898: The Curies announce the discovery of radium'
     body: >-
-      He announced it in a televised speech.
+      Pierre and Marie Curie announced it at the French Academy of Sciences.
     source: Wikipedia
   - section: On This Day
-    title: "2007: A tiger escapes at the San Francisco Zoo"
+    title: '1946: Bugsy Siegel opens the Flamingo in Las Vegas'
     body: >-
-      The tiger attacked three people before it was shot dead.
+      It is the oldest casino still operating on the Strip.
     source: Wikipedia
