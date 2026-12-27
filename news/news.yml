@@ -1,29 +1,72 @@
-generated: "2026-12-27T06:32:02-05:00"
+generated: "2026-12-27T18:31:28-05:00"
 stories:
   - section: Local Events
-    title: Bingo Brunch at Cardinal Spirits, last of the year
+    title: Early New Year's countdown for kids at WonderLab
     body: >-
-      Free bingo with prizes each round and a different community guest caller.
-    when: Sun Dec 27, 12-2pm
+      Science activities themed on things that shine and sparkle, ending with an early countdown.
+    when: Thu Dec 31
+    where: WonderLab
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/wonderlab-new-years-eve/59830/
+    image: img/wonderlab-nye.jpg
+    image_credit: Visit Bloomington
+  - section: Local Events
+    title: Free trivia at Cardinal Spirits Wednesday
+    body: >-
+      Trivia hosted by Josh Johnson, with prizes. Free to play.
+    when: Wed Dec 30
     where: Cardinal Spirits
     source: Visit Bloomington
-    image: img/bingo-brunch.jpg
-    image_credit: Cardinal Spirits
+    url: https://www.visitbloomington.com/event/wednesday-triva/57838/
   - section: Local Events
-    title: The ConstelLate Show holiday special ends today
+    title: Pub quiz at Lennie's Wednesday
     body: >-
-      Constellation Stage & Screen's late-night holiday variety show has its final day.
-    when: Sun Dec 27
-    where: Waldron Firebay
+      All-ages weekly quiz with gift cards for the top three teams. Bottles of wine are $10 off.
+    when: Wed Dec 30, seating 8pm, trivia 8:30pm
+    where: Lennie's
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/bloomington-pub-quiz/59437/
+  - section: Local Events
+    title: 90's Country Night with Jake Dodds on New Year's Eve
+    body: >-
+      Ages 21 and older. Doors at 7pm, show at 8pm.
+    when: Thu Dec 31, 8pm
+    where: Bluebird
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/90s-country-night-w-jake-dodds/60323/
+  - section: Local Events
+    title: Comedian Brent Terhune plays New Year's Eve
+    body: >-
+      A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
+    when: Thu Dec 31, 10:30pm
+    where: Comedy Attic
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/new-years-eve-starring-brent-terhune!/60353/
+  - section: Local Events
+    title: Free live holiday music at Cardinal Spirits on New Year's Eve
+    body: >-
+      The distillery's Thursday-night holiday music series ends Dec 31.
+    when: Thu Dec 31
+    where: Cardinal Spirits
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/free-live-holiday-music-at-cardinal-spirits/60324/
+  - section: Local Events
+    title: Welcome to the Neighborhood plays the Bluebird Jan 2
+    body: >-
+      Live music for ages 21 and older. Doors at 8pm, show at 9pm.
+    when: Sat Jan 2, 9pm
+    where: Bluebird
+    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/welcome-to-the-neighborhood/60380/
   - section: Local Events
     title: Holiday of Lights drive-through display through Jan 2
     body: >-
-      Thousands of twinkling holiday lights to drive through.
+      Thousands of twinkling holiday lights to drive through. Family friendly.
     when: Through Sat Jan 2, 2027
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-    image: img/holiday-lights.jpg
+    url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
+    image: img/holiday-of-lights.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Annie runs through Jan 3
@@ -32,78 +75,37 @@ stories:
     when: Through Sun Jan 3, 2027
     where: Waldron Auditorium
     source: Visit Bloomington
-    image: img/annie.jpg
-    image_credit: Constellation Stage & Screen
+    url: https://www.visitbloomington.com/event/annie/58936/
   - section: Local Events
-    title: Pub quiz at Lennie's Wednesday
+    title: Author A.K. McCarthy talks about All the Meaner Things Jan 5
     body: >-
-      All-ages weekly quiz with gift cards for the top three teams. Bottles of wine are $10 off.
-    when: Wed Dec 30, seating 8pm, trivia 8:30pm
-    where: Lennie's
+      A conversation with author A.K. McCarthy and Matthew Woods about McCarthy's book.
+    when: Tue Jan 5
     source: Visit Bloomington
-  - section: Local Events
-    title: Free trivia at Cardinal Spirits Wednesday
-    body: >-
-      Trivia hosted by Josh Johnson, with prizes. Free to play.
-    when: Wed Dec 30
-    where: Cardinal Spirits
-    source: Visit Bloomington
-  - section: Local Events
-    title: Comedian Brent Terhune plays New Year's Eve
-    body: >-
-      A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
-    when: Thu Dec 31, 10:30pm
-    where: Comedy Attic
-    source: Visit Bloomington
-  - section: Local Events
-    title: 90's Country Night with Jake Dodds on New Year's Eve
-    body: >-
-      Ages 21 and older. Doors at 7pm, show at 8pm.
-    when: Thu Dec 31, 8pm
-    where: Bluebird
-    source: Visit Bloomington
-  - section: Local Events
-    title: Early New Year's countdown for kids at WonderLab
-    body: >-
-      Science activities themed on things that shine and sparkle, ending with an early countdown.
-    when: Thu Dec 31
-    where: WonderLab
-    source: Visit Bloomington
-  - section: Local Events
-    title: Free live holiday music at Cardinal Spirits on New Year's Eve
-    body: >-
-      The distillery's Thursday-night holiday music series ends Dec 31.
-    when: Thu Dec 31
-    where: Cardinal Spirits
-    source: Visit Bloomington
-  - section: Local Events
-    title: Welcome to the Neighborhood plays the Bluebird Jan 2
-    body: >-
-      Live music for ages 21 and older. Doors at 8pm, show at 9pm.
-    when: Sat Jan 2, 9pm
-    where: Bluebird
-    source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/author-event-with-a-k-mccarthy/60385/
   - section: Local Events
     title: Samuel Levi Jones exhibit runs through Feb 14
     body: >-
       Abstract assemblages made from deconstructed encyclopedias, law books and other printed and bound materials, in An Archaeology of Knowledge.
     when: Through Sun Feb 14, 2027
     source: Visit Bloomington
+    url: https://www.visitbloomington.com/event/samuel-levi-jones%3a-an-archaeology-of-knowledge/60099/
   - section: Local News
-    title: Monroe County Christmas tree recycling runs to Jan. 9
+    title: State police name the three officers in the Ellettsville laundromat shooting
     body: >-
-      Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
-    when: Through Jan 9
+      Indiana State Police identified the three officers who fatally shot a Bloomington man at an Ellettsville laundromat on Dec. 19. Court records say the man knew a suspect in a residential entry case in Stinesville that morning and allegedly pointed a gun at police.
     source: The Bloomingtonian
+    url: https://bloomingtonian.com/2026/12/26/indiana-state-police-identifies-three-officers-who-fatally-shot-bloomington-man-in-ellettsville/
   - section: Local News
     title: IU Bloomington Chancellor Reingold to step down Jan. 4
     body: >-
       IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes interim chancellor, with Provost John Ciorciari working alongside her. Reingold returns to the O'Neill School faculty.
     source: The Bloomingtonian
   - section: Local News
-    title: State police name the three officers in the Ellettsville laundromat shooting
+    title: Monroe County Christmas tree recycling runs to Jan. 9
     body: >-
-      Indiana State Police identified the three officers who fatally shot a Bloomington man at an Ellettsville laundromat on Dec. 19. Court records say the man knew a suspect in a residential entry case in Stinesville that morning.
+      Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
+    when: Through Jan 9
     source: The Bloomingtonian
   - section: Local News
     title: Malcolm Abrams to receive Bloomington's 2027 MLK Legacy Award
@@ -116,92 +118,91 @@ stories:
       The Commission on the Status of Women takes nominations through Jan. 29, 2027.
     source: City of Bloomington
   - section: US News
-    title: Trump to decide on Cuba military action within weeks as US forces gather
+    title: Trump threatens to ban remittances to Somalia
     body: >-
-      Trump says he will decide within "the next couple of weeks" whether military action is necessary, and US media report that the White House and Pentagon are drawing up plans. The US has begun exercises near Guantanamo Bay, a US vessel was spotted less than 20 km off Cuba, and about 20 aerial refuelling aircraft reportedly moved to Florida.
-
-      Cuban President Miguel Diaz-Canel says the country is prepared and there will be "no surrender." US lawmakers are urging diplomacy.
+      In a Truth Social post, Trump said he would direct his administration to ban remittances from the US to Somalia to stop "scammers," offering no evidence. It follows a Dec. 18 directive to revoke refugee status for more than 4,400 Somalis without permanent residency; a federal judge in Massachusetts has temporarily blocked those expulsions through Jan. 8. An estimated 40 to 60 percent of Somali households rely on money from relatives abroad.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment
-    image: img/cuba-fuel.jpg
-    image_credit: Reuters / Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers
   - section: US News
-    title: Dominican Republic seizes Cuba-bound diesel with US help
+    title: Caribbean bloc offers to mediate between Cuba and the US
     body: >-
-      Authorities took 10 containers holding about 265,740 litres of diesel from the Comoros-flagged MV Grace at the port of Haina. Cuba faces severe fuel shortages and long blackouts; the US has blocked nearly all oil imports to the island since January.
+      CARICOM leaders warned that an attack could harm Cubans and Caribbean nationals on the island, though Guyana reserved its position and Trinidad and Tobago distanced itself. Trump has said he will decide within "the next couple of weeks" whether to take military action. Cuba's president says the country will defend its sovereignty but remains open to dialogue.
     source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions
+    image: img/caricom-cuba.jpg
+    image_credit: Al Jazeera
+  - section: US News
+    title: Trump lets AI chip export bill become law without his signature
+    body: >-
+      Trump said he will not sign the Export Controls Modernization Act, calling it "not necessary," so it takes effect Jan. 2. The bill requires notice to Congress on China chip approvals and bans exports of Nvidia's advanced Blackwell chips to China.
+    source: NBC News
+    url: https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142
   - section: World News
-    title: Israeli strike kills Hezbollah's military chief of staff
+    title: Student-backed Saicic projected to win Serbia's presidency
     body: >-
-      Israel says it killed Mohammad Ali Sharaf at a hideout in the Mount Lebanon area, and Hezbollah has confirmed his death. He took over about a year ago after Israel killed his predecessor. It is the first strike on a senior Hezbollah figure since Gadi Eisenkot became Israeli prime minister on Dec. 10.
-
-      Separately, Beirut airport suspended flights as Hezbollah's sit-in protests escalated.
+      Pollster Crta projects chemistry professor Radomir Saicic took 83.7 percent, well above the 50 percent needed to avoid a run-off. The ruling Serbian Progressive Party boycotted the vote. Campaigning had paused after the Dec. 12 munitions factory explosions near Belgrade that killed at least 20 people.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut
-    image: img/hezbollah-strike.jpg
+    url: https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election
+    image: img/serbia-election.jpg
     image_credit: Reuters / Al Jazeera
   - section: World News
-    title: Serbia votes for president three weeks after deadly factory blasts
+    title: Israel strikes Lebanon's Bekaa after killing Hezbollah's top commander
     body: >-
-      Three candidates are running in the snap election, the smallest field in nearly 25 years. Radomir Saicic, a chemistry professor backed by the Student List movement, is seen as the frontrunner. Vucic's party fielded no candidate. A runoff follows within 15 days if nobody tops 50 percent.
-
-      The Dec. 12 explosions at the Prva Iskra explosives factory killed at least 20 people and injured nearly 1,800. The cause has not been determined.
+      Trump says he approved Israel's killing of Hezbollah military chief of staff Mohammad Ali Sharaf, and Israel followed with strikes in the Bekaa Valley. Iraq is on high alert.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts
-    image: img/serbia-vote.jpg
-    image_credit: Reuters / Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander
+  - section: World News
+    title: Crowd crush kills at least 21 before a concert in Cameroon
+    body: >-
+      The crush happened before a rapper Tiakola concert, days after deadly Christmas crushes in Nigeria.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon
+  - section: World News
+    title: Russian attacks kill at least 13 across Ukraine
+    body: >-
+      Zelenskyy has warned of a possible new large-scale Russian strike before year's end.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine
   - section: World News
     title: Thousands flee Sudan's Gallabat as army and RSF fight near Ethiopian border
     body: >-
-      The fighting follows Sudan's accusation that Ethiopia is backing the RSF, which Ethiopia denies.
+      Sudan has declared Ethiopia an aggressor state, accusing it of backing the RSF. Ethiopia denies it.
     source: Al Jazeera
-  - section: World News
-    title: Iran says tankers hit mines near Hormuz as ships come under attack
-    body: >-
-      A tanker was also attacked off Saudi Arabia. Iran says vessels hit naval mines in the strait.
-    source: Al Jazeera
-  - section: World News
-    title: Ukraine accuses Russia of using North Korean missiles on Kyiv power plant
-    body: >-
-      Zelenskyy warned of a possible new large-scale Russian strike before year's end.
-    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border
   - section: AI News
-    title: Singapore names AI hacking tools behind recent breaches
+    title: OpenAI claims a full proof of the Birch and Swinnerton-Dyer formula
     body: >-
-      Police and the Cyber Security Agency named ARTEX, CyberStrikeAI and Cairn as the tools used in recent attacks, including one on NHG Health that affected 1.1 million people. Officials say the actors are overseas.
+      OpenAI merged eight manuscripts (2,478 pages) plus Lean code into its openai/math repository, claiming a proof of the full formula for abelian varieties over every number field. It extends a Dec. 19 claim covering only elliptic curves over Q. Outside mathematicians have not yet checked the Lean exports.
     source: AI Weekly
   - section: AI News
-    title: "Caixin reports AI-driven intrusions at more than 50 Chinese payment firms"
+    title: Google adds cryptanalysis safeguards to Gemini
     body: >-
-      The attackers altered ERP code, targeting Kingdee and Yonyou software. One firm lost several million yuan. Separately, the Paribu exchange lost $13.58 million on Dec. 22 and suspects AI-based tooling.
-    source: AI Weekly, Caixin
+      DeepMind says its latest Gemini models now block uses that break widely deployed cryptographic schemes. Educational cryptography study and defensive security reviews remain permitted.
+    source: AI Weekly
+  - section: AI News
+    title: Samsung to show two humanoid robots at a CES preview Jan. 4
+    body: >-
+      The models are called Human Reference and Humanoid Extreme. Samsung plans pilots on production and logistics lines in the second half of 2027.
+    source: AI Weekly, Korea Herald
   - section: AI News
     title: SK hynix starts mass production of HBM4E memory
     body: >-
       The 8-layer, 32GB chips are reportedly the first HBM4E in mass production, with over 20% better power efficiency than HBM4. Samsung plans mass production in the first half of 2027.
     source: AI Weekly
   - section: AI News
-    title: YouGov poll finds most people in six Western countries doubt AI firms will act responsibly
+    title: Credit default swaps on AI-heavy borrowers hit record highs
     body: >-
-      Between 62% and 80% of respondents had little or no confidence that AI companies will build the technology responsibly.
-    source: AI Weekly, YouGov
-  - section: AI News
-    title: Claude can now store website passwords and sign in for you
-    body: >-
-      The Saved Logins beta lets Claude run scheduled tasks while users are away. It is available to US Pro, Max and Ultra subscribers on web, iPhone and Mac.
-    source: AI Weekly
+      Prices on bonds from Oracle, Meta, Nvidia and others reached records in December. Morgan Stanley says trading in this insurance grew more than sixfold in 2026.
+    source: AI Weekly, Financial Times
   - section: On This Day
     title: '1831: HMS Beagle sets out with Charles Darwin'
-    body: >-
-      The ship left Plymouth on a South American voyage that later made Darwin known as a naturalist.
+    body: The ship left Plymouth on a South American voyage that later made Darwin known as a naturalist.
     source: Wikipedia
   - section: On This Day
     title: '1932: Radio City Music Hall opens in New York'
-    body: >-
-      It had the largest auditorium of its time.
+    body: It had the largest auditorium of its time.
     source: Wikipedia
   - section: On This Day
     title: '1985: Dian Fossey is found dead in Rwanda'
-    body: >-
-      The primatologist's body was found in her cabin at Volcanoes National Park.
+    body: The primatologist's body was found in her cabin at Volcanoes National Park.
     source: Wikipedia
