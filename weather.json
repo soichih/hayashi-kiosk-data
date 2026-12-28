@@ -2,312 +2,290 @@
   "timezone": "America/Indiana/Indianapolis",
   "timezone_offset": -18000,
   "current": {
-    "dt": 1798445701,
+    "dt": 1798449301,
     "sunrise": 1798463079,
     "sunset": 1798497038,
-    "temp": 275.79,
-    "feels_like": 272.75,
+    "temp": 275.93,
+    "feels_like": 272.89,
     "pressure": 1023,
-    "humidity": 95,
-    "dew_point": 275.07,
+    "humidity": 91,
+    "dew_point": 274.61,
     "uvi": 0,
-    "clouds": 75,
+    "clouds": 100,
     "visibility": 10000,
-    "wind_speed": 3.09,
-    "wind_deg": 20,
+    "wind_speed": 3.13,
+    "wind_deg": 59,
+    "wind_gust": 5.36,
     "weather": [
       {
-        "id": 803,
+        "id": 804,
         "main": "Clouds",
-        "description": "broken clouds",
+        "description": "overcast clouds",
         "icon": "04n"
       }
     ]
   },
   "minutely": [
     {
-      "dt": 1798445760,
+      "dt": 1798449360,
       "precipitation": 0
     },
     {
-      "dt": 1798445820,
+      "dt": 1798449420,
       "precipitation": 0
     },
     {
-      "dt": 1798445880,
+      "dt": 1798449480,
       "precipitation": 0
     },
     {
-      "dt": 1798445940,
+      "dt": 1798449540,
       "precipitation": 0
     },
     {
-      "dt": 1798446000,
+      "dt": 1798449600,
       "precipitation": 0
     },
     {
-      "dt": 1798446060,
+      "dt": 1798449660,
       "precipitation": 0
     },
     {
-      "dt": 1798446120,
+      "dt": 1798449720,
       "precipitation": 0
     },
     {
-      "dt": 1798446180,
+      "dt": 1798449780,
       "precipitation": 0
     },
     {
-      "dt": 1798446240,
+      "dt": 1798449840,
       "precipitation": 0
     },
     {
-      "dt": 1798446300,
+      "dt": 1798449900,
       "precipitation": 0
     },
     {
-      "dt": 1798446360,
+      "dt": 1798449960,
       "precipitation": 0
     },
     {
-      "dt": 1798446420,
+      "dt": 1798450020,
       "precipitation": 0
     },
     {
-      "dt": 1798446480,
+      "dt": 1798450080,
       "precipitation": 0
     },
     {
-      "dt": 1798446540,
+      "dt": 1798450140,
       "precipitation": 0
     },
     {
-      "dt": 1798446600,
+      "dt": 1798450200,
       "precipitation": 0
     },
     {
-      "dt": 1798446660,
+      "dt": 1798450260,
       "precipitation": 0
     },
     {
-      "dt": 1798446720,
+      "dt": 1798450320,
       "precipitation": 0
     },
     {
-      "dt": 1798446780,
+      "dt": 1798450380,
       "precipitation": 0
     },
     {
-      "dt": 1798446840,
+      "dt": 1798450440,
       "precipitation": 0
     },
     {
-      "dt": 1798446900,
+      "dt": 1798450500,
       "precipitation": 0
     },
     {
-      "dt": 1798446960,
+      "dt": 1798450560,
       "precipitation": 0
     },
     {
-      "dt": 1798447020,
+      "dt": 1798450620,
       "precipitation": 0
     },
     {
-      "dt": 1798447080,
+      "dt": 1798450680,
       "precipitation": 0
     },
     {
-      "dt": 1798447140,
+      "dt": 1798450740,
       "precipitation": 0
     },
     {
-      "dt": 1798447200,
+      "dt": 1798450800,
       "precipitation": 0
     },
     {
-      "dt": 1798447260,
+      "dt": 1798450860,
       "precipitation": 0
     },
     {
-      "dt": 1798447320,
+      "dt": 1798450920,
       "precipitation": 0
     },
     {
-      "dt": 1798447380,
+      "dt": 1798450980,
       "precipitation": 0
     },
     {
-      "dt": 1798447440,
+      "dt": 1798451040,
       "precipitation": 0
     },
     {
-      "dt": 1798447500,
+      "dt": 1798451100,
       "precipitation": 0
     },
     {
-      "dt": 1798447560,
+      "dt": 1798451160,
       "precipitation": 0
     },
     {
-      "dt": 1798447620,
+      "dt": 1798451220,
       "precipitation": 0
     },
     {
-      "dt": 1798447680,
+      "dt": 1798451280,
       "precipitation": 0
     },
     {
-      "dt": 1798447740,
+      "dt": 1798451340,
       "precipitation": 0
     },
     {
-      "dt": 1798447800,
+      "dt": 1798451400,
       "precipitation": 0
     },
     {
-      "dt": 1798447860,
+      "dt": 1798451460,
       "precipitation": 0
     },
     {
-      "dt": 1798447920,
+      "dt": 1798451520,
       "precipitation": 0
     },
     {
-      "dt": 1798447980,
+      "dt": 1798451580,
       "precipitation": 0
     },
     {
-      "dt": 1798448040,
+      "dt": 1798451640,
       "precipitation": 0
     },
     {
-      "dt": 1798448100,
+      "dt": 1798451700,
       "precipitation": 0
     },
     {
-      "dt": 1798448160,
+      "dt": 1798451760,
       "precipitation": 0
     },
     {
-      "dt": 1798448220,
+      "dt": 1798451820,
       "precipitation": 0
     },
     {
-      "dt": 1798448280,
+      "dt": 1798451880,
       "precipitation": 0
     },
     {
-      "dt": 1798448340,
+      "dt": 1798451940,
       "precipitation": 0
     },
     {
-      "dt": 1798448400,
+      "dt": 1798452000,
       "precipitation": 0
     },
     {
-      "dt": 1798448460,
+      "dt": 1798452060,
       "precipitation": 0
     },
     {
-      "dt": 1798448520,
+      "dt": 1798452120,
       "precipitation": 0
     },
     {
-      "dt": 1798448580,
+      "dt": 1798452180,
       "precipitation": 0
     },
     {
-      "dt": 1798448640,
+      "dt": 1798452240,
       "precipitation": 0
     },
     {
-      "dt": 1798448700,
+      "dt": 1798452300,
       "precipitation": 0
     },
     {
-      "dt": 1798448760,
+      "dt": 1798452360,
       "precipitation": 0
     },
     {
-      "dt": 1798448820,
+      "dt": 1798452420,
       "precipitation": 0
     },
     {
-      "dt": 1798448880,
+      "dt": 1798452480,
       "precipitation": 0
     },
     {
-      "dt": 1798448940,
+      "dt": 1798452540,
       "precipitation": 0
     },
     {
-      "dt": 1798449000,
+      "dt": 1798452600,
       "precipitation": 0
     },
     {
-      "dt": 1798449060,
+      "dt": 1798452660,
       "precipitation": 0
     },
     {
-      "dt": 1798449120,
+      "dt": 1798452720,
       "precipitation": 0
     },
     {
-      "dt": 1798449180,
+      "dt": 1798452780,
       "precipitation": 0
     },
     {
-      "dt": 1798449240,
+      "dt": 1798452840,
       "precipitation": 0
     },
     {
-      "dt": 1798449300,
+      "dt": 1798452900,
       "precipitation": 0
     }
   ],
   "hourly": [
     {
-      "dt": 1798444800,
-      "temp": 275.79,
-      "feels_like": 272.24,
-      "pressure": 1023,
-      "humidity": 95,
-      "dew_point": 275.07,
-      "uvi": 0,
-      "clouds": 75,
-      "visibility": 10000,
-      "wind_speed": 3.8,
-      "wind_deg": 34,
-      "wind_gust": 7.21,
-      "weather": [
-        {
-          "id": 803,
-          "main": "Clouds",
-          "description": "broken clouds",
-          "icon": "04n"
-        }
-      ],
-      "pop": 0
-    },
-    {
       "dt": 1798448400,
-      "temp": 275.65,
-      "feels_like": 272.63,
+      "temp": 275.93,
+      "feels_like": 273.19,
       "pressure": 1023,
-      "humidity": 94,
-      "dew_point": 274.78,
+      "humidity": 91,
+      "dew_point": 274.61,
       "uvi": 0,
-      "clouds": 63,
+      "clouds": 100,
       "visibility": 10000,
-      "wind_speed": 3.03,
-      "wind_deg": 27,
-      "wind_gust": 5.45,
+      "wind_speed": 2.76,
+      "wind_deg": 23,
+      "wind_gust": 5,
       "weather": [
         {
-          "id": 803,
+          "id": 804,
           "main": "Clouds",
-          "description": "broken clouds",
+          "description": "overcast clouds",
           "icon": "04n"
         }
       ],
@@ -315,17 +293,17 @@
     },
     {
       "dt": 1798452000,
-      "temp": 275.08,
-      "feels_like": 272.44,
+      "temp": 275.73,
+      "feels_like": 273.27,
       "pressure": 1023,
-      "humidity": 96,
-      "dew_point": 274.51,
+      "humidity": 92,
+      "dew_point": 274.56,
       "uvi": 0,
-      "clouds": 53,
+      "clouds": 80,
       "visibility": 10000,
-      "wind_speed": 2.47,
-      "wind_deg": 359,
-      "wind_gust": 4.42,
+      "wind_speed": 2.41,
+      "wind_deg": 353,
+      "wind_gust": 4.25,
       "weather": [
         {
           "id": 803,
@@ -338,17 +316,17 @@
     },
     {
       "dt": 1798455600,
-      "temp": 274.34,
-      "feels_like": 271.53,
+      "temp": 275.19,
+      "feels_like": 272.41,
       "pressure": 1024,
-      "humidity": 97,
-      "dew_point": 273.92,
+      "humidity": 93,
+      "dew_point": 274.18,
       "uvi": 0,
-      "clouds": 53,
+      "clouds": 61,
       "visibility": 10000,
-      "wind_speed": 2.51,
-      "wind_deg": 0,
-      "wind_gust": 4.51,
+      "wind_speed": 2.64,
+      "wind_deg": 346,
+      "wind_gust": 4.68,
       "weather": [
         {
           "id": 803,
@@ -361,63 +339,63 @@
     },
     {
       "dt": 1798459200,
-      "temp": 273.54,
-      "feels_like": 270.63,
-      "pressure": 1025,
-      "humidity": 98,
-      "dew_point": 273.26,
+      "temp": 274.22,
+      "feels_like": 271.34,
+      "pressure": 1024,
+      "humidity": 95,
+      "dew_point": 273.51,
       "uvi": 0,
-      "clouds": 53,
+      "clouds": 43,
       "visibility": 10000,
-      "wind_speed": 2.46,
-      "wind_deg": 15,
-      "wind_gust": 4.47,
+      "wind_speed": 2.56,
+      "wind_deg": 353,
+      "wind_gust": 4.55,
       "weather": [
         {
-          "id": 803,
+          "id": 802,
           "main": "Clouds",
-          "description": "broken clouds",
-          "icon": "04n"
+          "description": "scattered clouds",
+          "icon": "03n"
         }
       ],
       "pop": 0
     },
     {
       "dt": 1798462800,
-      "temp": 272.45,
-      "feels_like": 269.89,
+      "temp": 273.14,
+      "feels_like": 270.1,
       "pressure": 1025,
-      "humidity": 98,
-      "dew_point": 271.72,
+      "humidity": 96,
+      "dew_point": 272.65,
       "uvi": 0,
-      "clouds": 14,
+      "clouds": 28,
       "visibility": 10000,
-      "wind_speed": 1.99,
-      "wind_deg": 20,
-      "wind_gust": 3.59,
+      "wind_speed": 2.52,
+      "wind_deg": 14,
+      "wind_gust": 4.46,
       "weather": [
         {
-          "id": 801,
+          "id": 802,
           "main": "Clouds",
-          "description": "few clouds",
-          "icon": "02n"
+          "description": "scattered clouds",
+          "icon": "03n"
         }
       ],
       "pop": 0
     },
     {
       "dt": 1798466400,
-      "temp": 272.14,
-      "feels_like": 269.38,
+      "temp": 272.87,
+      "feels_like": 269.43,
       "pressure": 1025,
-      "humidity": 99,
-      "dew_point": 271.67,
+      "humidity": 97,
+      "dew_point": 271.8,
       "uvi": 0.17,
-      "clouds": 11,
+      "clouds": 19,
       "visibility": 10000,
-      "wind_speed": 2.11,
-      "wind_deg": 9,
-      "wind_gust": 4.05,
+      "wind_speed": 2.87,
+      "wind_deg": 16,
+      "wind_gust": 4.68,
       "weather": [
         {
           "id": 801,
@@ -430,86 +408,86 @@
     },
     {
       "dt": 1798470000,
-      "temp": 274.04,
-      "feels_like": 272.04,
+      "temp": 274.44,
+      "feels_like": 272.14,
       "pressure": 1026,
-      "humidity": 90,
-      "dew_point": 271.77,
+      "humidity": 88,
+      "dew_point": 272.2,
       "uvi": 0.44,
-      "clouds": 19,
+      "clouds": 4,
       "visibility": 10000,
-      "wind_speed": 1.76,
-      "wind_deg": 12,
-      "wind_gust": 4.65,
+      "wind_speed": 2.05,
+      "wind_deg": 19,
+      "wind_gust": 4.96,
       "weather": [
         {
-          "id": 801,
-          "main": "Clouds",
-          "description": "few clouds",
-          "icon": "02d"
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01d"
         }
       ],
       "pop": 0
     },
     {
       "dt": 1798473600,
-      "temp": 276.15,
-      "feels_like": 274.16,
-      "pressure": 1026,
-      "humidity": 79,
-      "dew_point": 272.1,
+      "temp": 276.67,
+      "feels_like": 274.6,
+      "pressure": 1025,
+      "humidity": 77,
+      "dew_point": 272.58,
       "uvi": 0.85,
-      "clouds": 11,
+      "clouds": 7,
       "visibility": 10000,
-      "wind_speed": 2.03,
-      "wind_deg": 17,
-      "wind_gust": 5.53,
+      "wind_speed": 2.18,
+      "wind_deg": 26,
+      "wind_gust": 5.69,
       "weather": [
         {
-          "id": 801,
-          "main": "Clouds",
-          "description": "few clouds",
-          "icon": "02d"
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01d"
         }
       ],
       "pop": 0
     },
     {
       "dt": 1798477200,
-      "temp": 278.19,
-      "feels_like": 276.35,
+      "temp": 278.66,
+      "feels_like": 276.9,
       "pressure": 1025,
-      "humidity": 70,
-      "dew_point": 272.88,
+      "humidity": 68,
+      "dew_point": 273.17,
       "uvi": 1.17,
-      "clouds": 37,
+      "clouds": 64,
       "visibility": 10000,
       "wind_speed": 2.22,
       "wind_deg": 21,
-      "wind_gust": 6.01,
+      "wind_gust": 5.95,
       "weather": [
         {
-          "id": 802,
+          "id": 803,
           "main": "Clouds",
-          "description": "scattered clouds",
-          "icon": "03d"
+          "description": "broken clouds",
+          "icon": "04d"
         }
       ],
       "pop": 0
     },
     {
       "dt": 1798480800,
-      "temp": 279.88,
-      "feels_like": 278.36,
+      "temp": 279.93,
+      "feels_like": 278.45,
       "pressure": 1024,
       "humidity": 64,
-      "dew_point": 273.41,
+      "dew_point": 273.57,
       "uvi": 1,
-      "clouds": 99,
+      "clouds": 98,
       "visibility": 10000,
-      "wind_speed": 2.19,
-      "wind_deg": 16,
-      "wind_gust": 5.93,
+      "wind_speed": 2.15,
+      "wind_deg": 357,
+      "wind_gust": 5.89,
       "weather": [
         {
           "id": 804,
@@ -522,17 +500,17 @@
     },
     {
       "dt": 1798484400,
-      "temp": 280.42,
-      "feels_like": 279.03,
+      "temp": 280.6,
+      "feels_like": 279.08,
       "pressure": 1023,
       "humidity": 62,
-      "dew_point": 273.52,
+      "dew_point": 273.67,
       "uvi": 1.09,
-      "clouds": 97,
+      "clouds": 96,
       "visibility": 10000,
-      "wind_speed": 2.15,
-      "wind_deg": 358,
-      "wind_gust": 5.65,
+      "wind_speed": 2.34,
+      "wind_deg": 341,
+      "wind_gust": 5.96,
       "weather": [
         {
           "id": 804,
@@ -545,17 +523,17 @@
     },
     {
       "dt": 1798488000,
-      "temp": 282.45,
-      "feels_like": 281.28,
-      "pressure": 1022,
-      "humidity": 62,
-      "dew_point": 273.62,
+      "temp": 280.88,
+      "feels_like": 279.32,
+      "pressure": 1023,
+      "humidity": 61,
+      "dew_point": 273.74,
       "uvi": 0.78,
-      "clouds": 38,
+      "clouds": 35,
       "visibility": 10000,
-      "wind_speed": 2.31,
-      "wind_deg": 1,
-      "wind_gust": 5.61,
+      "wind_speed": 2.45,
+      "wind_deg": 355,
+      "wind_gust": 5.86,
       "weather": [
         {
           "id": 802,
@@ -568,22 +546,22 @@
     },
     {
       "dt": 1798491600,
-      "temp": 282.76,
-      "feels_like": 281.58,
+      "temp": 280.67,
+      "feels_like": 279,
       "pressure": 1022,
       "humidity": 62,
-      "dew_point": 273.54,
+      "dew_point": 273.77,
       "uvi": 0.34,
-      "clouds": 93,
+      "clouds": 53,
       "visibility": 10000,
-      "wind_speed": 2.4,
+      "wind_speed": 2.55,
       "wind_deg": 12,
-      "wind_gust": 5.32,
+      "wind_gust": 5.54,
       "weather": [
         {
-          "id": 804,
+          "id": 803,
           "main": "Clouds",
-          "description": "overcast clouds",
+          "description": "broken clouds",
           "icon": "04d"
         }
       ],
@@ -591,17 +569,17 @@
     },
     {
       "dt": 1798495200,
-      "temp": 280.78,
-      "feels_like": 279.96,
+      "temp": 279.16,
+      "feels_like": 278.07,
       "pressure": 1022,
       "humidity": 71,
-      "dew_point": 273.91,
+      "dew_point": 274.18,
       "uvi": 0,
       "clouds": 99,
       "visibility": 10000,
-      "wind_speed": 1.62,
-      "wind_deg": 17,
-      "wind_gust": 2.82,
+      "wind_speed": 1.65,
+      "wind_deg": 12,
+      "wind_gust": 2.87,
       "weather": [
         {
           "id": 804,
@@ -614,17 +592,17 @@
     },
     {
       "dt": 1798498800,
-      "temp": 276.58,
-      "feels_like": 274.81,
+      "temp": 277.02,
+      "feels_like": 275.57,
       "pressure": 1021,
       "humidity": 82,
-      "dew_point": 273.82,
+      "dew_point": 274.08,
       "uvi": 0,
-      "clouds": 100,
+      "clouds": 99,
       "visibility": 10000,
-      "wind_speed": 1.89,
-      "wind_deg": 26,
-      "wind_gust": 3.19,
+      "wind_speed": 1.68,
+      "wind_deg": 7,
+      "wind_gust": 2.69,
       "weather": [
         {
           "id": 804,
@@ -637,17 +615,17 @@
     },
     {
       "dt": 1798502400,
-      "temp": 276.16,
-      "feels_like": 274.11,
+      "temp": 276.29,
+      "feels_like": 274.52,
       "pressure": 1021,
       "humidity": 85,
-      "dew_point": 274.03,
+      "dew_point": 274.05,
       "uvi": 0,
-      "clouds": 99,
+      "clouds": 100,
       "visibility": 10000,
-      "wind_speed": 2.08,
-      "wind_deg": 41,
-      "wind_gust": 3.52,
+      "wind_speed": 1.85,
+      "wind_deg": 25,
+      "wind_gust": 3.16,
       "weather": [
         {
           "id": 804,
@@ -660,17 +638,17 @@
     },
     {
       "dt": 1798506000,
-      "temp": 275.53,
-      "feels_like": 273.73,
+      "temp": 275.8,
+      "feels_like": 273.91,
       "pressure": 1021,
-      "humidity": 90,
-      "dew_point": 274.07,
+      "humidity": 88,
+      "dew_point": 273.96,
       "uvi": 0,
-      "clouds": 99,
+      "clouds": 100,
       "visibility": 10000,
-      "wind_speed": 1.78,
-      "wind_deg": 37,
-      "wind_gust": 3,
+      "wind_speed": 1.89,
+      "wind_deg": 22,
+      "wind_gust": 3.22,
       "weather": [
         {
           "id": 804,
@@ -684,16 +662,16 @@
     {
       "dt": 1798509600,
       "temp": 275.05,
-      "feels_like": 273.43,
+      "feels_like": 273.04,
       "pressure": 1021,
-      "humidity": 92,
-      "dew_point": 274.12,
+      "humidity": 89,
+      "dew_point": 273.69,
       "uvi": 0,
-      "clouds": 100,
+      "clouds": 99,
       "visibility": 10000,
-      "wind_speed": 1.59,
-      "wind_deg": 28,
-      "wind_gust": 2.7,
+      "wind_speed": 1.89,
+      "wind_deg": 14,
+      "wind_gust": 3.22,
       "weather": [
         {
           "id": 804,
@@ -706,17 +684,17 @@
     },
     {
       "dt": 1798513200,
-      "temp": 274.99,
-      "feels_like": 273.29,
+      "temp": 274.67,
+      "feels_like": 272.69,
       "pressure": 1021,
-      "humidity": 92,
-      "dew_point": 274.1,
+      "humidity": 91,
+      "dew_point": 273.45,
       "uvi": 0,
-      "clouds": 100,
+      "clouds": 94,
       "visibility": 10000,
-      "wind_speed": 1.64,
-      "wind_deg": 26,
-      "wind_gust": 2.8,
+      "wind_speed": 1.82,
+      "wind_deg": 21,
+      "wind_gust": 3.12,
       "weather": [
         {
           "id": 804,
@@ -729,17 +707,17 @@
     },
     {
       "dt": 1798516800,
-      "temp": 274.23,
-      "feels_like": 272.34,
-      "pressure": 1020,
-      "humidity": 94,
-      "dew_point": 273.69,
+      "temp": 274.08,
+      "feels_like": 271.88,
+      "pressure": 1021,
+      "humidity": 92,
+      "dew_point": 273.15,
       "uvi": 0,
-      "clouds": 96,
+      "clouds": 93,
       "visibility": 10000,
-      "wind_speed": 1.7,
-      "wind_deg": 35,
-      "wind_gust": 2.91,
+      "wind_speed": 1.92,
+      "wind_deg": 34,
+      "wind_gust": 3.27,
       "weather": [
         {
           "id": 804,
@@ -752,17 +730,17 @@
     },
     {
       "dt": 1798520400,
-      "temp": 273.88,
-      "feels_like": 271.46,
+      "temp": 273.67,
+      "feels_like": 271.44,
       "pressure": 1020,
       "humidity": 95,
-      "dew_point": 273.46,
+      "dew_point": 272.88,
       "uvi": 0,
-      "clouds": 98,
+      "clouds": 96,
       "visibility": 10000,
-      "wind_speed": 2.07,
-      "wind_deg": 48,
-      "wind_gust": 3.54,
+      "wind_speed": 1.89,
+      "wind_deg": 41,
+      "wind_gust": 3.21,
       "weather": [
         {
           "id": 804,
@@ -775,17 +753,17 @@
     },
     {
       "dt": 1798524000,
-      "temp": 273.23,
-      "feels_like": 270.74,
-      "pressure": 1019,
+      "temp": 273.2,
+      "feels_like": 270.76,
+      "pressure": 1020,
       "humidity": 97,
-      "dew_point": 273.01,
+      "dew_point": 272.71,
       "uvi": 0,
-      "clouds": 97,
+      "clouds": 95,
       "visibility": 10000,
-      "wind_speed": 2.04,
-      "wind_deg": 57,
-      "wind_gust": 3.49,
+      "wind_speed": 1.99,
+      "wind_deg": 49,
+      "wind_gust": 3.4,
       "weather": [
         {
           "id": 804,
@@ -799,16 +777,16 @@
     {
       "dt": 1798527600,
       "temp": 272.84,
-      "feels_like": 270.44,
+      "feels_like": 270.14,
       "pressure": 1019,
       "humidity": 99,
-      "dew_point": 272.69,
+      "dew_point": 272.58,
       "uvi": 0,
-      "clouds": 96,
+      "clouds": 91,
       "visibility": 10000,
-      "wind_speed": 1.92,
-      "wind_deg": 57,
-      "wind_gust": 3.24,
+      "wind_speed": 2.16,
+      "wind_deg": 56,
+      "wind_gust": 3.66,
       "weather": [
         {
           "id": 804,
@@ -821,17 +799,17 @@
     },
     {
       "dt": 1798531200,
-      "temp": 272.5,
-      "feels_like": 272.5,
+      "temp": 272.47,
+      "feels_like": 270.62,
       "pressure": 1019,
       "humidity": 99,
-      "dew_point": 272.31,
+      "dew_point": 272.25,
       "uvi": 0,
-      "clouds": 97,
+      "clouds": 95,
       "visibility": 10000,
-      "wind_speed": 1.32,
-      "wind_deg": 43,
-      "wind_gust": 2.2,
+      "wind_speed": 1.5,
+      "wind_deg": 46,
+      "wind_gust": 2.53,
       "weather": [
         {
           "id": 804,
@@ -844,17 +822,17 @@
     },
     {
       "dt": 1798534800,
-      "temp": 272.42,
-      "feels_like": 270.33,
+      "temp": 272.25,
+      "feels_like": 270.16,
       "pressure": 1019,
       "humidity": 99,
-      "dew_point": 272.26,
+      "dew_point": 272.18,
       "uvi": 0,
       "clouds": 97,
       "visibility": 10000,
-      "wind_speed": 1.65,
+      "wind_speed": 1.63,
       "wind_deg": 41,
-      "wind_gust": 2.9,
+      "wind_gust": 2.85,
       "weather": [
         {
           "id": 804,
@@ -867,16 +845,16 @@
     },
     {
       "dt": 1798538400,
-      "temp": 272.21,
-      "feels_like": 270.06,
+      "temp": 272.03,
+      "feels_like": 269.82,
       "pressure": 1018,
-      "humidity": 100,
+      "humidity": 99,
       "dew_point": 272.08,
       "uvi": 0,
-      "clouds": 98,
+      "clouds": 97,
       "visibility": 10000,
-      "wind_speed": 1.67,
-      "wind_deg": 41,
+      "wind_speed": 1.69,
+      "wind_deg": 39,
       "wind_gust": 2.95,
       "weather": [
         {
@@ -890,17 +868,17 @@
     },
     {
       "dt": 1798542000,
-      "temp": 271.91,
-      "feels_like": 269.55,
+      "temp": 271.92,
+      "feels_like": 269.38,
       "pressure": 1018,
-      "humidity": 100,
-      "dew_point": 271.67,
+      "humidity": 99,
+      "dew_point": 271.77,
       "uvi": 0,
-      "clouds": 95,
+      "clouds": 97,
       "visibility": 10000,
-      "wind_speed": 1.78,
-      "wind_deg": 36,
-      "wind_gust": 3.17,
+      "wind_speed": 1.91,
+      "wind_deg": 41,
+      "wind_gust": 3.37,
       "weather": [
         {
           "id": 804,
@@ -913,17 +891,17 @@
     },
     {
       "dt": 1798545600,
-      "temp": 271.57,
-      "feels_like": 269.26,
+      "temp": 271.51,
+      "feels_like": 268.84,
       "pressure": 1019,
       "humidity": 99,
-      "dew_point": 271.36,
+      "dew_point": 271.49,
       "uvi": 0,
-      "clouds": 98,
+      "clouds": 97,
       "visibility": 10000,
-      "wind_speed": 1.71,
-      "wind_deg": 40,
-      "wind_gust": 3.03,
+      "wind_speed": 1.96,
+      "wind_deg": 46,
+      "wind_gust": 3.44,
       "weather": [
         {
           "id": 804,
@@ -936,17 +914,17 @@
     },
     {
       "dt": 1798549200,
-      "temp": 271.44,
-      "feels_like": 269.71,
+      "temp": 271.27,
+      "feels_like": 269.25,
       "pressure": 1019,
       "humidity": 99,
-      "dew_point": 271.14,
+      "dew_point": 271.1,
       "uvi": 0,
-      "clouds": 95,
+      "clouds": 98,
       "visibility": 10000,
-      "wind_speed": 1.35,
-      "wind_deg": 37,
-      "wind_gust": 2.39,
+      "wind_speed": 1.5,
+      "wind_deg": 42,
+      "wind_gust": 2.66,
       "weather": [
         {
           "id": 804,
@@ -959,17 +937,17 @@
     },
     {
       "dt": 1798552800,
-      "temp": 272.46,
-      "feels_like": 270.24,
+      "temp": 272.05,
+      "feels_like": 269.41,
       "pressure": 1019,
       "humidity": 99,
-      "dew_point": 272.16,
+      "dew_point": 271.82,
       "uvi": 0.16,
-      "clouds": 98,
+      "clouds": 97,
       "visibility": 10000,
-      "wind_speed": 1.74,
-      "wind_deg": 30,
-      "wind_gust": 3.28,
+      "wind_speed": 2,
+      "wind_deg": 29,
+      "wind_gust": 3.53,
       "weather": [
         {
           "id": 804,
@@ -982,17 +960,17 @@
     },
     {
       "dt": 1798556400,
-      "temp": 273.98,
-      "feels_like": 273.98,
+      "temp": 273.87,
+      "feels_like": 272.33,
       "pressure": 1019,
       "humidity": 93,
-      "dew_point": 272.87,
+      "dew_point": 272.52,
       "uvi": 0.52,
-      "clouds": 97,
+      "clouds": 96,
       "visibility": 10000,
-      "wind_speed": 1.29,
-      "wind_deg": 28,
-      "wind_gust": 3.63,
+      "wind_speed": 1.43,
+      "wind_deg": 17,
+      "wind_gust": 3.89,
       "weather": [
         {
           "id": 804,
@@ -1005,17 +983,17 @@
     },
     {
       "dt": 1798560000,
-      "temp": 275.94,
-      "feels_like": 274.53,
+      "temp": 275.88,
+      "feels_like": 274.51,
       "pressure": 1020,
-      "humidity": 82,
-      "dew_point": 273.11,
+      "humidity": 81,
+      "dew_point": 272.62,
       "uvi": 1.04,
-      "clouds": 97,
+      "clouds": 96,
       "visibility": 10000,
-      "wind_speed": 1.53,
-      "wind_deg": 11,
-      "wind_gust": 4.46,
+      "wind_speed": 1.5,
+      "wind_deg": 3,
+      "wind_gust": 4.42,
       "weather": [
         {
           "id": 804,
@@ -1028,17 +1006,17 @@
     },
     {
       "dt": 1798563600,
-      "temp": 277.39,
-      "feels_like": 275.8,
-      "pressure": 1019,
+      "temp": 277.2,
+      "feels_like": 275.79,
+      "pressure": 1020,
       "humidity": 74,
-      "dew_point": 272.8,
+      "dew_point": 272.31,
       "uvi": 1.42,
-      "clouds": 100,
+      "clouds": 99,
       "visibility": 10000,
-      "wind_speed": 1.85,
-      "wind_deg": 348,
-      "wind_gust": 5.2,
+      "wind_speed": 1.67,
+      "wind_deg": 345,
+      "wind_gust": 4.71,
       "weather": [
         {
           "id": 804,
@@ -1051,17 +1029,17 @@
     },
     {
       "dt": 1798567200,
-      "temp": 277.91,
-      "feels_like": 276.14,
+      "temp": 278.39,
+      "feels_like": 276.63,
       "pressure": 1019,
-      "humidity": 73,
-      "dew_point": 272.54,
+      "humidity": 68,
+      "dew_point": 271.98,
       "uvi": 1.45,
-      "clouds": 100,
+      "clouds": 95,
       "visibility": 10000,
-      "wind_speed": 2.1,
-      "wind_deg": 331,
-      "wind_gust": 5.14,
+      "wind_speed": 2.17,
+      "wind_deg": 327,
+      "wind_gust": 5.62,
       "weather": [
         {
           "id": 804,
@@ -1074,86 +1052,86 @@
     },
     {
       "dt": 1798570800,
-      "temp": 278.18,
-      "feels_like": 276.14,
-      "pressure": 1019,
-      "humidity": 69,
-      "dew_point": 272.31,
+      "temp": 279.37,
+      "feels_like": 277.35,
+      "pressure": 1018,
+      "humidity": 63,
+      "dew_point": 271.5,
       "uvi": 1.21,
-      "clouds": 95,
+      "clouds": 1,
       "visibility": 10000,
-      "wind_speed": 2.44,
-      "wind_deg": 325,
-      "wind_gust": 5.82,
+      "wind_speed": 2.69,
+      "wind_deg": 317,
+      "wind_gust": 6.51,
       "weather": [
         {
-          "id": 804,
-          "main": "Clouds",
-          "description": "overcast clouds",
-          "icon": "04d"
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01d"
         }
       ],
       "pop": 0
     },
     {
       "dt": 1798574400,
-      "temp": 278.67,
-      "feels_like": 276.51,
-      "pressure": 1019,
-      "humidity": 67,
-      "dew_point": 271.91,
+      "temp": 279.93,
+      "feels_like": 277.81,
+      "pressure": 1018,
+      "humidity": 60,
+      "dew_point": 270.87,
       "uvi": 0.77,
-      "clouds": 93,
+      "clouds": 4,
       "visibility": 10000,
-      "wind_speed": 2.69,
-      "wind_deg": 317,
-      "wind_gust": 6.16,
+      "wind_speed": 2.98,
+      "wind_deg": 322,
+      "wind_gust": 6.83,
       "weather": [
         {
-          "id": 804,
-          "main": "Clouds",
-          "description": "overcast clouds",
-          "icon": "04d"
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01d"
         }
       ],
       "pop": 0
     },
     {
       "dt": 1798578000,
-      "temp": 278.65,
-      "feels_like": 276.28,
+      "temp": 279.65,
+      "feels_like": 277.44,
       "pressure": 1019,
-      "humidity": 66,
-      "dew_point": 271.51,
+      "humidity": 60,
+      "dew_point": 270.22,
       "uvi": 0.34,
-      "clouds": 54,
+      "clouds": 12,
       "visibility": 10000,
-      "wind_speed": 2.97,
-      "wind_deg": 314,
-      "wind_gust": 6.26,
+      "wind_speed": 3.03,
+      "wind_deg": 328,
+      "wind_gust": 6.33,
       "weather": [
         {
-          "id": 803,
+          "id": 801,
           "main": "Clouds",
-          "description": "broken clouds",
-          "icon": "04d"
+          "description": "few clouds",
+          "icon": "02d"
         }
       ],
       "pop": 0
     },
     {
       "dt": 1798581600,
-      "temp": 277.5,
-      "feels_like": 275.48,
-      "pressure": 1020,
-      "humidity": 72,
-      "dew_point": 271.59,
+      "temp": 278.08,
+      "feels_like": 276.23,
+      "pressure": 1019,
+      "humidity": 67,
+      "dew_point": 270.16,
       "uvi": 0,
-      "clouds": 1,
+      "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 2.28,
-      "wind_deg": 322,
-      "wind_gust": 4.17,
+      "wind_speed": 2.21,
+      "wind_deg": 330,
+      "wind_gust": 4.01,
       "weather": [
         {
           "id": 800,
@@ -1166,17 +1144,17 @@
     },
     {
       "dt": 1798585200,
-      "temp": 274.66,
-      "feels_like": 272.36,
+      "temp": 275.18,
+      "feels_like": 272.68,
       "pressure": 1020,
-      "humidity": 87,
-      "dew_point": 271.28,
+      "humidity": 82,
+      "dew_point": 269.85,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 2.08,
-      "wind_deg": 329,
-      "wind_gust": 3.48,
+      "wind_speed": 2.35,
+      "wind_deg": 335,
+      "wind_gust": 4,
       "weather": [
         {
           "id": 800,
@@ -1189,17 +1167,17 @@
     },
     {
       "dt": 1798588800,
-      "temp": 273.79,
-      "feels_like": 271.19,
+      "temp": 274.11,
+      "feels_like": 271.38,
       "pressure": 1020,
-      "humidity": 93,
-      "dew_point": 270.98,
+      "humidity": 88,
+      "dew_point": 269.88,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 2.21,
+      "wind_speed": 2.39,
       "wind_deg": 334,
-      "wind_gust": 3.76,
+      "wind_gust": 4.04,
       "weather": [
         {
           "id": 800,
@@ -1212,17 +1190,17 @@
     },
     {
       "dt": 1798592400,
-      "temp": 273.01,
-      "feels_like": 270.29,
+      "temp": 273.35,
+      "feels_like": 270.57,
       "pressure": 1021,
-      "humidity": 96,
-      "dew_point": 270.53,
+      "humidity": 94,
+      "dew_point": 269.84,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 2.2,
-      "wind_deg": 347,
-      "wind_gust": 3.72,
+      "wind_speed": 2.31,
+      "wind_deg": 340,
+      "wind_gust": 3.89,
       "weather": [
         {
           "id": 800,
@@ -1235,17 +1213,17 @@
     },
     {
       "dt": 1798596000,
-      "temp": 272.17,
-      "feels_like": 269.57,
-      "pressure": 1022,
-      "humidity": 96,
-      "dew_point": 269.9,
+      "temp": 272.68,
+      "feels_like": 269.56,
+      "pressure": 1021,
+      "humidity": 95,
+      "dew_point": 269.71,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 1.99,
-      "wind_deg": 349,
-      "wind_gust": 3.34,
+      "wind_speed": 2.51,
+      "wind_deg": 341,
+      "wind_gust": 4.25,
       "weather": [
         {
           "id": 800,
@@ -1258,17 +1236,17 @@
     },
     {
       "dt": 1798599600,
-      "temp": 271.3,
-      "feels_like": 268.95,
+      "temp": 271.94,
+      "feels_like": 269.04,
       "pressure": 1022,
       "humidity": 96,
-      "dew_point": 269.22,
+      "dew_point": 269.32,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 1.71,
+      "wind_speed": 2.2,
       "wind_deg": 340,
-      "wind_gust": 2.63,
+      "wind_gust": 3.71,
       "weather": [
         {
           "id": 800,
@@ -1281,17 +1259,17 @@
     },
     {
       "dt": 1798603200,
-      "temp": 270.78,
-      "feels_like": 268.4,
-      "pressure": 1023,
-      "humidity": 97,
-      "dew_point": 268.94,
+      "temp": 271.21,
+      "feels_like": 268.46,
+      "pressure": 1022,
+      "humidity": 96,
+      "dew_point": 268.97,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 1.68,
+      "wind_speed": 1.98,
       "wind_deg": 328,
-      "wind_gust": 2.67,
+      "wind_gust": 3.35,
       "weather": [
         {
           "id": 800,
@@ -1304,17 +1282,17 @@
     },
     {
       "dt": 1798606800,
-      "temp": 270.48,
-      "feels_like": 268.02,
+      "temp": 270.66,
+      "feels_like": 267.71,
       "pressure": 1023,
       "humidity": 97,
-      "dew_point": 268.91,
+      "dew_point": 268.88,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 1.7,
-      "wind_deg": 330,
-      "wind_gust": 2.72,
+      "wind_speed": 2.06,
+      "wind_deg": 321,
+      "wind_gust": 3.52,
       "weather": [
         {
           "id": 800,
@@ -1327,17 +1305,17 @@
     },
     {
       "dt": 1798610400,
-      "temp": 270.24,
-      "feels_like": 267.71,
+      "temp": 270.33,
+      "feels_like": 267.28,
       "pressure": 1023,
       "humidity": 98,
-      "dew_point": 268.99,
+      "dew_point": 268.96,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 1.72,
-      "wind_deg": 331,
-      "wind_gust": 2.9,
+      "wind_speed": 2.1,
+      "wind_deg": 325,
+      "wind_gust": 3.6,
       "weather": [
         {
           "id": 800,
@@ -1350,17 +1328,40 @@
     },
     {
       "dt": 1798614000,
-      "temp": 270.09,
-      "feels_like": 267.59,
-      "pressure": 1024,
+      "temp": 270.18,
+      "feels_like": 267.07,
+      "pressure": 1023,
       "humidity": 98,
-      "dew_point": 269.11,
+      "dew_point": 269.13,
       "uvi": 0,
       "clouds": 0,
       "visibility": 10000,
-      "wind_speed": 1.69,
-      "wind_deg": 328,
-      "wind_gust": 2.87,
+      "wind_speed": 2.12,
+      "wind_deg": 331,
+      "wind_gust": 3.64,
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01n"
+        }
+      ],
+      "pop": 0
+    },
+    {
+      "dt": 1798617600,
+      "temp": 270.09,
+      "feels_like": 267.06,
+      "pressure": 1024,
+      "humidity": 99,
+      "dew_point": 269.23,
+      "uvi": 0,
+      "clouds": 0,
+      "visibility": 10000,
+      "wind_speed": 2.05,
+      "wind_deg": 336,
+      "wind_gust": 3.54,
       "weather": [
         {
           "id": 800,
@@ -1380,36 +1381,36 @@
       "moonrise": 1798517880,
       "moonset": 1798474980,
       "moon_phase": 0.68,
-      "summary": "There will be partly cloudy today",
+      "summary": "Expect a day of partly cloudy with clear spells",
       "temp": {
-        "day": 278.19,
-        "min": 272.14,
-        "max": 282.76,
-        "night": 274.23,
-        "eve": 276.58,
-        "morn": 274.34
+        "day": 278.66,
+        "min": 272.87,
+        "max": 280.88,
+        "night": 274.08,
+        "eve": 277.02,
+        "morn": 275.19
       },
       "feels_like": {
-        "day": 276.35,
-        "night": 272.34,
-        "eve": 274.81,
-        "morn": 271.53
+        "day": 276.9,
+        "night": 271.88,
+        "eve": 275.57,
+        "morn": 272.41
       },
       "pressure": 1025,
-      "humidity": 70,
-      "dew_point": 272.88,
+      "humidity": 68,
+      "dew_point": 273.17,
       "wind_speed": 4.02,
       "wind_deg": 3,
       "wind_gust": 7.6,
       "weather": [
         {
-          "id": 802,
+          "id": 803,
           "main": "Clouds",
-          "description": "scattered clouds",
-          "icon": "03d"
+          "description": "broken clouds",
+          "icon": "04d"
         }
       ],
-      "clouds": 37,
+      "clouds": 64,
       "pop": 0,
       "uvi": 1.17
     },
@@ -1420,27 +1421,27 @@
       "moonrise": 0,
       "moonset": 1798562820,
       "moon_phase": 0.71,
-      "summary": "You can expect partly cloudy in the morning, with clearing in the afternoon",
+      "summary": "Expect a day of partly cloudy with clear spells",
       "temp": {
-        "day": 277.39,
-        "min": 270.78,
-        "max": 278.67,
-        "night": 270.78,
-        "eve": 274.66,
-        "morn": 271.91
+        "day": 277.2,
+        "min": 271.21,
+        "max": 279.93,
+        "night": 271.21,
+        "eve": 275.18,
+        "morn": 271.92
       },
       "feels_like": {
-        "day": 275.8,
-        "night": 268.4,
-        "eve": 272.36,
-        "morn": 269.55
+        "day": 275.79,
+        "night": 268.46,
+        "eve": 272.68,
+        "morn": 269.38
       },
-      "pressure": 1019,
+      "pressure": 1020,
       "humidity": 74,
-      "dew_point": 272.8,
-      "wind_speed": 2.97,
-      "wind_deg": 314,
-      "wind_gust": 6.26,
+      "dew_point": 272.31,
+      "wind_speed": 3.03,
+      "wind_deg": 328,
+      "wind_gust": 6.83,
       "weather": [
         {
           "id": 804,
@@ -1449,7 +1450,7 @@
           "icon": "04d"
         }
       ],
-      "clouds": 100,
+      "clouds": 99,
       "pop": 0,
       "uvi": 1.45
     },
@@ -1462,25 +1463,25 @@
       "moon_phase": 0.75,
       "summary": "There will be clear sky today",
       "temp": {
-        "day": 276.6,
-        "min": 269.27,
-        "max": 278.66,
-        "night": 270.45,
-        "eve": 274.32,
-        "morn": 269.52
+        "day": 276.8,
+        "min": 269.54,
+        "max": 279.05,
+        "night": 270.73,
+        "eve": 274.31,
+        "morn": 269.76
       },
       "feels_like": {
-        "day": 276.6,
-        "night": 268.13,
-        "eve": 274.32,
-        "morn": 267.52
+        "day": 276.8,
+        "night": 268.22,
+        "eve": 274.31,
+        "morn": 269.76
       },
       "pressure": 1027,
-      "humidity": 75,
-      "dew_point": 270.17,
-      "wind_speed": 1.72,
-      "wind_deg": 331,
-      "wind_gust": 3.51,
+      "humidity": 72,
+      "dew_point": 269.13,
+      "wind_speed": 2.26,
+      "wind_deg": 351,
+      "wind_gust": 3.93,
       "weather": [
         {
           "id": 800,
@@ -1489,7 +1490,7 @@
           "icon": "01d"
         }
       ],
-      "clouds": 1,
+      "clouds": 0,
       "pop": 0,
       "uvi": 1.66
     },
@@ -1502,35 +1503,35 @@
       "moon_phase": 0.78,
       "summary": "The day will start with clear sky through the late morning hours, transitioning to partly cloudy",
       "temp": {
-        "day": 279.42,
-        "min": 270.6,
-        "max": 280.75,
-        "night": 276.56,
-        "eve": 277.42,
-        "morn": 272.32
+        "day": 279.5,
+        "min": 270.2,
+        "max": 280.11,
+        "night": 277.78,
+        "eve": 276.01,
+        "morn": 270.2
       },
       "feels_like": {
-        "day": 277.42,
-        "night": 274.08,
-        "eve": 275.69,
-        "morn": 269.38
+        "day": 276.85,
+        "night": 274.3,
+        "eve": 272.32,
+        "morn": 266.39
       },
       "pressure": 1022,
-      "humidity": 63,
-      "dew_point": 271.29,
-      "wind_speed": 2.67,
-      "wind_deg": 180,
-      "wind_gust": 6.29,
+      "humidity": 60,
+      "dew_point": 269.53,
+      "wind_speed": 4.46,
+      "wind_deg": 190,
+      "wind_gust": 8.27,
       "weather": [
         {
-          "id": 803,
+          "id": 804,
           "main": "Clouds",
-          "description": "broken clouds",
+          "description": "overcast clouds",
           "icon": "04d"
         }
       ],
-      "clouds": 79,
-      "pop": 0,
+      "clouds": 88,
+      "pop": 0.7,
       "uvi": 1.61
     },
     {
@@ -1540,109 +1541,27 @@
       "moonrise": 1798788900,
       "moonset": 1798826520,
       "moon_phase": 0.81,
-      "summary": "Expect a day of partly cloudy with rain",
-      "temp": {
-        "day": 281.08,
-        "min": 273.64,
-        "max": 281.08,
-        "night": 273.64,
-        "eve": 277.22,
-        "morn": 275.12
-      },
-      "feels_like": {
-        "day": 279.61,
-        "night": 270.38,
-        "eve": 274.22,
-        "morn": 273.17
-      },
-      "pressure": 1022,
-      "humidity": 62,
-      "dew_point": 274.11,
-      "wind_speed": 3.7,
-      "wind_deg": 2,
-      "wind_gust": 7.54,
-      "weather": [
-        {
-          "id": 500,
-          "main": "Rain",
-          "description": "light rain",
-          "icon": "10d"
-        }
-      ],
-      "clouds": 47,
-      "pop": 0.36,
-      "rain": 0.42,
-      "uvi": 2
-    },
-    {
-      "dt": 1798909200,
-      "sunrise": 1798895134,
-      "sunset": 1798929263,
-      "moonrise": 1798879200,
-      "moonset": 1798914720,
-      "moon_phase": 0.84,
-      "summary": "Expect a day of partly cloudy with rain",
-      "temp": {
-        "day": 279.22,
-        "min": 270.14,
-        "max": 283.86,
-        "night": 283.86,
-        "eve": 282.45,
-        "morn": 270.14
-      },
-      "feels_like": {
-        "day": 277.71,
-        "night": 283.41,
-        "eve": 280.7,
-        "morn": 267.3
-      },
-      "pressure": 1026,
-      "humidity": 74,
-      "dew_point": 272.23,
-      "wind_speed": 3.77,
-      "wind_deg": 192,
-      "wind_gust": 11.11,
-      "weather": [
-        {
-          "id": 500,
-          "main": "Rain",
-          "description": "light rain",
-          "icon": "10d"
-        }
-      ],
-      "clouds": 26,
-      "pop": 0.2,
-      "rain": 0.42,
-      "uvi": 2
-    },
-    {
-      "dt": 1798995600,
-      "sunrise": 1798981539,
-      "sunset": 1799015713,
-      "moonrise": 1798969320,
-      "moonset": 1799003160,
-      "moon_phase": 0.87,
       "summary": "There will be rain until morning, then partly cloudy",
       "temp": {
-        "day": 286.51,
-        "min": 283.93,
-        "max": 286.51,
-        "night": 284.04,
-        "eve": 284.17,
-        "morn": 283.93
+        "day": 281.4,
+        "min": 276.11,
+        "max": 281.4,
+        "night": 276.37,
+        "eve": 277.82,
+        "morn": 276.11
       },
       "feels_like": {
-        "day": 285.91,
-        "night": 283.35,
-        "eve": 283.52,
-        "morn": 283.44
+        "day": 279.82,
+        "night": 273.55,
+        "eve": 274.5,
+        "morn": 273.34
       },
-      "pressure": 1015,
-      "humidity": 77,
-      "dew_point": 282.63,
-      "wind_speed": 4.43,
-      "wind_deg": 107,
-      "wind_gust": 12.46,
+      "pressure": 1018,
+      "humidity": 71,
+      "dew_point": 276.36,
+      "wind_speed": 4.44,
+      "wind_deg": 351,
+      "wind_gust": 9.1,
       "weather": [
         {
           "id": 500,
@@ -1653,7 +1572,88 @@
       ],
       "clouds": 100,
       "pop": 0.2,
-      "rain": 0.21,
+      "rain": 0.15,
+      "uvi": 2
+    },
+    {
+      "dt": 1798909200,
+      "sunrise": 1798895134,
+      "sunset": 1798929263,
+      "moonrise": 1798879200,
+      "moonset": 1798914720,
+      "moon_phase": 0.84,
+      "summary": "There will be partly cloudy today",
+      "temp": {
+        "day": 275.22,
+        "min": 272.28,
+        "max": 277.18,
+        "night": 277.18,
+        "eve": 274.83,
+        "morn": 273.41
+      },
+      "feels_like": {
+        "day": 272.12,
+        "night": 274.77,
+        "eve": 271.77,
+        "morn": 269.31
+      },
+      "pressure": 1028,
+      "humidity": 81,
+      "dew_point": 269.31,
+      "wind_speed": 4.01,
+      "wind_deg": 39,
+      "wind_gust": 8.49,
+      "weather": [
+        {
+          "id": 803,
+          "main": "Clouds",
+          "description": "broken clouds",
+          "icon": "04d"
+        }
+      ],
+      "clouds": 68,
+      "pop": 0,
+      "uvi": 2
+    },
+    {
+      "dt": 1798995600,
+      "sunrise": 1798981539,
+      "sunset": 1799015713,
+      "moonrise": 1798969320,
+      "moonset": 1799003160,
+      "moon_phase": 0.87,
+      "summary": "Expect a day of partly cloudy with rain",
+      "temp": {
+        "day": 282.33,
+        "min": 279.69,
+        "max": 283.57,
+        "night": 282.53,
+        "eve": 283.21,
+        "morn": 282.28
+      },
+      "feels_like": {
+        "day": 280.11,
+        "night": 280.12,
+        "eve": 282.75,
+        "morn": 280.44
+      },
+      "pressure": 1019,
+      "humidity": 95,
+      "dew_point": 281.58,
+      "wind_speed": 4.61,
+      "wind_deg": 115,
+      "wind_gust": 12.69,
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10d"
+        }
+      ],
+      "clouds": 100,
+      "pop": 1,
+      "rain": 3,
       "uvi": 2
     },
     {
@@ -1665,36 +1665,36 @@
       "moon_phase": 0.9,
       "summary": "You can expect partly cloudy in the morning, with rain in the afternoon",
       "temp": {
-        "day": 284.13,
-        "min": 282.83,
-        "max": 284.13,
-        "night": 283.79,
-        "eve": 283.62,
-        "morn": 282.92
+        "day": 285.96,
+        "min": 282.25,
+        "max": 286.05,
+        "night": 284.01,
+        "eve": 284.11,
+        "morn": 283.44
       },
       "feels_like": {
-        "day": 283.42,
-        "night": 283.16,
-        "eve": 282.97,
-        "morn": 279.9
+        "day": 285.31,
+        "night": 283.58,
+        "eve": 283.64,
+        "morn": 282.9
       },
-      "pressure": 1016,
-      "humidity": 82,
-      "dew_point": 281.33,
-      "wind_speed": 6.65,
-      "wind_deg": 98,
-      "wind_gust": 16.21,
+      "pressure": 1012,
+      "humidity": 77,
+      "dew_point": 282.07,
+      "wind_speed": 6.58,
+      "wind_deg": 165,
+      "wind_gust": 16.46,
       "weather": [
         {
-          "id": 500,
+          "id": 501,
           "main": "Rain",
-          "description": "light rain",
+          "description": "moderate rain",
           "icon": "10d"
         }
       ],
       "clouds": 100,
       "pop": 1,
-      "rain": 1.29,
+      "rain": 4.86,
       "uvi": 2
     }
   ]
