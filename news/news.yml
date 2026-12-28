@@ -1,23 +1,12 @@
-generated: "2026-12-28T06:31:29-05:00"
+generated: "2026-12-28T18:32:55-05:00"
 stories:
   - section: Local Events
-    title: Holiday of Lights drive-through display through Jan 2
+    title: Trivia at Lennie's Wednesday
     body: >-
-      Thousands of twinkling lights to drive through. Family friendly.
-    when: Through Sat Jan 2, 2027
-    where: Monroe County Fairgrounds
+      All-ages weekly pub quiz with gift cards of $50, $25 and $15 for the top three teams. Bottles of wine are $10 off.
+    when: Wed Dec 30, seating 8pm, trivia 8:30pm
+    where: Lennie's
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
-    image: img/holiday-lights.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: Annie runs through Jan 3
-    body: >-
-      Constellation Stage & Screen's production of the Broadway musical.
-    when: Through Sun Jan 3, 2027
-    where: Waldron Auditorium
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/annie/58936/
   - section: Local Events
     title: Free trivia at Cardinal Spirits Wednesday
     body: >-
@@ -26,13 +15,14 @@ stories:
     where: Cardinal Spirits
     source: Visit Bloomington
   - section: Local Events
-    title: Pub quiz at Lennie's Wednesday
+    title: Comedian Brent Terhune plays New Year's Eve
     body: >-
-      All-ages weekly quiz with gift cards of $50, $25 and $15 for the top three teams. Bottles of wine are $10 off.
-    when: Wed Dec 30, seating 8pm, trivia 8:30pm
-    where: Lennie's
+      A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
+    when: Thu Dec 31, 10:30pm
+    where: Comedy Attic
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/bloomington-pub-quiz/59437/
+    image: img/comedy-attic.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: 90's Country Night with Jake Dodds on New Year's Eve
     body: >-
@@ -40,7 +30,8 @@ stories:
     when: Thu Dec 31, 8pm
     where: Bluebird
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/90s-country-night-w-jake-dodds/60323/
+    image: img/bluebird.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Early New Year's countdown for kids at WonderLab
     body: >-
@@ -48,7 +39,6 @@ stories:
     when: Thu Dec 31
     where: WonderLab
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/wonderlab-new-years-eve/59830/
   - section: Local Events
     title: Free live holiday music at Cardinal Spirits on New Year's Eve
     body: >-
@@ -56,15 +46,15 @@ stories:
     when: Thu Dec 31
     where: Cardinal Spirits
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/free-live-holiday-music-at-cardinal-spirits/60324/
   - section: Local Events
-    title: Comedian Brent Terhune plays New Year's Eve
+    title: Holiday of Lights drive-through display through Jan 2
     body: >-
-      A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
-    when: Thu Dec 31, 10:30pm
-    where: Comedy Attic
+      Thousands of twinkling lights to drive through. Family friendly.
+    when: Through Sat Jan 2, 2027
+    where: Monroe County Fairgrounds
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/new-years-eve-starring-brent-terhune!/60353/
+    image: img/holiday-lights.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Welcome to the Neighborhood plays the Bluebird Jan 2
     body: >-
@@ -72,23 +62,27 @@ stories:
     when: Sat Jan 2, 9pm
     where: Bluebird
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/welcome-to-the-neighborhood/60380/
+  - section: Local Events
+    title: Annie runs through Jan 3
+    body: >-
+      Constellation Stage & Screen's production of the Broadway musical.
+    when: Through Sun Jan 3, 2027
+    where: Waldron Auditorium
+    source: Visit Bloomington
+    image: img/annie.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Author A.K. McCarthy talks about All the Meaner Things Jan 5
     body: >-
       A conversation with author A.K. McCarthy and Matthew Woods about McCarthy's book.
     when: Tue Jan 5
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/author-event-with-a-k-mccarthy/60385/
   - section: Local Events
     title: Samuel Levi Jones exhibit runs through Feb 14
     body: >-
       Abstract assemblages made from deconstructed encyclopedias, law books and other printed and bound materials, in An Archaeology of Knowledge.
     when: Through Sun Feb 14, 2027
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/samuel-levi-jones%3a-an-archaeology-of-knowledge/60099/
-    image: img/levi-jones.jpg
-    image_credit: Visit Bloomington
   - section: Local News
     title: IU Bloomington Chancellor Reingold to step down Jan. 4
     body: >-
@@ -97,7 +91,7 @@ stories:
   - section: Local News
     title: State police name the three officers in the Ellettsville laundromat shooting
     body: >-
-      Indiana State Police identified two Monroe County deputies and an Ellettsville officer who fatally shot a Bloomington man on Dec. 19. Court records say the man knew a suspect in a Stinesville residential entry case and allegedly pointed a gun at officers.
+      Indiana State Police identified two Monroe County deputies and an Ellettsville officer who fatally shot a Bloomington man on Dec. 19.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/26/indiana-state-police-identifies-three-officers-who-fatally-shot-bloomington-man-in-ellettsville/
   - section: Local News
@@ -117,100 +111,98 @@ stories:
       The Commission on the Status of Women takes nominations through Jan. 29, 2027.
     source: City of Bloomington
   - section: US News
-    title: US strikes Cuba, destroying a military facility and naval shipyard in Havana
+    title: Trump says Cuba strike was precise, warns of more action
     body: >-
-      Trump said the strike aimed to eliminate Cuba's drone and missile programs, and Defense Secretary Pete Hegseth said F-35s carried it out, claiming without evidence that Cuba was secretly acquiring attack drones. CBS, citing US officials, reported four warehouses holding Cuban drones were hit and that no further strikes are planned.
+      Four US warplanes hit four warehouse units at a military facility and naval shipyard in Havana's port at about 2:57am Monday. Speaking at Mar-a-Lago about seven hours later, Trump said the buildings were used to assemble, store and test attack drones. He acknowledged no explicit sign of an imminent Cuban attack, citing a "very strong indication" of a future one, and gave no intelligence on the weapons.
 
-      Cuba called the attack illegal and said it would take steps in response. It is the second US military intervention this year, after the January seizure of Venezuela's Maduro, and some lawmakers call it unauthorized. It comes days before the new Congress convenes.
+
+      He said more military action is possible if talks do not produce a "free Cuba." Cuba's foreign minister denies any talks took place, and Havana is moving to cut diplomatic ties with the US. Major airlines have halted flights to Cuba, and legal experts question whether the strike complies with US and international law.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba
-    image: img/cuba-strike.jpg
-    image_credit: AP Photo / Al Jazeera
+    image: img/cuba-strike-speech.jpg
+    image_credit: AFP via Al Jazeera
+  - section: US News
+    title: One dead, five hurt in shooting at California Sikh temple
+    body: >-
+      Gunfire was reported shortly after 5pm Sunday at a temple in French Camp, San Joaquin County, during a large family gathering. Investigators believe the attack was targeted. The sheriff's office says it followed an earlier altercation and there is no evidence the Sikh community was targeted. One person was detained for questioning, and officials say there is no ongoing threat.
+    source: Al Jazeera
+    image: img/sikh-temple-french-camp.jpg
+    image_credit: AP via Al Jazeera
   - section: US News
     title: Trump will let the AI chip export bill become law unsigned
     body: >-
       Trump refused to sign the Export Controls Modernization Act, so it takes effect Jan. 2. The law requires notice to Congress on China chip approvals and bans exports of Nvidia's Blackwell chips to China.
-    source: Al Jazeera, NBC News
-    url: https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china
+    source: NBC News, AI Weekly
   - section: US News
     title: Trump threatens to ban remittances to Somalia
     body: >-
-      In a Truth Social post, Trump said he would direct his administration to ban remittances from the US to Somalia to stop "scammers," offering no evidence. It follows a Dec. 18 directive to revoke protections for Somali refugees.
+      In a Truth Social post, Trump said he would direct his administration to ban remittances from the US to Somalia to stop "scammers," offering no evidence.
+    source: Al Jazeera
+  - section: World News
+    title: Sheikh Hasina turned back at Bangladesh border
+    body: >-
+      The former prime minister, in exile in India since 2024, was refused entry at the Petrapole-Benapole crossing after waiting about 90 minutes. She faces a death sentence over the 2024 protest crackdown and said she would try again next month. Clashes in Bangladesh on Monday killed at least nine people, according to local media.
+    source: Al Jazeera
+    image: img/hasina-border.jpg
+    image_credit: Reuters via Al Jazeera
+  - section: World News
+    title: Gunmen kill at least 21 in northwest Nigeria ahead of election rally
+    body: >-
+      The attack came days after deadly Christmas crowd crushes in Nigeria.
+    source: Al Jazeera
+  - section: World News
+    title: Gaza death toll reaches 75,000 as hospital generators fail
+    body: >-
+      Israeli attacks killed at least one more person Monday while generators failed at Gaza hospitals.
+    source: Al Jazeera
+  - section: World News
+    title: Russian strikes kill eight in Ukraine; Putin confirms missile entered Finland
+    body: >-
+      Putin acknowledged that a Russian missile entered Finnish airspace. Finland had said it likely shot down an armed cruise missile and summoned Russia's ambassador.
     source: Al Jazeera
   - section: World News
     title: Student-backed professor Saicic wins Serbia's presidency with 84.7%
     body: >-
-      Radomir Saicic, a 65-year-old chemistry professor with no prior elected office, ends Aleksandar Vucic's decade-long dominance of Serbian politics, according to the electoral commission. Vucic's Serbian Progressive Party fielded no candidate. His priorities include Serbia's EU bid and the investigation into the Dec. 12 munitions plant blast.
+      Radomir Saicic, a 65-year-old chemistry professor with no prior elected office, ends Aleksandar Vucic's decade-long dominance of Serbian politics, according to the electoral commission.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president
-    image: img/serbia-saicic.jpg
-    image_credit: AFP / Al Jazeera
-  - section: World News
-    title: Three blasts hit Beirut's southern suburbs
-    body: >-
-      Three explosions a minute apart damaged homes and destroyed cars in the Madi neighborhood early Monday. A Hezbollah lawmaker blamed chemical reactions at a shoe factory and reported no casualties; security officials found no sign of explosives or missiles. Israel denied attacking Beirut, two days after killing Hezbollah military chief Mohammad Ali Sharaf.
-    source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs
-  - section: World News
-    title: Third Christmas stampede in Nigeria kills at least 12
-    body: >-
-      The crush in Ebonyi State came as crowds welcomed a returning local dignitary, after a Bauchi State crush that killed at least 20 and a charity-event stampede that killed 19. President Tinubu ordered investigations into the first two. Amnesty International Nigeria linked the deaths to the economic crisis.
-    source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12
   - section: World News
     title: Iran says three tankers ablaze in the Strait of Hormuz
     body: >-
-      Iran reports three tankers on fire after hitting mines near Hormuz, as the standoff with the US continues.
+      Iran reports three tankers on fire after hitting mines near Hormuz. Trump says Iran is in its "final phase" and that the US controls the strait.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone
-  - section: World News
-    title: Singapore charges Megaspeed with illegally transferring Nvidia chips
-    body: >-
-      Singapore has filed charges against Megaspeed over the alleged illegal transfer of Nvidia chips.
-    source: Al Jazeera
-    url: https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips
-  - section: AI News
-    title: OpenAI claims a full proof of the Birch and Swinnerton-Dyer formula
-    body: >-
-      OpenAI says its AI proved the full formula across number fields, in 2,478 pages of manuscripts plus Lean code. Mathematicians have not yet checked the Lean exports.
-    source: AI Weekly
   - section: AI News
     title: Anthropic confirms hidden inspection module in Claude Desktop
     body: >-
-      The module, called "Umber Finch," ran 153 system queries and generated 136 data fields on test machines. Anthropic says it is now off and has not said how many users were affected.
+      The module, called "Umber Finch," generated 136 data fields on test machines. Anthropic says it is now off and was aimed at catching account farms.
     source: AI Weekly
   - section: AI News
-    title: Chinese tech giants pull back from standalone AI agent platforms
+    title: Wyoming declares emergency after four cyber incidents since Dec. 8
     body: >-
-      Baidu, Alibaba, Tencent and ByteDance are retreating from standalone agent platforms. Baidu's Wenxin AgentBuilder shuts down Dec. 31.
-    source: AI Weekly, Pandaily
+      Gov. Mark Gordon authorized the National Guard on Dec. 28.
+    source: AI Weekly, Wyoming Public Media
   - section: AI News
-    title: Telegram releases tiny open-source speech model
+    title: Researchers allege AI labs lowered safety standards to ship faster
     body: >-
-      TinyASR is 30-38 MiB per language and scored 7.77% word error rate on FLEURS, versus 14.15% for Whisper Tiny. It is licensed GPL v3 or later.
-    source: AI Weekly, Analytics India Magazine
+      Sworn declarations from seven current and former OpenAI and Anthropic researchers were filed in a suit brought by four states. Both companies dispute the claims.
+    source: AI Weekly, PYMNTS
   - section: AI News
-    title: Epoch estimates Nvidia chips use up to 9% of global EUV capacity
+    title: OpenAI burned $13.5 billion in Q4 as growth slowed, FT reports
     body: >-
-      Epoch AI puts Nvidia's share of ASML EUV capacity at 6-9% in 2026, up from about 1% in 2023.
-    source: AI Weekly, Epoch AI
+      Revenue growth slowed after reaching $50 billion annualized this summer. OpenAI has about $600 billion in compute commitments through 2030 and targets an IPO in the first half of 2027.
+    source: AI Weekly, Financial Times
   - section: AI News
-    title: SK hynix starts mass production of HBM4E memory
+    title: OpenAI claims a full proof of the Birch and Swinnerton-Dyer formula
     body: >-
-      The 8-layer, 32GB chips are reportedly the first HBM4E in mass production. Samsung plans mass production in the first half of 2027.
-    source: AI Weekly, Korea Herald
+      OpenAI says its AI proved the full formula for abelian varieties, in 2,478 pages plus Lean code. The claim has not yet been independently checked.
+    source: AI Weekly
   - section: On This Day
     title: '1967: Muriel Siebert becomes the first woman to own a seat on the NYSE'
-    body: >-
-      She bought the seat on the New York Stock Exchange.
+    body: She bought the seat on the New York Stock Exchange.
     source: Wikipedia
   - section: On This Day
-    title: '1918: Constance Markievicz is the first woman elected to the UK House of Commons'
-    body: >-
-      She never took her seat.
+    title: '1943: Canadian troops capture Ortona, Italy'
+    body: The 1st Canadian Infantry Division took the town after eight days of house-to-house fighting.
     source: Wikipedia
   - section: On This Day
     title: '2018: Netflix releases Black Mirror: Bandersnatch'
-    body: >-
-      It was the service's first interactive film for adults.
+    body: It was the service's first interactive film for adults.
     source: Wikipedia
