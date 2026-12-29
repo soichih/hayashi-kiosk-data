@@ -1,36 +1,20 @@
-generated: "2026-12-28T18:32:55-05:00"
+generated: "2026-12-29T06:31:29-05:00"
 stories:
   - section: Local Events
-    title: Trivia at Lennie's Wednesday
+    title: Trivia at Cardinal Spirits and Lennie's Wednesday
     body: >-
-      All-ages weekly pub quiz with gift cards of $50, $25 and $15 for the top three teams. Bottles of wine are $10 off.
-    when: Wed Dec 30, seating 8pm, trivia 8:30pm
-    where: Lennie's
+      Cardinal Spirits hosts free trivia with Josh Johnson and prizes. Lennie's runs its all-ages pub quiz with gift cards of $50, $25 and $15 for the top three teams, and bottles of wine are $10 off.
+    when: Wed Dec 30, Lennie's seating 8pm, trivia 8:30pm
+    where: Cardinal Spirits and Lennie's
     source: Visit Bloomington
   - section: Local Events
-    title: Free trivia at Cardinal Spirits Wednesday
+    title: Annie runs through Jan 3
     body: >-
-      Trivia hosted by Josh Johnson, with prizes. Free to play.
-    when: Wed Dec 30
-    where: Cardinal Spirits
+      Constellation Stage & Screen's production of the Broadway musical.
+    when: Through Sun Jan 3, 2027
+    where: Waldron Auditorium
     source: Visit Bloomington
-  - section: Local Events
-    title: Comedian Brent Terhune plays New Year's Eve
-    body: >-
-      A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
-    when: Thu Dec 31, 10:30pm
-    where: Comedy Attic
-    source: Visit Bloomington
-    image: img/comedy-attic.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
-    title: 90's Country Night with Jake Dodds on New Year's Eve
-    body: >-
-      Ages 21 and older. Doors at 7pm, show at 8pm.
-    when: Thu Dec 31, 8pm
-    where: Bluebird
-    source: Visit Bloomington
-    image: img/bluebird.jpg
+    image: img/annie.jpg
     image_credit: Visit Bloomington
   - section: Local Events
     title: Early New Year's countdown for kids at WonderLab
@@ -38,6 +22,20 @@ stories:
       Science activities themed on things that shine and sparkle, ending with an early countdown.
     when: Thu Dec 31
     where: WonderLab
+    source: Visit Bloomington
+  - section: Local Events
+    title: 90's Country Night with Jake Dodds on New Year's Eve
+    body: >-
+      Ages 21 and older. Doors at 7pm, show at 8pm.
+    when: Thu Dec 31, 8pm
+    where: Bluebird
+    source: Visit Bloomington
+  - section: Local Events
+    title: Comedian Brent Terhune plays New Year's Eve
+    body: >-
+      A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
+    when: Thu Dec 31, 10:30pm
+    where: Comedy Attic
     source: Visit Bloomington
   - section: Local Events
     title: Free live holiday music at Cardinal Spirits on New Year's Eve
@@ -63,26 +61,34 @@ stories:
     where: Bluebird
     source: Visit Bloomington
   - section: Local Events
-    title: Annie runs through Jan 3
-    body: >-
-      Constellation Stage & Screen's production of the Broadway musical.
-    when: Through Sun Jan 3, 2027
-    where: Waldron Auditorium
-    source: Visit Bloomington
-    image: img/annie.jpg
-    image_credit: Visit Bloomington
-  - section: Local Events
     title: Author A.K. McCarthy talks about All the Meaner Things Jan 5
     body: >-
-      A conversation with author A.K. McCarthy and Matthew Woods about McCarthy's book.
+      An evening conversation with author A.K. McCarthy and Matthew Woods about McCarthy's book.
     when: Tue Jan 5
     source: Visit Bloomington
+  - section: Local Events
+    title: Hyryder Grateful Dead tribute at the Bluebird Jan 8
+    body: >-
+      Ages 21 and older. Doors at 8pm, show at 9pm.
+    when: Fri Jan 8, 9pm
+    where: Bluebird
+    source: Visit Bloomington
+  - section: Local Events
+    title: Final January Gallery Walk shows Elliot Ross's A Question of Balance
+    body: >-
+      The reception closes out Ross's exhibition, which examines two communities in Utah.
+    when: Fri Jan 8, 5-8pm
+    source: Visit Bloomington
+    image: img/gallery-walk.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Samuel Levi Jones exhibit runs through Feb 14
     body: >-
       Abstract assemblages made from deconstructed encyclopedias, law books and other printed and bound materials, in An Archaeology of Knowledge.
     when: Through Sun Feb 14, 2027
     source: Visit Bloomington
+    image: img/samuel-levi-jones.jpg
+    image_credit: Visit Bloomington
   - section: Local News
     title: IU Bloomington Chancellor Reingold to step down Jan. 4
     body: >-
@@ -111,74 +117,61 @@ stories:
       The Commission on the Status of Women takes nominations through Jan. 29, 2027.
     source: City of Bloomington
   - section: US News
-    title: Trump says Cuba strike was precise, warns of more action
+    title: Cuba cuts ties with the US after strikes on Havana
     body: >-
-      Four US warplanes hit four warehouse units at a military facility and naval shipyard in Havana's port at about 2:57am Monday. Speaking at Mar-a-Lago about seven hours later, Trump said the buildings were used to assemble, store and test attack drones. He acknowledged no explicit sign of an imminent Cuban attack, citing a "very strong indication" of a future one, and gave no intelligence on the weapons.
-
-
-      He said more military action is possible if talks do not produce a "free Cuba." Cuba's foreign minister denies any talks took place, and Havana is moving to cut diplomatic ties with the US. Major airlines have halted flights to Cuba, and legal experts question whether the strike complies with US and international law.
+      President Miguel Diaz-Canel said Cuba will not make concessions under US pressure. US forces bombed a naval shipyard in Havana on Monday, and Trump has left further military action on the table. Legal experts say the strike violates domestic and international law, and congressional Democrats plan to respond.
     source: Al Jazeera
-    image: img/cuba-strike-speech.jpg
-    image_credit: AFP via Al Jazeera
+    image: img/cuba-havana.jpg
+    image_credit: Al Jazeera / AP
   - section: US News
-    title: One dead, five hurt in shooting at California Sikh temple
+    title: East Coast storm kills at least three and strands drivers in snow
     body: >-
-      Gunfire was reported shortly after 5pm Sunday at a temple in French Camp, San Joaquin County, during a large family gathering. Investigators believe the attack was targeted. The sheriff's office says it followed an earlier altercation and there is no evidence the Sikh community was targeted. One person was detained for questioning, and officials say there is no ongoing threat.
+      Falling trees killed two people in rural Virginia and one in a New York City suburb. Western Virginia got 18 to 20 inches of snow that trapped motorists for hours. New Jersey Gov. Mikie Sherrill declared a state of emergency in all 21 counties after heavy rain flooded roads. A Pacific system reaches Northern California Tuesday, with up to 12 feet of Sierra Nevada snow possible through Friday.
     source: Al Jazeera
-    image: img/sikh-temple-french-camp.jpg
-    image_credit: AP via Al Jazeera
+    image: img/east-coast-storm.jpg
+    image_credit: Al Jazeera / AP
   - section: US News
-    title: Trump will let the AI chip export bill become law unsigned
+    title: AI chip export bill becomes law without Trump's signature Jan. 2
     body: >-
-      Trump refused to sign the Export Controls Modernization Act, so it takes effect Jan. 2. The law requires notice to Congress on China chip approvals and bans exports of Nvidia's Blackwell chips to China.
-    source: NBC News, AI Weekly
-  - section: US News
-    title: Trump threatens to ban remittances to Somalia
+      Trump declined to sign the Export Controls Modernization Act, so it takes effect Jan. 2. It requires notice to Congress on China chip approvals and bans exports of Nvidia's Blackwell chips.
+    source: NBC News
+  - section: World News
+    title: Qatari gas carrier hit by unidentified objects in Strait of Hormuz
     body: >-
-      In a Truth Social post, Trump said he would direct his administration to ban remittances from the US to Somalia to stop "scammers," offering no evidence.
+      Nakilat says the Bu Samra was struck Monday with no injuries to the crew. It is the fourth incident involving a Qatari gas carrier in Gulf waters this month. Qatar has asked the UN to circulate letters condemning Iran's targeting of the carriers. Separately, Iran's foreign minister called the US a threat to peace, and an Indian sailor died in Hormuz.
     source: Al Jazeera
   - section: World News
-    title: Sheikh Hasina turned back at Bangladesh border
+    title: Gaza camps flood as officials warn of "extreme danger"
     body: >-
-      The former prime minister, in exile in India since 2024, was refused entry at the Petrapole-Benapole crossing after waiting about 90 minutes. She faces a death sentence over the 2024 protest crackdown and said she would try again next month. Clashes in Bangladesh on Monday killed at least nine people, according to local media.
+      Heavy rain flooded dozens of displacement camps, and emergency workers say they lack equipment to respond. Gaza's Winter Emergency Committee says 230,000 families are at risk. About 1.4 million people, roughly 65 percent of the population, live in tents or makeshift shelters. Gaza's Health Ministry says more than 75,000 people have been killed since the war began.
     source: Al Jazeera
-    image: img/hasina-border.jpg
-    image_credit: Reuters via Al Jazeera
+    image: img/gaza-flood.jpg
+    image_credit: Al Jazeera / AFP
   - section: World News
-    title: Gunmen kill at least 21 in northwest Nigeria ahead of election rally
+    title: Seven killed as ethnic violence flares in India's Manipur
     body: >-
-      The attack came days after deadly Christmas crowd crushes in Nigeria.
-    source: Al Jazeera
-  - section: World News
-    title: Gaza death toll reaches 75,000 as hospital generators fail
-    body: >-
-      Israeli attacks killed at least one more person Monday while generators failed at Gaza hospitals.
+      Violence has flared again in the northeastern state.
     source: Al Jazeera
   - section: World News
-    title: Russian strikes kill eight in Ukraine; Putin confirms missile entered Finland
+    title: Building collapse in Leverkusen leaves two dead, several missing
     body: >-
-      Putin acknowledged that a Russian missile entered Finnish airspace. Finland had said it likely shot down an armed cruise missile and summoned Russia's ambassador.
+      The building in western Germany collapsed, and rescuers are searching for those missing.
     source: Al Jazeera
   - section: World News
-    title: Student-backed professor Saicic wins Serbia's presidency with 84.7%
+    title: Report links climate change to 19 of 24 extreme weather events in 2026
     body: >-
-      Radomir Saicic, a 65-year-old chemistry professor with no prior elected office, ends Aleksandar Vucic's decade-long dominance of Serbian politics, according to the electoral commission.
+      Attribution researchers tied most of the year's studied extreme events to climate change.
     source: Al Jazeera
   - section: World News
-    title: Iran says three tankers ablaze in the Strait of Hormuz
+    title: Ukraine holiday truce window opens Dec. 31
     body: >-
-      Iran reports three tankers on fire after hitting mines near Hormuz. Trump says Iran is in its "final phase" and that the US controls the strait.
-    source: Al Jazeera
+      Russia's Defense Ministry announced pauses for Christmas, New Year and Orthodox Christmas. The next runs Dec. 31 to Jan. 2, then Jan. 6 to 8. Earlier truces were repeatedly violated.
+    source: Kyiv Independent
   - section: AI News
     title: Anthropic confirms hidden inspection module in Claude Desktop
     body: >-
-      The module, called "Umber Finch," generated 136 data fields on test machines. Anthropic says it is now off and was aimed at catching account farms.
+      Engineer Addy Osmani confirmed the module ran 153 system queries and generated 136 data fields on test machines. Anthropic says it is now off and was aimed at catching account farms.
     source: AI Weekly
-  - section: AI News
-    title: Wyoming declares emergency after four cyber incidents since Dec. 8
-    body: >-
-      Gov. Mark Gordon authorized the National Guard on Dec. 28.
-    source: AI Weekly, Wyoming Public Media
   - section: AI News
     title: Researchers allege AI labs lowered safety standards to ship faster
     body: >-
@@ -187,22 +180,40 @@ stories:
   - section: AI News
     title: OpenAI burned $13.5 billion in Q4 as growth slowed, FT reports
     body: >-
-      Revenue growth slowed after reaching $50 billion annualized this summer. OpenAI has about $600 billion in compute commitments through 2030 and targets an IPO in the first half of 2027.
+      OpenAI has about $600 billion in compute commitments through 2030 and targets an IPO in the first half of 2027.
     source: AI Weekly, Financial Times
   - section: AI News
-    title: OpenAI claims a full proof of the Birch and Swinnerton-Dyer formula
+    title: Ant Group's humanoid robot unit raises $840 million
     body: >-
-      OpenAI says its AI proved the full formula for abelian varieties, in 2,478 pages plus Lean code. The claim has not yet been independently checked.
+      Robbyant closed a 6 billion yuan Series A.
+    source: AI Weekly
+  - section: AI News
+    title: DeepSeek reportedly trained V4.1-Flash partly on Huawei chips
+    body: >-
+      Nikkei reports DeepSeek used Huawei Ascend 950DT processors alongside Nvidia GPUs.
+    source: AI Weekly, Nikkei
+  - section: AI News
+    title: Korea says companies running AI agents bear data-protection liability
+    body: >-
+      The privacy regulator says the company operating an agent, not the user, carries primary responsibility, and calls for human review before hard-to-reverse actions.
+    source: AI Weekly
+  - section: AI News
+    title: Ansible Galaxy has been offline since Dec. 26 after a zero-day attack
+    body: >-
+      Lava Security says an attacker exploited an undisclosed flaw on Dec. 7 and notes the speed raises the possibility AI tools were used.
     source: AI Weekly
   - section: On This Day
-    title: '1967: Muriel Siebert becomes the first woman to own a seat on the NYSE'
-    body: She bought the seat on the New York Stock Exchange.
+    title: '1959: Richard Feynman imagines manipulating individual atoms'
+    body: >-
+      His Caltech lecture anticipated nanotechnology.
     source: Wikipedia
   - section: On This Day
-    title: '1943: Canadian troops capture Ortona, Italy'
-    body: The 1st Canadian Infantry Division took the town after eight days of house-to-house fighting.
+    title: '1913: Cecil B. DeMille begins filming The Squaw Man'
+    body: >-
+      It was the first feature-length film shot in what is now Hollywood.
     source: Wikipedia
   - section: On This Day
-    title: '2018: Netflix releases Black Mirror: Bandersnatch'
-    body: It was the service's first interactive film for adults.
+    title: '1940: The Second Great Fire of London'
+    body: >-
+      A major Luftwaffe night raid during the Blitz started fires across the city.
     source: Wikipedia
