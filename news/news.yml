@@ -1,9 +1,9 @@
-generated: "2026-12-29T06:31:29-05:00"
+generated: "2026-12-29T18:31:30-05:00"
 stories:
   - section: Local Events
     title: Trivia at Cardinal Spirits and Lennie's Wednesday
     body: >-
-      Cardinal Spirits hosts free trivia with Josh Johnson and prizes. Lennie's runs its all-ages pub quiz with gift cards of $50, $25 and $15 for the top three teams, and bottles of wine are $10 off.
+      Cardinal Spirits hosts free trivia with Josh Johnson and prizes. Lennie's runs an all-ages pub quiz with gift cards of $50, $25 and $15 for the top three teams, and bottles of wine are $10 off.
     when: Wed Dec 30, Lennie's seating 8pm, trivia 8:30pm
     where: Cardinal Spirits and Lennie's
     source: Visit Bloomington
@@ -33,7 +33,7 @@ stories:
   - section: Local Events
     title: Comedian Brent Terhune plays New Year's Eve
     body: >-
-      A nationally touring comic and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
+      A nationally touring comic, writer and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
     when: Thu Dec 31, 10:30pm
     where: Comedy Attic
     source: Visit Bloomington
@@ -76,11 +76,9 @@ stories:
   - section: Local Events
     title: Final January Gallery Walk shows Elliot Ross's A Question of Balance
     body: >-
-      The reception closes out Ross's exhibition, which examines two communities in Utah.
+      The reception closes out Ross's exhibition on two communities in Utah, including the Navajo Nation.
     when: Fri Jan 8, 5-8pm
     source: Visit Bloomington
-    image: img/gallery-walk.jpg
-    image_credit: Visit Bloomington
   - section: Local Events
     title: Samuel Levi Jones exhibit runs through Feb 14
     body: >-
@@ -97,9 +95,8 @@ stories:
   - section: Local News
     title: State police name the three officers in the Ellettsville laundromat shooting
     body: >-
-      Indiana State Police identified two Monroe County deputies and an Ellettsville officer who fatally shot a Bloomington man on Dec. 19.
+      Indiana State Police identified two Monroe County deputies and an Ellettsville officer who fatally shot a Bloomington man on Dec. 19. Court records say he knew a man charged with residential entry in Stinesville that morning and allegedly pointed a gun at police.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/26/indiana-state-police-identifies-three-officers-who-fatally-shot-bloomington-man-in-ellettsville/
   - section: Local News
     title: Monroe County Christmas tree recycling runs to Jan. 9
     body: >-
@@ -117,103 +114,116 @@ stories:
       The Commission on the Status of Women takes nominations through Jan. 29, 2027.
     source: City of Bloomington
   - section: US News
-    title: Cuba cuts ties with the US after strikes on Havana
+    title: UN Security Council spars over US strike on Cuba
     body: >-
-      President Miguel Diaz-Canel said Cuba will not make concessions under US pressure. US forces bombed a naval shipyard in Havana on Monday, and Trump has left further military action on the table. Legal experts say the strike violates domestic and international law, and congressional Democrats plan to respond.
+      At an emergency session requested by Cuba, UN Secretary-General Antonio Guterres called Monday's US strike a violation of international law. France, China and Russia criticized it, and the UK said it has seen no evidence to justify it under international law. US Ambassador Mike Waltz defended the strike as protecting US maritime trade routes, though the administration has offered no evidence.
+
+      Cuba's envoy denied having offensive weapons and said Havana is moving to cut diplomatic ties with Washington, with its forces on full combat readiness. No resolution vote is scheduled.
     source: Al Jazeera
-    image: img/cuba-havana.jpg
-    image_credit: Al Jazeera / AP
+    url: https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law
+    image: img/cuba-unsc.jpg
+    image_credit: AFP via Al Jazeera
+  - section: US News
+    title: Brazil, Canada and Mexico jointly condemn US attack on Cuba
+    body: >-
+      The three governments issued a joint statement against the strike. UK Prime Minister Keir Starmer's government said it cannot support the action but stopped short of condemning it.
+    source: Al Jazeera
+  - section: US News
+    title: NHTSA widens Tesla door handle probe to nearly 3.7 million vehicles
+    body: >-
+      The probe, opened in September 2025 on 174,000 Model Y vehicles, now covers the Model S, X, 3, Y and Cybertruck. NHTSA has 34 complaints, 29 of them involving people trapped, including four cases where parents broke windows to free children. The handles depend on the 12-volt battery, and interior manual releases can be hard to find. Tesla plans warning labels and a software update that lowers windows in a crash.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country
   - section: US News
     title: East Coast storm kills at least three and strands drivers in snow
     body: >-
-      Falling trees killed two people in rural Virginia and one in a New York City suburb. Western Virginia got 18 to 20 inches of snow that trapped motorists for hours. New Jersey Gov. Mikie Sherrill declared a state of emergency in all 21 counties after heavy rain flooded roads. A Pacific system reaches Northern California Tuesday, with up to 12 feet of Sierra Nevada snow possible through Friday.
+      Falling trees killed two people in rural Virginia and one in a New York City suburb. Western Virginia got 18 to 20 inches of snow that trapped motorists for hours.
     source: Al Jazeera
-    image: img/east-coast-storm.jpg
-    image_credit: Al Jazeera / AP
   - section: US News
     title: AI chip export bill becomes law without Trump's signature Jan. 2
     body: >-
       Trump declined to sign the Export Controls Modernization Act, so it takes effect Jan. 2. It requires notice to Congress on China chip approvals and bans exports of Nvidia's Blackwell chips.
     source: NBC News
   - section: World News
-    title: Qatari gas carrier hit by unidentified objects in Strait of Hormuz
+    title: Over 5,700 people died trying to reach Spain this year
     body: >-
-      Nakilat says the Bu Samra was struck Monday with no injuries to the crew. It is the fourth incident involving a Qatari gas carrier in Gulf waters this month. Qatar has asked the UN to circulate letters condemning Iran's targeting of the carriers. Separately, Iran's foreign minister called the US a threat to peace, and an Indian sailor died in Hormuz.
+      Caminando Fronteras documented 5,735 deaths through Dec. 15, nearly 3,900 of them on the Atlantic route to the Canary Islands. About 2,700 followed departures from The Gambia, up from 160 in 2025. Spain counted 29,081 Canary arrivals from January to November, versus 16,807 a year earlier, and El Hierro has declared an emergency as reception facilities are overwhelmed.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says
+    image: img/spain-migration.jpg
+    image_credit: Reuters via Al Jazeera
+  - section: World News
+    title: Ukraine holiday truce window opens Dec. 31
+    body: >-
+      Russia's Defense Ministry announced pauses for Christmas, New Year and Orthodox Christmas. The next runs Dec. 31 to Jan. 2, then Jan. 6 to 8. Earlier truces were repeatedly violated. Russian attacks killed three in Zaporizhzhia ahead of a prisoner swap.
+    source: Kyiv Independent, Al Jazeera
+  - section: World News
+    title: Gaza tents flood as officials warn of "extreme danger"
+    body: >-
+      Heavy rain flooded dozens of displacement camps, and emergency workers say they lack equipment to respond. Gaza's Winter Emergency Committee says 230,000 families are at risk.
     source: Al Jazeera
   - section: World News
-    title: Gaza camps flood as officials warn of "extreme danger"
+    title: Qatari gas carrier hit by unidentified objects in Strait of Hormuz
     body: >-
-      Heavy rain flooded dozens of displacement camps, and emergency workers say they lack equipment to respond. Gaza's Winter Emergency Committee says 230,000 families are at risk. About 1.4 million people, roughly 65 percent of the population, live in tents or makeshift shelters. Gaza's Health Ministry says more than 75,000 people have been killed since the war began.
+      Nakilat says the Bu Samra was struck Monday with no injuries to the crew. It is the fourth incident involving a Qatari gas carrier in Gulf waters this month. Separately, an Indian sailor died in an attack on ships in Hormuz.
     source: Al Jazeera
-    image: img/gaza-flood.jpg
-    image_credit: Al Jazeera / AFP
+  - section: World News
+    title: Finland boosts air defences after shooting down Russian missile
+    body: >-
+      Finland is strengthening air defences after it shot down an armed Russian cruise missile that entered its airspace.
+    source: Al Jazeera
+  - section: World News
+    title: MSF suspends South Sudan clinics after attacks on staff
+    body: >-
+      Doctors Without Borders has suspended clinic operations in South Sudan after staff were attacked.
+    source: Al Jazeera
   - section: World News
     title: Seven killed as ethnic violence flares in India's Manipur
     body: >-
       Violence has flared again in the northeastern state.
     source: Al Jazeera
-  - section: World News
-    title: Building collapse in Leverkusen leaves two dead, several missing
-    body: >-
-      The building in western Germany collapsed, and rescuers are searching for those missing.
-    source: Al Jazeera
-  - section: World News
-    title: Report links climate change to 19 of 24 extreme weather events in 2026
-    body: >-
-      Attribution researchers tied most of the year's studied extreme events to climate change.
-    source: Al Jazeera
-  - section: World News
-    title: Ukraine holiday truce window opens Dec. 31
-    body: >-
-      Russia's Defense Ministry announced pauses for Christmas, New Year and Orthodox Christmas. The next runs Dec. 31 to Jan. 2, then Jan. 6 to 8. Earlier truces were repeatedly violated.
-    source: Kyiv Independent
   - section: AI News
-    title: Anthropic confirms hidden inspection module in Claude Desktop
+    title: Five AI CEOs agree to testify to a House panel Feb. 9
     body: >-
-      Engineer Addy Osmani confirmed the module ran 153 system queries and generated 136 data fields on test machines. Anthropic says it is now off and was aimed at catching account farms.
+      Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk have agreed to appear on AI safety.
     source: AI Weekly
   - section: AI News
-    title: Researchers allege AI labs lowered safety standards to ship faster
+    title: Google says an attacker copied Gemini 4 code in a testing environment
     body: >-
-      Sworn declarations from seven current and former OpenAI and Anthropic researchers were filed in a suit brought by four states. Both companies dispute the claims.
-    source: AI Weekly, PYMNTS
-  - section: AI News
-    title: OpenAI burned $13.5 billion in Q4 as growth slowed, FT reports
-    body: >-
-      OpenAI has about $600 billion in compute commitments through 2030 and targets an IPO in the first half of 2027.
-    source: AI Weekly, Financial Times
+      The Dec. 24-25 intrusion used an employee credential. Google says there is no sign the models were tampered with.
+    source: AI Weekly
   - section: AI News
     title: Ant Group's humanoid robot unit raises $840 million
     body: >-
       Robbyant closed a 6 billion yuan Series A.
     source: AI Weekly
   - section: AI News
-    title: DeepSeek reportedly trained V4.1-Flash partly on Huawei chips
+    title: Moore Threads unveils a 96GB consumer GPU
     body: >-
-      Nikkei reports DeepSeek used Huawei Ascend 950DT processors alongside Nvidia GPUs.
-    source: AI Weekly, Nikkei
-  - section: AI News
-    title: Korea says companies running AI agents bear data-protection liability
-    body: >-
-      The privacy regulator says the company operating an agent, not the user, carries primary responsibility, and calls for human review before hard-to-reverse actions.
+      The MTT S180 has 96GB of VRAM, with no price or release date announced. The company also detailed a datacenter accelerator and a planned 100,000-GPU cluster with JD.com, and its shares rose 10.2%.
     source: AI Weekly
   - section: AI News
-    title: Ansible Galaxy has been offline since Dec. 26 after a zero-day attack
+    title: Indian court says a judge must stay in the loop after AI-drafted ruling
     body: >-
-      Lava Security says an attacker exploited an undisclosed flaw on Dec. 7 and notes the speed raises the possibility AI tools were used.
+      The Delhi High Court set aside a decree against Akasa Air's operator because the trial court used AI to draft its judgment without adequate oversight.
     source: AI Weekly
+  - section: AI News
+    title: Researchers allege AI labs lowered safety standards to ship faster
+    body: >-
+      Sworn declarations from seven current and former OpenAI and Anthropic researchers were filed in a suit brought by four states. Both companies dispute the claims.
+    source: AI Weekly, PYMNTS
+  - section: On This Day
+    title: '1890: Wounded Knee massacre'
+    body: >-
+      The US Army killed an estimated 250 to 300 Lakota people in South Dakota, an event that set off the Ghost Dance War.
+    source: Wikipedia
+  - section: On This Day
+    title: '1876: Ashtabula River railway bridge collapses in Ohio'
+    body: >-
+      A train fell with the bridge, killing 92 people and injuring 64.
+    source: Wikipedia
   - section: On This Day
     title: '1959: Richard Feynman imagines manipulating individual atoms'
     body: >-
-      His Caltech lecture anticipated nanotechnology.
-    source: Wikipedia
-  - section: On This Day
-    title: '1913: Cecil B. DeMille begins filming The Squaw Man'
-    body: >-
-      It was the first feature-length film shot in what is now Hollywood.
-    source: Wikipedia
-  - section: On This Day
-    title: '1940: The Second Great Fire of London'
-    body: >-
-      A major Luftwaffe night raid during the Blitz started fires across the city.
+      His Caltech lecture, "There's Plenty of Room at the Bottom," anticipated nanotechnology.
     source: Wikipedia
