@@ -1,4 +1,4 @@
-generated: "2026-12-30T06:31:31-05:00"
+generated: "2026-12-30T18:32:00-05:00"
 stories:
   - section: Local Events
     title: Trivia at Cardinal Spirits and Lennie's tonight
@@ -9,13 +9,15 @@ stories:
     source: Visit Bloomington
     url: https://www.visitbloomington.com/event/bloomington-pub-quiz/59437/
   - section: Local Events
-    title: Early New Year's countdown for kids at WonderLab
+    title: Comedian Brent Terhune plays New Year's Eve
     body: >-
-      Family-friendly science activities with a glow and light theme, ending with an early countdown.
-    when: Thu Dec 31
-    where: WonderLab
+      A nationally touring comic, writer and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
+    when: Thu Dec 31, 10:30pm
+    where: Comedy Attic
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/wonderlab-new-years-eve/59830/
+    url: https://www.visitbloomington.com/event/new-years-eve-starring-brent-terhune!/60353/
+    image: img/comedy-attic.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: 90's Country Night with Jake Dodds on New Year's Eve
     body: >-
@@ -25,13 +27,13 @@ stories:
     source: Visit Bloomington
     url: https://www.visitbloomington.com/event/90s-country-night-w-jake-dodds/60323/
   - section: Local Events
-    title: Comedian Brent Terhune plays New Year's Eve
+    title: Early New Year's countdown for kids at WonderLab
     body: >-
-      A nationally touring comic, writer and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
-    when: Thu Dec 31, 10:30pm
-    where: Comedy Attic
+      Family-friendly science activities with a glow and light theme, ending with an early countdown.
+    when: Thu Dec 31
+    where: WonderLab
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/new-years-eve-starring-brent-terhune!/60353/
+    url: https://www.visitbloomington.com/event/wonderlab-new-years-eve/59830/
   - section: Local Events
     title: Free live holiday music at Cardinal Spirits on New Year's Eve
     body: >-
@@ -48,6 +50,8 @@ stories:
     where: Monroe County Fairgrounds
     source: Visit Bloomington
     url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
+    image: img/holiday-of-lights.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Welcome to the Neighborhood plays the Bluebird Jan 2
     body: >-
@@ -64,6 +68,8 @@ stories:
     where: Waldron Auditorium
     source: Visit Bloomington
     url: https://www.visitbloomington.com/event/annie/58936/
+    image: img/annie.jpg
+    image_credit: Visit Bloomington
   - section: Local Events
     title: Author A.K. McCarthy talks about All the Meaner Things Jan 5
     body: >-
@@ -97,11 +103,11 @@ stories:
     image: img/polar-plunge.jpg
     image_credit: Visit Bloomington
   - section: Local News
-    title: Bloomington protesters condemn US strikes on Cuba
+    title: Soup Bowl Benefit tickets go on sale Jan. 1
     body: >-
-      Demonstrators gathered Monday at the Monroe County Courthouse downtown. Bloomington has had a sister-city tie with Santa Clara, Cuba, since a formal agreement in 1999, and founding member Cynthia Roberts, who has visited Cuba about 13 times, told The Bloomingtonian the city "feels almost like home."
+      The 33rd annual Hoosier Hills Food Bank fundraiser is Sunday, Feb. 28 at 5pm at the New Bloomington Convention Center. Tickets are $35 for adults and $15 for children under 18, and each includes a handmade bowl from a local potter. They are sold only through hhfoodbank.org, and organizers expect them to sell out quickly.
     source: The Bloomingtonian
-    url: https://bloomingtonian.com/2026/12/29/bloomington-protesters-condemn-u-s-strikes-on-cuba-sister-city-founder-reflects-on-decades-of-ties-to-cuban-people/
+    url: https://bloomingtonian.com/2026/12/30/tickets-for-33rd-annual-soup-bowl-benefit-go-on-sale-jan-1/
   - section: Local News
     title: IU Bloomington Chancellor Reingold to step down Jan. 4
     body: >-
@@ -124,90 +130,101 @@ stories:
       The Commission on the Status of Women takes nominations through Jan. 29, 2027.
     source: City of Bloomington
   - section: US News
+    title: Snap settles with 33 states over teen safety for up to $500 million
+    body: >-
+      The deal starts at $350 million and could reach $500 million if more states join. Snap admits no wrongdoing. It will add default daily screen-time limits and nighttime restrictions for users 13 to 17, fewer notifications during school hours, more parental oversight and automatic blurring of suspected nudity. It follows Meta's settlement worth up to $18 billion.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits
+    image: img/snap-settlement.jpg
+    image_credit: AP
+  - section: US News
     title: Trump says Rubio is delivering terms to Cuba after Havana strikes
     body: >-
-      Trump says he sent Secretary of State Marco Rubio to present terms and is in daily contact with Cuban leaders. Cuba's UN envoy says there have been no talks since the attacks, and Deputy Foreign Minister Carlos Fernandez de Cossio called the strikes aggression that uses claimed imminent threats as a pretext.
+      Trump says he sent Secretary of State Marco Rubio to present terms and is in daily contact with Cuban leaders. Cuba's president calls US claims of a drone threat "ridiculous," and Cuba's UN envoy says there have been no talks since the attacks. Switzerland has offered to mediate.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders
-    image: img/cuba-protest.jpg
-    image_credit: Reuters via Al Jazeera
   - section: US News
     title: AI chip export bill becomes law without Trump's signature Jan. 2
     body: >-
       Trump declined to sign the Export Controls Modernization Act, so it takes effect Jan. 2. It requires notice to Congress on China chip approvals and bans exports of Nvidia's Blackwell chips.
     source: NBC News
   - section: World News
-    title: Bangladesh launches security crackdown after Hasina's failed return
+    title: New Ukraine peace talks possible in January, Kremlin says
     body: >-
-      Sheikh Hasina's attempt to re-enter Bangladesh from India on Monday sparked clashes that killed at least 17 people. Troops are deployed in five districts, including Gopalganj, and the home minister says the operation targets "terrorism." Her Awami League remains banned, and India says any extradition requires judicial review.
+      After a call between Putin and Trump, the Kremlin says US-mediated talks could take place in January, possibly in Abu Dhabi. Putin wants a comprehensive settlement rather than a short-term ceasefire. Ukraine rejects Russian demands to withdraw from the rest of Donbas. Each side has swapped 350 prisoners in a US-brokered exchange.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return
-    image: img/hasina-border.jpg
-    image_credit: Reuters via Al Jazeera
-  - section: World News
-    title: Turkiye says its Russian S-400 systems have left the country
-    body: >-
-      The defence ministry wrote to the US Defense Secretary, aiming to clear the main obstacle to a planned F-35 sale. Secretary of State Marco Rubio must still certify to Congress that Turkiye no longer holds the systems.
-    source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country
-  - section: World News
-    title: North Korea stole a record $7 billion in crypto in 2026, Seoul says
-    body: >-
-      South Korea's spy agency counts roughly $6.3 billion from the October Binance theft, which the FBI tied to North Korea-linked hackers. It warns AI used in attacks and defenses could cause wider harm in 2027. Pyongyang denies the thefts.
-    source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says
-  - section: World News
-    title: UN warns rain is worsening Gaza's crisis as tents flood a second day
-    body: >-
-      Heavy rain has flooded displacement camps for a second day, and the UN says the weather is deepening the humanitarian crisis.
-    source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day
-  - section: World News
-    title: Iran says it won't negotiate until Hormuz conditions are met
-    body: >-
-      More tankers were hit overnight, and Tehran says talks with the US must wait. Trump says Iran is desperate for a deal.
-    source: Al Jazeera
-    url: https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages
+    url: https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says
+    image: img/ukraine-talks.jpg
+    image_credit: Reuters
   - section: World News
     title: Ukraine holiday truce window opens Dec. 31
     body: >-
       Russia's Defense Ministry announced pauses for New Year, running Dec. 31 to Jan. 2, then Orthodox Christmas, Jan. 6 to 8. Earlier truces were repeatedly violated.
     source: Kyiv Independent, Al Jazeera
+  - section: World News
+    title: Greece enforces social media ban for under-15s from Jan. 1
+    body: >-
+      The law requires age verification and penalizes platforms that fail to comply. Meta and TikTok have pledged to deactivate existing underage accounts by the end of February, with a first progress update due Jan. 15. Australia, the UK, Italy, France and Norway have adopted or announced similar limits.
+    source: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1
+    image: img/greece-social-media.jpg
+    image_credit: Reuters
+  - section: World News
+    title: Bangladesh launches security crackdown after Hasina's failed return
+    body: >-
+      Sheikh Hasina's attempt to re-enter Bangladesh from India on Monday sparked clashes that killed at least 17 people. Troops are deployed in five districts, including Gopalganj.
+    source: Al Jazeera
+  - section: World News
+    title: Turkiye says its Russian S-400 systems have left the country
+    body: >-
+      The defence ministry wrote to the US Defense Secretary, aiming to clear the main obstacle to a planned F-35 sale. Secretary of State Marco Rubio must still certify to Congress that Turkiye no longer holds the systems.
+    source: Al Jazeera
+  - section: World News
+    title: UN warns rain is worsening Gaza's crisis as tents flood a second day
+    body: >-
+      Heavy rain has flooded displacement camps for a second day, and the UN says the weather is deepening the humanitarian crisis.
+    source: Al Jazeera
+  - section: World News
+    title: Israeli strike in Tripoli is first in northern Lebanon since June
+    body: >-
+      The strike on the northern city marks a widening of Israeli attacks in Lebanon.
+    source: Al Jazeera
+  - section: AI News
+    title: NSA says AI-assisted attacks threaten common encryption schemes
+    body: >-
+      Officials now see P-256, X25519 and Ed25519 as vulnerable to AI-assisted attacks, and call the attack fairly low-resource. P-384 and P-521 are still considered sound. Organizations are urged to move quickly to ML-KEM-1024 and ML-DSA-87.
+    source: AI Weekly, Nextgov
+  - section: AI News
+    title: Four US states declare cyber emergencies over AI-assisted attacks
+    body: >-
+      Wyoming, Maryland, Missouri and Kansas cite attacks on government systems and unemployment portals. In India, the central bank has ordered banks to drill against more than two dozen AI-enabled attack scenarios.
+    source: AI Weekly
+  - section: AI News
+    title: 'Report: SpaceX engineers secretly used Anthropic models to help train Grok'
+    body: >-
+      The New York Times reports the practice went on for over a year. Anthropic now has rights to audit SpaceX's use of its models.
+    source: AI Weekly, New York Times
   - section: AI News
     title: Google says an attacker copied Gemini 4 code in a testing environment
     body: >-
-      The Dec. 24-25 intrusion used an employee credential and copied code from Gemini 4 Hydrogen and Carbon. Google says there is no sign the models were tampered with or that customer or training data was accessed, and it has contacted law enforcement. Experts want it to say whether model weights were taken.
-    source: Al Jazeera, AI Weekly
-    url: https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models
-    image: img/gemini-breach.jpg
-    image_credit: Reuters via Al Jazeera
+      The Dec. 24-25 intrusion used an employee credential and copied code from Gemini 4 Hydrogen and Carbon. Google says there is no sign the models were tampered with. Anthropic reportedly blocked break-in attempts in the same window, though Reuters could not confirm the same actor was behind both.
+    source: AI Weekly, Reuters
   - section: AI News
-    title: 1X begins shipping its $20,000 Neo home humanoid
+    title: Korea plans a $3 billion-plus Frontier AI company with 8,000 reserved B200 GPUs
     body: >-
-      The company dropped teleoperation in favor of an onboard world model, and shipped two days ahead of its deadline.
-    source: AI Weekly, Forbes
+      The government will invest about 4.645 trillion won in a privately controlled company and reserve 8,000 Nvidia B200 GPUs for it. The consortium contest runs Dec. 31 to Mar. 30, 2027.
+    source: AI Weekly, Seoul Economic Daily
   - section: AI News
-    title: Hyperscalers on track for about $1.2 trillion in 2027 capex
+    title: Five AI CEOs agree to testify to a House panel Feb. 9
     body: >-
-      The Financial Times says five hyperscalers will spend more than the other 495 S&P 500 companies combined. Separately, Morgan Stanley forecasts AI-related debt issuance peaking near $940 billion in 2027.
-    source: AI Weekly, Financial Times
-  - section: AI News
-    title: Singapore breaches tied to AI-accelerated hacking expose Changi travelers' data
-    body: >-
-      Bloomberg reports the attacks exposed records including passport data for about 1.7 million Changi Airport travelers.
-    source: AI Weekly, Bloomberg
-  - section: AI News
-    title: Researchers allege AI labs lowered safety standards to ship faster
-    body: >-
-      Sworn declarations from seven current and former OpenAI and Anthropic researchers were filed in a suit brought by four states. Both companies dispute the claims. Five AI CEOs have agreed to testify to a House panel Feb. 9.
-    source: AI Weekly, PYMNTS
+      Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk have agreed to appear on AI safety.
+    source: AI Weekly, CNBC
   - section: On This Day
-    title: '2006: Saddam Hussein is executed in Baghdad'
+    title: '2006: ETA bombs Madrid airport, ending its ceasefire'
     body: >-
-      The former Iraqi president was hanged after being convicted of crimes against humanity.
+      A van bomb at Madrid-Barajas Airport ended the Basque separatist group's nine-month ceasefire.
     source: Wikipedia
   - section: On This Day
-    title: '2005: Tropical Storm Zeta becomes the 28th storm of the Atlantic season'
+    title: '2009: A diesel spill from a Chinese pipeline reaches the Yellow River'
     body: >-
-      It set a record for the most named storms in a single Atlantic hurricane season.
+      A rupture in Shaanxi leaked about 150,000 liters of diesel into the Wei River, and it reached the Yellow River six days later.
     source: Wikipedia
