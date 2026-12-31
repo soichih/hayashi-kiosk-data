@@ -1,23 +1,22 @@
-generated: "2026-12-30T18:32:00-05:00"
+generated: "2026-12-31T06:32:01-05:00"
 stories:
-  - section: Local Events
-    title: Trivia at Cardinal Spirits and Lennie's tonight
+  - section: Weather Alert
+    title: Dense fog advisory for Monroe County until 10am
     body: >-
-      Cardinal Spirits hosts free trivia with Josh Johnson and prizes. Lennie's runs an all-ages pub quiz with gift cards of $50, $25 and $15 for the top three teams, and bottles of wine are $10 off.
-    when: Wed Dec 30, Lennie's seating 8pm, trivia 8:30pm
-    where: Cardinal Spirits and Lennie's
-    source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/bloomington-pub-quiz/59437/
+      The National Weather Service in Indianapolis warns of low visibility across south central Indiana. Slow down, use headlights and leave extra distance. Slick spots may form on bridges and overpasses where temperatures are below freezing.
+    when: Thu Dec 31, until 10am
+    source: National Weather Service
+
   - section: Local Events
-    title: Comedian Brent Terhune plays New Year's Eve
+    title: Brent Terhune brings New Year's Eve comedy to the Comedy Attic
     body: >-
-      A nationally touring comic, writer and podcaster, with a 10:30pm show and a champagne toast at the countdown to 2027.
+      A nationally touring comic, writer and podcaster headlines the 10:30pm show, with a champagne toast at the countdown to 2027.
     when: Thu Dec 31, 10:30pm
     where: Comedy Attic
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/new-years-eve-starring-brent-terhune!/60353/
     image: img/comedy-attic.jpg
     image_credit: Visit Bloomington
+
   - section: Local Events
     title: 90's Country Night with Jake Dodds on New Year's Eve
     body: >-
@@ -25,7 +24,7 @@ stories:
     when: Thu Dec 31, 8pm
     where: Bluebird
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/90s-country-night-w-jake-dodds/60323/
+
   - section: Local Events
     title: Early New Year's countdown for kids at WonderLab
     body: >-
@@ -33,15 +32,15 @@ stories:
     when: Thu Dec 31
     where: WonderLab
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/wonderlab-new-years-eve/59830/
+
   - section: Local Events
-    title: Free live holiday music at Cardinal Spirits on New Year's Eve
+    title: Free live holiday music at Cardinal Spirits tonight
     body: >-
-      The distillery's Thursday-night holiday music series ends Dec 31.
+      The distillery's Thursday-night holiday music series ends with this show.
     when: Thu Dec 31
     where: Cardinal Spirits
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/free-live-holiday-music-at-cardinal-spirits/60324/
+
   - section: Local Events
     title: Holiday of Lights drive-through display ends Jan 2
     body: >-
@@ -49,9 +48,9 @@ stories:
     when: Through Sat Jan 2, 2027
     where: Monroe County Fairgrounds
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/holiday-of-lights-drive-through-christmas-light-display/60230/
-    image: img/holiday-of-lights.jpg
+    image: img/holiday-lights.jpg
     image_credit: Visit Bloomington
+
   - section: Local Events
     title: Welcome to the Neighborhood plays the Bluebird Jan 2
     body: >-
@@ -59,7 +58,7 @@ stories:
     when: Sat Jan 2, 9pm
     where: Bluebird
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/welcome-to-the-neighborhood/60380/
+
   - section: Local Events
     title: Annie closes Jan 3
     body: >-
@@ -67,16 +66,16 @@ stories:
     when: Through Sun Jan 3, 2027
     where: Waldron Auditorium
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/annie/58936/
     image: img/annie.jpg
     image_credit: Visit Bloomington
+
   - section: Local Events
     title: Author A.K. McCarthy talks about All the Meaner Things Jan 5
     body: >-
       An evening conversation between McCarthy and Matthew Woods about McCarthy's book.
     when: Tue Jan 5
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/author-event-with-a-k-mccarthy/60385/
+
   - section: Local Events
     title: Hyryder Grateful Dead tribute at the Bluebird Jan 8
     body: >-
@@ -84,147 +83,158 @@ stories:
     when: Fri Jan 8, 9pm
     where: Bluebird
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/hyryder-grateful-dead-tribute/60303/
+
   - section: Local Events
     title: Final January Gallery Walk shows Elliot Ross's A Question of Balance
     body: >-
       The reception closes out Ross's exhibition comparing two communities in Utah, including the Navajo Nation.
     when: Fri Jan 8, 5-8pm
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/january-gallery-walk-%7c-elliot-ross-%7c-a-question-of-balance/60371/
+
   - section: Local Events
     title: Lemon Drop Polar Plunge at Lake Lemon Jan 9
     body: >-
-      The 5th annual cold-water plunge starts at 11am. Check in by 10:30am; participants register at check-in.
+      The 5th annual charity cold-water plunge starts at 11am. Check in by 10:30am.
     when: Sat Jan 9, 11am
     where: Lake Lemon Riddle Point Park
     source: Visit Bloomington
-    url: https://www.visitbloomington.com/event/5th-annual-lemon-drop-polar-plunge/60363/
     image: img/polar-plunge.jpg
     image_credit: Visit Bloomington
+
   - section: Local News
     title: Soup Bowl Benefit tickets go on sale Jan. 1
     body: >-
-      The 33rd annual Hoosier Hills Food Bank fundraiser is Sunday, Feb. 28 at 5pm at the New Bloomington Convention Center. Tickets are $35 for adults and $15 for children under 18, and each includes a handmade bowl from a local potter. They are sold only through hhfoodbank.org, and organizers expect them to sell out quickly.
+      The 33rd annual Hoosier Hills Food Bank fundraiser is Sunday, Feb. 28 at 5pm at the New Bloomington Convention Center. Tickets are $35 for adults and $15 for children under 18.
     source: The Bloomingtonian
     url: https://bloomingtonian.com/2026/12/30/tickets-for-33rd-annual-soup-bowl-benefit-go-on-sale-jan-1/
+
   - section: Local News
     title: IU Bloomington Chancellor Reingold to step down Jan. 4
     body: >-
       IU did not give a reason. Jacobs School of Music Dean Abra Bush becomes interim chancellor, with Provost John Ciorciari working alongside her. Reingold returns to the O'Neill School faculty.
     source: The Bloomingtonian
+
   - section: Local News
     title: Monroe County Christmas tree recycling runs to Jan. 9
     body: >-
       Remove ornaments, lights and tinsel first. The South Walnut Recycling Center, 3400 S. Walnut St., takes trees Tuesday-Saturday, 7:30am-5:30pm. Four rural sites also take trees.
     when: Through Jan 9
     source: The Bloomingtonian
-  - section: Local News
-    title: Malcolm Abrams to receive Bloomington's 2027 MLK Legacy Award
-    body: >-
-      The city announced Abrams as the recipient of the 2027 Dr. Martin Luther King Jr. Legacy Award.
-    source: City of Bloomington
+
   - section: Local News
     title: Nominations open for Bloomington's 2027 Women's Awards
     body: >-
       The Commission on the Status of Women takes nominations through Jan. 29, 2027.
     source: City of Bloomington
+
   - section: US News
-    title: Snap settles with 33 states over teen safety for up to $500 million
+    title: Trump signs order banning money transfers to Somalia
     body: >-
-      The deal starts at $350 million and could reach $500 million if more states join. Snap admits no wrongdoing. It will add default daily screen-time limits and nighttime restrictions for users 13 to 17, fewer notifications during school hours, more parental oversight and automatic blurring of suspected nudity. It follows Meta's settlement worth up to $18 billion.
+      The order bars transfers to Somalia from or through the US, and by US persons anywhere. Trump says the money helps fund al-Shabab but gave no evidence. Humanitarian aid and Treasury-authorized commercial activity are exempt, with commercial transactions allowed until March 3, 2027.
+
+      Somalia's central bank warns the ban could push money into informal networks. Remittances were $3.13 billion in 2025, about 24% of GDP.
     source: Al Jazeera
-    url: https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits
-    image: img/snap-settlement.jpg
+    image: img/somalia-remittances.jpg
     image_credit: AP
+
   - section: US News
-    title: Trump says Rubio is delivering terms to Cuba after Havana strikes
+    title: New Mexico commission details decades of Epstein abuse at Zorro Ranch
     body: >-
-      Trump says he sent Secretary of State Marco Rubio to present terms and is in daily contact with Cuban leaders. Cuba's president calls US claims of a drone threat "ridiculous," and Cuba's UN envoy says there have been no talks since the attacks. Switzerland has offered to mediate.
+      The state's Survivors Truth Commission released a 322-page final report finding Epstein sexually abused and trafficked women and girls at the ranch in Stanley, which he bought in 1993, and that the crimes were never investigated in New Mexico. It cites institutional failures and a 2010 reversal of his sex-offender registration there.
     source: Al Jazeera
+    image: img/zorro-ranch.jpg
+    image_credit: Reuters
+
+  - section: US News
+    title: Trump weighs new strikes on Iran; Brent crude tops $88
+    body: >-
+      The New York Times and Axios report Trump met his team Wednesday and is considering resuming strikes, though no final decision has been made. Brent rose more than 4.5%. Iran says seven more tankers hit mines overnight, 13 vessels in two days. Foreign Minister Araghchi says Iran is "more ready than ever" for war.
+    source: Al Jazeera
+    image: img/oil-hormuz.jpg
+    image_credit: AP
+
   - section: US News
     title: AI chip export bill becomes law without Trump's signature Jan. 2
     body: >-
       Trump declined to sign the Export Controls Modernization Act, so it takes effect Jan. 2. It requires notice to Congress on China chip approvals and bans exports of Nvidia's Blackwell chips.
     source: NBC News
+
   - section: World News
-    title: New Ukraine peace talks possible in January, Kremlin says
+    title: Tour bus plunges off icy road in eastern Turkiye, killing 23
     body: >-
-      After a call between Putin and Trump, the Kremlin says US-mediated talks could take place in January, possibly in Abu Dhabi. Putin wants a comprehensive settlement rather than a short-term ceasefire. Ukraine rejects Russian demands to withdraw from the rest of Donbas. Each side has swapped 350 prisoners in a US-brokered exchange.
+      The bus fell about 50 metres in Erzurum province around 2:30am, injuring 25 of the 48 people aboard. It was part of a convoy from Diyarbakir to Tbilisi. The governor blamed black ice and driving unsuited to conditions. One injured person is in critical condition.
     source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says
-    image: img/ukraine-talks.jpg
-    image_credit: Reuters
+    image: img/turkiye-bus.jpg
+    image_credit: Anadolu
+
+  - section: World News
+    title: Brazil court keeps Bolsonaro's 27-year sentence intact
+    body: >-
+      Justice Alexandre de Moraes rejected a request to cut it to 22 years under the Dosimetry Law, saying the legal requirements were not met, partly because Bolsonaro led the coup attempt. He is serving the sentence under house arrest.
+    source: Al Jazeera
+
+  - section: World News
+    title: B'Tselem says Israel killed 1,535 Palestinians in 2026
+    body: >-
+      The rights group counts 1,429 deaths in Gaza and 106 in the West Bank through Dec. 28, including 259 children and teens. It also records 1,713 demolished structures, the most since 2006, and 9,089 detainees, nearly half held without charge.
+    source: Al Jazeera
+
   - section: World News
     title: Ukraine holiday truce window opens Dec. 31
     body: >-
       Russia's Defense Ministry announced pauses for New Year, running Dec. 31 to Jan. 2, then Orthodox Christmas, Jan. 6 to 8. Earlier truces were repeatedly violated.
     source: Kyiv Independent, Al Jazeera
-  - section: World News
-    title: Greece enforces social media ban for under-15s from Jan. 1
+
+  - section: AI News
+    title: Class action says Anthropic scanned Claude Desktop users' computers
     body: >-
-      The law requires age verification and penalizes platforms that fail to comply. Meta and TikTok have pledged to deactivate existing underage accounts by the end of February, with a first progress update due Jan. 15. Australia, the UK, Italy, France and Norway have adopted or announced similar limits.
-    source: Al Jazeera
-    url: https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1
-    image: img/greece-social-media.jpg
-    image_credit: Reuters
-  - section: World News
-    title: Bangladesh launches security crackdown after Hasina's failed return
+      Boswell v. Anthropic, filed Dec. 30, alleges scans without consent. Anthropic says the fraud-prevention test ran on fewer than 10% of accounts from Dec. 15 to 27 and that it is deleting the data.
+    source: AI Weekly
+
+  - section: AI News
+    title: Five Democratic governors propose state rules for frontier AI
     body: >-
-      Sheikh Hasina's attempt to re-enter Bangladesh from India on Monday sparked clashes that killed at least 17 people. Troops are deployed in five districts, including Gopalganj.
-    source: Al Jazeera
-  - section: World News
-    title: Turkiye says its Russian S-400 systems have left the country
-    body: >-
-      The defence ministry wrote to the US Defense Secretary, aiming to clear the main obstacle to a planned F-35 sale. Secretary of State Marco Rubio must still certify to Congress that Turkiye no longer holds the systems.
-    source: Al Jazeera
-  - section: World News
-    title: UN warns rain is worsening Gaza's crisis as tents flood a second day
-    body: >-
-      Heavy rain has flooded displacement camps for a second day, and the UN says the weather is deepening the humanitarian crisis.
-    source: Al Jazeera
-  - section: World News
-    title: Israeli strike in Tripoli is first in northern Lebanon since June
-    body: >-
-      The strike on the northern city marks a widening of Israeli attacks in Lebanon.
-    source: Al Jazeera
+      Shapiro, Sherrill, Moore, Meyer and Spanberger back emergency shutdown procedures and mandatory third-party testing before release. Separately, New York's RAISE Act, requiring 72-hour incident reports from frontier developers, takes effect Jan. 1.
+    source: AI Weekly
+
   - section: AI News
     title: NSA says AI-assisted attacks threaten common encryption schemes
     body: >-
-      Officials now see P-256, X25519 and Ed25519 as vulnerable to AI-assisted attacks, and call the attack fairly low-resource. P-384 and P-521 are still considered sound. Organizations are urged to move quickly to ML-KEM-1024 and ML-DSA-87.
+      Officials name P-256, X25519 and Ed25519 as most at risk. P-384 and P-521 remain sound, and organizations are urged to move to ML-KEM-1024 and ML-DSA-87.
     source: AI Weekly, Nextgov
+
   - section: AI News
-    title: Four US states declare cyber emergencies over AI-assisted attacks
+    title: ServiceNow says AI agents let it avoid about 9,500 hires in 2026
     body: >-
-      Wyoming, Maryland, Missouri and Kansas cite attacks on government systems and unemployment portals. In India, the central bank has ordered banks to drill against more than two dozen AI-enabled attack scenarios.
+      CEO Bill McDermott says headcount held near 29,000.
     source: AI Weekly
+
   - section: AI News
-    title: 'Report: SpaceX engineers secretly used Anthropic models to help train Grok'
+    title: "Report: SpaceX engineers secretly used Anthropic models to help train Grok"
     body: >-
       The New York Times reports the practice went on for over a year. Anthropic now has rights to audit SpaceX's use of its models.
     source: AI Weekly, New York Times
+
   - section: AI News
-    title: Google says an attacker copied Gemini 4 code in a testing environment
+    title: China Telecom releases open-weight Xing4.1-Flash, trained on Huawei chips
     body: >-
-      The Dec. 24-25 intrusion used an employee credential and copied code from Gemini 4 Hydrogen and Carbon. Google says there is no sign the models were tampered with. Anthropic reportedly blocked break-in attempts in the same window, though Reuters could not confirm the same actor was behind both.
-    source: AI Weekly, Reuters
-  - section: AI News
-    title: Korea plans a $3 billion-plus Frontier AI company with 8,000 reserved B200 GPUs
-    body: >-
-      The government will invest about 4.645 trillion won in a privately controlled company and reserve 8,000 Nvidia B200 GPUs for it. The consortium contest runs Dec. 31 to Mar. 30, 2027.
-    source: AI Weekly, Seoul Economic Daily
-  - section: AI News
-    title: Five AI CEOs agree to testify to a House panel Feb. 9
-    body: >-
-      Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk have agreed to appear on AI safety.
-    source: AI Weekly, CNBC
+      The 285B-parameter mixture-of-experts model is under Apache 2.0 and was trained on Huawei Ascend 910C processors.
+    source: AI Weekly, Pandaily
+
   - section: On This Day
-    title: '2006: ETA bombs Madrid airport, ending its ceasefire'
+    title: "1999: Yeltsin resigns and Putin becomes Russia's acting president"
     body: >-
-      A van bomb at Madrid-Barajas Airport ended the Basque separatist group's nine-month ceasefire.
+      Boris Yeltsin's unexpected resignation on New Year's Eve handed power to his prime minister.
     source: Wikipedia
+
   - section: On This Day
-    title: '2009: A diesel spill from a Chinese pipeline reaches the Yellow River'
+    title: '1998: Euro exchange rates are fixed'
     body: >-
-      A rupture in Shaanxi leaked about 150,000 liters of diesel into the Wei River, and it reached the Yellow River six days later.
+      The European Exchange Rate Mechanism locked the rates of the legacy eurozone currencies, setting the euro's value.
+    source: Wikipedia
+
+  - section: On This Day
+    title: '1986: Fire at the Dupont Plaza Hotel in San Juan kills more than 90'
+    body: >-
+      Disgruntled employees set the blaze, which also injured about 140 people.
     source: Wikipedia
